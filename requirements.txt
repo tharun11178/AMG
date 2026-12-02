@@ -1,6 +1,8 @@
-# AMG-DM — Core & Dashboard Runtime Dependencies (Python 3.10+)
-# Verified installed & tested in the repository environment:
-fastapi>=0.115.6
+# AMG-DM — Core, Communication Layer, & Dashboard Runtime Dependencies (Python 3.10+)
+# Verified for both Streamlit Community Cloud (`streamlit run src/dashboard/app.py`)
+# and local ASGI / Pytest execution:
+streamlit>=1.38.0
+fastapi>=0.135.0
 uvicorn>=0.34.0
 pydantic>=2.10.0
 python-multipart>=0.0.20
@@ -9,11 +11,3 @@ reportlab>=4.2.0
 PyYAML>=6.0.2
 httpx>=0.27.0
 pytest>=8.0.0
-
-# Note: In restricted Windows environments where compiled C-extension .pyd wheels
-# (e.g. pandas) trigger DLL Application Control blocks, AMG-DM runs cleanly in pure
-# Python using the packages above without external dependencies.
-# Optional visualization/notebook packages for unconstrained fresh environments:
-# numpy>=2.0.0
-# pandas>=2.2.0
-# matplotlib>=3.9.0

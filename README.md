@@ -73,7 +73,8 @@ Amg demo/
 │   ├── optimization/
 │   ├── disruptions/
 │   ├── rescheduling/
-│   └── dashboard/           # Phase 15 unified application (app.py, services/, pages/, components/, utils/)
+│   ├── communication/       # Centralized Communication Layer (Router, Registry, EventBus, API)
+│   └── dashboard/           # Phase 15 unified application (app.py, streamlit_ui.py, services/, pages/, components/, utils/)
 ├── tests/                   # Comprehensive unit, integration, route & export tests (Phases 4-15)
 ├── .env.example
 └── requirements.txt
@@ -89,9 +90,10 @@ pip install -r requirements.txt
 # 2. (Optional) Configure host/port
 cp .env.example .env
 
-# 3. Launch the AMG-DM Dashboard
-python -m src.dashboard.app
-# OR:
+# 3. Launch on Streamlit / Streamlit Community Cloud:
+streamlit run src/dashboard/app.py
+
+# OR launch FastAPI + Communication HTTP API directly:
 uvicorn src.dashboard.app:app --host 127.0.0.1 --port 8501
 ```
 Open `http://127.0.0.1:8501/` in a browser.
@@ -123,6 +125,8 @@ Verified result: **`89 passed` in `50.36s`** (`0` failures, `0` skipped).
 - **Quality risk classification** has no selected model on V1 due to extreme class imbalance (`6` defect observations out of `150` rows).
 - **Order due-date slack** yields `0.0 min` tardiness across recovered V1 runs, emphasizing makespan, schedule stability, and machine reassignments as primary V1 discriminators.
 - See [`docs/117_known_limitations.md`](docs/117_known_limitations.md) for the complete register.
-#   A M G  
- #   A M G  
+#   A M G 
+ 
+ #   A M G 
+ 
  

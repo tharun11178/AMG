@@ -1,0 +1,10 @@
+[project]
+name = "amg-dm"
+version = "15.1.0"
+description = "Adaptive Manufacturing Genome for Dynamic Manufacturing (Phases 1-15 + Communication Layer)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

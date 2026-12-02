@@ -1,7 +1,17 @@
-"""Unified AMG-DM Phase 15 Dashboard Application (FastAPI + Uvicorn SSR Multi-Page Web App)."""
+"""Unified AMG-DM Phase 15 Dashboard Application (Streamlit Cloud & FastAPI Dual-Compatible Entry)."""
+
+from pathlib import Path
+import sys
+
+# Fix for Streamlit Community Cloud & direct script execution (`streamlit run src/dashboard/app.py`):
+# Running a nested script places `src/dashboard/` at `sys.path[0]`, omitting the repository root
+# that contains the top-level `src` package. Ensure repo root is on `sys.path` before `src.*` imports.
+_PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
 
 import os
-from typing import Any, Dict, Optional
+from typing import Optional
 
 from fastapi import FastAPI, Query, Request
 from fastapi.responses import HTMLResponse, JSONResponse, Response
@@ -9,7 +19,6 @@ import uvicorn
 
 from src.communication.api import create_communication_router, get_communication_manager
 from src.communication.communication_manager import CommunicationManager
-
 from src.dashboard.components.layout import render_page_shell
 from src.dashboard.components.notifications import render_alert
 from src.dashboard.config import DEFAULT_CONFIG, DashboardConfig
@@ -34,7 +43,7 @@ def create_app(
     """Create the AMG-DM FastAPI web dashboard application bound cleanly to config & Communication Layer."""
     app = FastAPI(
         title="AMG-DM — Adaptive Manufacturing Genome Dashboard",
-        version="15.0.0",
+        version="15.1.0",
         docs_url="/api/docs",
     )
     app.state.config = config
@@ -75,7 +84,6 @@ def create_app(
     @app.post("/ml/predict", response_class=HTMLResponse)
     async def page_ml_predict(request: Request) -> str:
         form_data = dict(await request.form())
-        # Record & validate through Communication Layer alongside SSR response
         comm_mgr.dispatch_dashboard_request("ml_prediction", "predict", {"features": form_data})
         body = render_ml_predictions_page(submitted_form=form_data, config=config)
         return render_page_shell(NAV_BY_SLUG["ml"], body, provenance_kind="predicted")
@@ -87,13 +95,7 @@ def create_app(
         order: str = Query("ALL"),
         status: str = Query("ALL"),
     ) -> str:
-        body = render_scheduling_page(
-            algorithm=algo,
-            machine=machine,
-            order=order,
-            status=status,
-            config=config,
-        )
+        body = render_scheduling_page(algorithm=algo, machine=machine, order=order, status=status, config=config)
         return render_page_shell(NAV_BY_SLUG["scheduling"], body, provenance_kind="optimized")
 
     @app.get("/nsga2", response_class=HTMLResponse)
@@ -139,11 +141,7 @@ def create_app(
         exp_filter: str = Query("ALL"),
         algo_filter: str = Query("ALL"),
     ) -> str:
-        body = render_research_experiments_page(
-            experiment_filter=exp_filter,
-            algo_filter=algo_filter,
-            config=config,
-        )
+        body = render_research_experiments_page(experiment_filter=exp_filter, algo_filter=algo_filter, config=config)
         return render_page_shell(NAV_BY_SLUG["experiments"], body, provenance_kind="experiment")
 
     @app.get("/reports", response_class=HTMLResponse)
@@ -173,11 +171,27 @@ def create_app(
 app = create_app(DEFAULT_CONFIG)
 
 
+def _running_inside_streamlit() -> bool:
+    """Detect active `streamlit run` runtime cleanly without warning during ASGI/pytest imports."""
+    try:
+        if "streamlit" not in sys.modules:
+            return False
+        import streamlit as st
+
+        return bool(st.runtime.exists())
+    except Exception:
+        return False
+
+
 def main() -> None:
     host = os.getenv("AMGDM_HOST", "127.0.0.1")
     port = int(os.getenv("AMGDM_PORT", "8501"))
     uvicorn.run("src.dashboard.app:app", host=host, port=port, reload=False)
 
 
-if __name__ == "__main__":
+if _running_inside_streamlit():
+    from src.dashboard.streamlit_ui import render_streamlit_dashboard
+
+    render_streamlit_dashboard()
+elif __name__ == "__main__":
     main()
