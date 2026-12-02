@@ -10,12 +10,10 @@ _PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
 
-import os
 from typing import Optional
 
 from fastapi import FastAPI, Query, Request
 from fastapi.responses import HTMLResponse, JSONResponse, Response
-import uvicorn
 
 from src.communication.api import create_communication_router, get_communication_manager
 from src.communication.communication_manager import CommunicationManager
@@ -171,27 +169,7 @@ def create_app(
 app = create_app(DEFAULT_CONFIG)
 
 
-def _running_inside_streamlit() -> bool:
-    """Detect active `streamlit run` runtime cleanly without warning during ASGI/pytest imports."""
-    try:
-        if "streamlit" not in sys.modules:
-            return False
-        import streamlit as st
-
-        return bool(st.runtime.exists())
-    except Exception:
-        return False
-
-
-def main() -> None:
-    host = os.getenv("AMGDM_HOST", "127.0.0.1")
-    port = int(os.getenv("AMGDM_PORT", "8501"))
-    uvicorn.run("src.dashboard.app:app", host=host, port=port, reload=False)
-
-
-if _running_inside_streamlit():
+if __name__ == "__main__":
     from src.dashboard.streamlit_ui import render_streamlit_dashboard
 
     render_streamlit_dashboard()
-elif __name__ == "__main__":
-    main()
