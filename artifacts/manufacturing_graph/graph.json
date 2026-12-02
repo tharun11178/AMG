@@ -1,0 +1,1969 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "name": "AMG-DM Manufacturing Genome"
+  },
+  "nodes": [
+    {
+      "machine_id": "M01",
+      "machine_name": "CNC Milling",
+      "machine_type": "Milling",
+      "speed_factor": 1.0,
+      "hourly_cost": 500.0,
+      "power_kw": 8.0,
+      "reliability": 0.95,
+      "availability": 0.98,
+      "machine_age": 5,
+      "status": "IDLE",
+      "node_type": "Machine",
+      "entity_id": "M01",
+      "id": "MACHINE:M01"
+    },
+    {
+      "machine_id": "M02",
+      "machine_name": "CNC Lathe",
+      "machine_type": "Turning",
+      "speed_factor": 1.1,
+      "hourly_cost": 450.0,
+      "power_kw": 7.0,
+      "reliability": 0.96,
+      "availability": 0.97,
+      "machine_age": 4,
+      "status": "IDLE",
+      "node_type": "Machine",
+      "entity_id": "M02",
+      "id": "MACHINE:M02"
+    },
+    {
+      "machine_id": "M03",
+      "machine_name": "Drilling Machine",
+      "machine_type": "Drilling",
+      "speed_factor": 0.9,
+      "hourly_cost": 250.0,
+      "power_kw": 4.0,
+      "reliability": 0.94,
+      "availability": 0.96,
+      "machine_age": 7,
+      "status": "IDLE",
+      "node_type": "Machine",
+      "entity_id": "M03",
+      "id": "MACHINE:M03"
+    },
+    {
+      "machine_id": "M04",
+      "machine_name": "Grinding Machine",
+      "machine_type": "Grinding",
+      "speed_factor": 1.0,
+      "hourly_cost": 350.0,
+      "power_kw": 5.0,
+      "reliability": 0.95,
+      "availability": 0.98,
+      "machine_age": 6,
+      "status": "IDLE",
+      "node_type": "Machine",
+      "entity_id": "M04",
+      "id": "MACHINE:M04"
+    },
+    {
+      "product_id": "PRD001",
+      "product_name": "Shaft",
+      "material_id": "MAT003",
+      "complexity": 3,
+      "weight_kg": 2.5,
+      "description": "Cylindrical power-transmission shaft requiring turning, drilling, and grinding.",
+      "node_type": "Product",
+      "entity_id": "PRD001",
+      "id": "PRODUCT:PRD001"
+    },
+    {
+      "product_id": "PRD002",
+      "product_name": "Bracket",
+      "material_id": "MAT001",
+      "complexity": 2,
+      "weight_kg": 1.2,
+      "description": "Structural mounting bracket with milled faces and fastener holes.",
+      "node_type": "Product",
+      "entity_id": "PRD002",
+      "id": "PRODUCT:PRD002"
+    },
+    {
+      "product_id": "PRD003",
+      "product_name": "Gear",
+      "material_id": "MAT004",
+      "complexity": 5,
+      "weight_kg": 3.1,
+      "description": "Precision mechanical gear requiring turning, drilling, milling, and grinding.",
+      "node_type": "Product",
+      "entity_id": "PRD003",
+      "id": "PRODUCT:PRD003"
+    },
+    {
+      "product_id": "PRD004",
+      "product_name": "Plate",
+      "material_id": "MAT002",
+      "complexity": 1,
+      "weight_kg": 4.0,
+      "description": "Flat mounting plate requiring face milling and hole drilling.",
+      "node_type": "Product",
+      "entity_id": "PRD004",
+      "id": "PRODUCT:PRD004"
+    },
+    {
+      "product_id": "PRD005",
+      "product_name": "Housing",
+      "material_id": "MAT005",
+      "complexity": 4,
+      "weight_kg": 6.5,
+      "description": "Complex cast enclosure requiring multi-face milling, turning, drilling, and grinding.",
+      "node_type": "Product",
+      "entity_id": "PRD005",
+      "id": "PRODUCT:PRD005"
+    },
+    {
+      "order_id": "O001",
+      "product_id": "PRD001",
+      "quantity": 20,
+      "release_time": 0.0,
+      "due_time": 480.0,
+      "priority": 3,
+      "order_status": "PENDING",
+      "node_type": "Order",
+      "entity_id": "O001",
+      "id": "ORDER:O001"
+    },
+    {
+      "order_id": "O002",
+      "product_id": "PRD002",
+      "quantity": 15,
+      "release_time": 30.0,
+      "due_time": 600.0,
+      "priority": 2,
+      "order_status": "PENDING",
+      "node_type": "Order",
+      "entity_id": "O002",
+      "id": "ORDER:O002"
+    },
+    {
+      "order_id": "O003",
+      "product_id": "PRD003",
+      "quantity": 10,
+      "release_time": 60.0,
+      "due_time": 720.0,
+      "priority": 2,
+      "order_status": "PENDING",
+      "node_type": "Order",
+      "entity_id": "O003",
+      "id": "ORDER:O003"
+    },
+    {
+      "order_id": "O004",
+      "product_id": "PRD004",
+      "quantity": 25,
+      "release_time": 0.0,
+      "due_time": 540.0,
+      "priority": 1,
+      "order_status": "PENDING",
+      "node_type": "Order",
+      "entity_id": "O004",
+      "id": "ORDER:O004"
+    },
+    {
+      "order_id": "O005",
+      "product_id": "PRD005",
+      "quantity": 12,
+      "release_time": 120.0,
+      "due_time": 900.0,
+      "priority": 3,
+      "order_status": "PENDING",
+      "node_type": "Order",
+      "entity_id": "O005",
+      "id": "ORDER:O005"
+    },
+    {
+      "operation_id": "O001-01",
+      "order_id": "O001",
+      "process_id": "PRC001",
+      "sequence_number": 1,
+      "quantity": 20,
+      "required_tool_id": "T001",
+      "setup_time": 5.1,
+      "batch_size": 20,
+      "operation_complexity": 2,
+      "node_type": "Operation",
+      "entity_id": "O001-01",
+      "id": "OPERATION:O001-01"
+    },
+    {
+      "operation_id": "O001-02",
+      "order_id": "O001",
+      "process_id": "PRC002",
+      "sequence_number": 2,
+      "quantity": 20,
+      "required_tool_id": "T002",
+      "setup_time": 14.5,
+      "batch_size": 20,
+      "operation_complexity": 3,
+      "node_type": "Operation",
+      "entity_id": "O001-02",
+      "id": "OPERATION:O001-02"
+    },
+    {
+      "operation_id": "O001-03",
+      "order_id": "O001",
+      "process_id": "PRC004",
+      "sequence_number": 3,
+      "quantity": 20,
+      "required_tool_id": "T004",
+      "setup_time": 9.4,
+      "batch_size": 20,
+      "operation_complexity": 3,
+      "node_type": "Operation",
+      "entity_id": "O001-03",
+      "id": "OPERATION:O001-03"
+    },
+    {
+      "operation_id": "O001-04",
+      "order_id": "O001",
+      "process_id": "PRC005",
+      "sequence_number": 4,
+      "quantity": 20,
+      "required_tool_id": "T006",
+      "setup_time": 16.1,
+      "batch_size": 20,
+      "operation_complexity": 4,
+      "node_type": "Operation",
+      "entity_id": "O001-04",
+      "id": "OPERATION:O001-04"
+    },
+    {
+      "operation_id": "O001-05",
+      "order_id": "O001",
+      "process_id": "PRC006",
+      "sequence_number": 5,
+      "quantity": 20,
+      "required_tool_id": "T007",
+      "setup_time": 3.8,
+      "batch_size": 20,
+      "operation_complexity": 2,
+      "node_type": "Operation",
+      "entity_id": "O001-05",
+      "id": "OPERATION:O001-05"
+    },
+    {
+      "operation_id": "O002-01",
+      "order_id": "O002",
+      "process_id": "PRC001",
+      "sequence_number": 1,
+      "quantity": 15,
+      "required_tool_id": "T001",
+      "setup_time": 6.4,
+      "batch_size": 15,
+      "operation_complexity": 1,
+      "node_type": "Operation",
+      "entity_id": "O002-01",
+      "id": "OPERATION:O002-01"
+    },
+    {
+      "operation_id": "O002-02",
+      "order_id": "O002",
+      "process_id": "PRC003",
+      "sequence_number": 2,
+      "quantity": 15,
+      "required_tool_id": "T008",
+      "setup_time": 12.8,
+      "batch_size": 15,
+      "operation_complexity": 2,
+      "node_type": "Operation",
+      "entity_id": "O002-02",
+      "id": "OPERATION:O002-02"
+    },
+    {
+      "operation_id": "O002-03",
+      "order_id": "O002",
+      "process_id": "PRC004",
+      "sequence_number": 3,
+      "quantity": 15,
+      "required_tool_id": "T005",
+      "setup_time": 6.8,
+      "batch_size": 15,
+      "operation_complexity": 2,
+      "node_type": "Operation",
+      "entity_id": "O002-03",
+      "id": "OPERATION:O002-03"
+    },
+    {
+      "operation_id": "O002-04",
+      "order_id": "O002",
+      "process_id": "PRC006",
+      "sequence_number": 4,
+      "quantity": 15,
+      "required_tool_id": "T007",
+      "setup_time": 4.4,
+      "batch_size": 15,
+      "operation_complexity": 1,
+      "node_type": "Operation",
+      "entity_id": "O002-04",
+      "id": "OPERATION:O002-04"
+    },
+    {
+      "operation_id": "O003-01",
+      "order_id": "O003",
+      "process_id": "PRC001",
+      "sequence_number": 1,
+      "quantity": 10,
+      "required_tool_id": "T001",
+      "setup_time": 5.8,
+      "batch_size": 10,
+      "operation_complexity": 4,
+      "node_type": "Operation",
+      "entity_id": "O003-01",
+      "id": "OPERATION:O003-01"
+    },
+    {
+      "operation_id": "O003-02",
+      "order_id": "O003",
+      "process_id": "PRC002",
+      "sequence_number": 2,
+      "quantity": 10,
+      "required_tool_id": "T002",
+      "setup_time": 15.4,
+      "batch_size": 10,
+      "operation_complexity": 5,
+      "node_type": "Operation",
+      "entity_id": "O003-02",
+      "id": "OPERATION:O003-02"
+    },
+    {
+      "operation_id": "O003-03",
+      "order_id": "O003",
+      "process_id": "PRC004",
+      "sequence_number": 3,
+      "quantity": 10,
+      "required_tool_id": "T005",
+      "setup_time": 6.7,
+      "batch_size": 10,
+      "operation_complexity": 5,
+      "node_type": "Operation",
+      "entity_id": "O003-03",
+      "id": "OPERATION:O003-03"
+    },
+    {
+      "operation_id": "O003-04",
+      "order_id": "O003",
+      "process_id": "PRC003",
+      "sequence_number": 4,
+      "quantity": 10,
+      "required_tool_id": "T008",
+      "setup_time": 18.2,
+      "batch_size": 10,
+      "operation_complexity": 5,
+      "node_type": "Operation",
+      "entity_id": "O003-04",
+      "id": "OPERATION:O003-04"
+    },
+    {
+      "operation_id": "O003-05",
+      "order_id": "O003",
+      "process_id": "PRC005",
+      "sequence_number": 5,
+      "quantity": 10,
+      "required_tool_id": "T006",
+      "setup_time": 15.2,
+      "batch_size": 10,
+      "operation_complexity": 5,
+      "node_type": "Operation",
+      "entity_id": "O003-05",
+      "id": "OPERATION:O003-05"
+    },
+    {
+      "operation_id": "O003-06",
+      "order_id": "O003",
+      "process_id": "PRC006",
+      "sequence_number": 6,
+      "quantity": 10,
+      "required_tool_id": "T007",
+      "setup_time": 3.3,
+      "batch_size": 10,
+      "operation_complexity": 4,
+      "node_type": "Operation",
+      "entity_id": "O003-06",
+      "id": "OPERATION:O003-06"
+    },
+    {
+      "operation_id": "O004-01",
+      "order_id": "O004",
+      "process_id": "PRC001",
+      "sequence_number": 1,
+      "quantity": 25,
+      "required_tool_id": "T001",
+      "setup_time": 5.9,
+      "batch_size": 25,
+      "operation_complexity": 1,
+      "node_type": "Operation",
+      "entity_id": "O004-01",
+      "id": "OPERATION:O004-01"
+    },
+    {
+      "operation_id": "O004-02",
+      "order_id": "O004",
+      "process_id": "PRC003",
+      "sequence_number": 2,
+      "quantity": 25,
+      "required_tool_id": "T003",
+      "setup_time": 18.4,
+      "batch_size": 25,
+      "operation_complexity": 1,
+      "node_type": "Operation",
+      "entity_id": "O004-02",
+      "id": "OPERATION:O004-02"
+    },
+    {
+      "operation_id": "O004-03",
+      "order_id": "O004",
+      "process_id": "PRC004",
+      "sequence_number": 3,
+      "quantity": 25,
+      "required_tool_id": "T004",
+      "setup_time": 7.9,
+      "batch_size": 25,
+      "operation_complexity": 1,
+      "node_type": "Operation",
+      "entity_id": "O004-03",
+      "id": "OPERATION:O004-03"
+    },
+    {
+      "operation_id": "O004-04",
+      "order_id": "O004",
+      "process_id": "PRC006",
+      "sequence_number": 4,
+      "quantity": 25,
+      "required_tool_id": "T007",
+      "setup_time": 4.5,
+      "batch_size": 25,
+      "operation_complexity": 1,
+      "node_type": "Operation",
+      "entity_id": "O004-04",
+      "id": "OPERATION:O004-04"
+    },
+    {
+      "operation_id": "O005-01",
+      "order_id": "O005",
+      "process_id": "PRC001",
+      "sequence_number": 1,
+      "quantity": 12,
+      "required_tool_id": "T001",
+      "setup_time": 4.4,
+      "batch_size": 12,
+      "operation_complexity": 3,
+      "node_type": "Operation",
+      "entity_id": "O005-01",
+      "id": "OPERATION:O005-01"
+    },
+    {
+      "operation_id": "O005-02",
+      "order_id": "O005",
+      "process_id": "PRC003",
+      "sequence_number": 2,
+      "quantity": 12,
+      "required_tool_id": "T008",
+      "setup_time": 13.6,
+      "batch_size": 12,
+      "operation_complexity": 4,
+      "node_type": "Operation",
+      "entity_id": "O005-02",
+      "id": "OPERATION:O005-02"
+    },
+    {
+      "operation_id": "O005-03",
+      "order_id": "O005",
+      "process_id": "PRC002",
+      "sequence_number": 3,
+      "quantity": 12,
+      "required_tool_id": "T002",
+      "setup_time": 13.8,
+      "batch_size": 12,
+      "operation_complexity": 4,
+      "node_type": "Operation",
+      "entity_id": "O005-03",
+      "id": "OPERATION:O005-03"
+    },
+    {
+      "operation_id": "O005-04",
+      "order_id": "O005",
+      "process_id": "PRC004",
+      "sequence_number": 4,
+      "quantity": 12,
+      "required_tool_id": "T004",
+      "setup_time": 8.8,
+      "batch_size": 12,
+      "operation_complexity": 4,
+      "node_type": "Operation",
+      "entity_id": "O005-04",
+      "id": "OPERATION:O005-04"
+    },
+    {
+      "operation_id": "O005-05",
+      "order_id": "O005",
+      "process_id": "PRC005",
+      "sequence_number": 5,
+      "quantity": 12,
+      "required_tool_id": "T006",
+      "setup_time": 14.9,
+      "batch_size": 12,
+      "operation_complexity": 5,
+      "node_type": "Operation",
+      "entity_id": "O005-05",
+      "id": "OPERATION:O005-05"
+    },
+    {
+      "operation_id": "O005-06",
+      "order_id": "O005",
+      "process_id": "PRC006",
+      "sequence_number": 6,
+      "quantity": 12,
+      "required_tool_id": "T007",
+      "setup_time": 3.5,
+      "batch_size": 12,
+      "operation_complexity": 3,
+      "node_type": "Operation",
+      "entity_id": "O005-06",
+      "id": "OPERATION:O005-06"
+    },
+    {
+      "process_id": "PRC001",
+      "process_name": "Cutting",
+      "process_category": "Preparation",
+      "description": "Cutting raw stock to rough blank dimensions.",
+      "node_type": "Process",
+      "entity_id": "PRC001",
+      "id": "PROCESS:PRC001"
+    },
+    {
+      "process_id": "PRC002",
+      "process_name": "Turning",
+      "process_category": "Material Removal",
+      "description": "Rotational shaping of cylindrical surfaces and faces.",
+      "node_type": "Process",
+      "entity_id": "PRC002",
+      "id": "PROCESS:PRC002"
+    },
+    {
+      "process_id": "PRC003",
+      "process_name": "Milling",
+      "process_category": "Material Removal",
+      "description": "Multi-point rotary cutting of flat faces, slots, and pockets.",
+      "node_type": "Process",
+      "entity_id": "PRC003",
+      "id": "PROCESS:PRC003"
+    },
+    {
+      "process_id": "PRC004",
+      "process_name": "Drilling",
+      "process_category": "Material Removal",
+      "description": "Hole creation and precision bore processing.",
+      "node_type": "Process",
+      "entity_id": "PRC004",
+      "id": "PROCESS:PRC004"
+    },
+    {
+      "process_id": "PRC005",
+      "process_name": "Grinding",
+      "process_category": "Finishing",
+      "description": "Abrasive surface finishing for tight dimensional tolerances.",
+      "node_type": "Process",
+      "entity_id": "PRC005",
+      "id": "PROCESS:PRC005"
+    },
+    {
+      "process_id": "PRC006",
+      "process_name": "Inspection",
+      "process_category": "Quality Assurance",
+      "description": "Dimensional and visual verification before part release.",
+      "node_type": "Process",
+      "entity_id": "PRC006",
+      "id": "PROCESS:PRC006"
+    },
+    {
+      "material_id": "MAT001",
+      "material_name": "Aluminum",
+      "material_type": "Metal",
+      "hardness": 70.0,
+      "density": 2.7,
+      "unit_cost": 250.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT001",
+      "id": "MATERIAL:MAT001"
+    },
+    {
+      "material_id": "MAT002",
+      "material_name": "Mild Steel",
+      "material_type": "Metal",
+      "hardness": 125.0,
+      "density": 7.85,
+      "unit_cost": 140.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT002",
+      "id": "MATERIAL:MAT002"
+    },
+    {
+      "material_id": "MAT003",
+      "material_name": "Carbon Steel",
+      "material_type": "Metal",
+      "hardness": 180.0,
+      "density": 7.85,
+      "unit_cost": 180.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT003",
+      "id": "MATERIAL:MAT003"
+    },
+    {
+      "material_id": "MAT004",
+      "material_name": "Alloy Steel",
+      "material_type": "Metal",
+      "hardness": 240.0,
+      "density": 7.85,
+      "unit_cost": 310.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT004",
+      "id": "MATERIAL:MAT004"
+    },
+    {
+      "material_id": "MAT005",
+      "material_name": "Cast Iron",
+      "material_type": "Metal",
+      "hardness": 210.0,
+      "density": 7.2,
+      "unit_cost": 160.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT005",
+      "id": "MATERIAL:MAT005"
+    },
+    {
+      "material_id": "MAT006",
+      "material_name": "Stainless Steel",
+      "material_type": "Metal",
+      "hardness": 220.0,
+      "density": 7.9,
+      "unit_cost": 360.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT006",
+      "id": "MATERIAL:MAT006"
+    },
+    {
+      "material_id": "MAT007",
+      "material_name": "Brass",
+      "material_type": "Metal",
+      "hardness": 95.0,
+      "density": 8.5,
+      "unit_cost": 420.0,
+      "unit": "kg",
+      "node_type": "Material",
+      "entity_id": "MAT007",
+      "id": "MATERIAL:MAT007"
+    },
+    {
+      "tool_id": "T001",
+      "tool_name": "Stock Roughing Cutter",
+      "tool_type": "Cutter",
+      "condition_score": 0.89,
+      "remaining_life": 86.4,
+      "compatible_process": "PRC001",
+      "node_type": "Tool",
+      "entity_id": "T001",
+      "id": "TOOL:T001"
+    },
+    {
+      "tool_id": "T002",
+      "tool_name": "Carbide Turning Insert",
+      "tool_type": "Insert",
+      "condition_score": 0.79,
+      "remaining_life": 90.0,
+      "compatible_process": "PRC002",
+      "node_type": "Tool",
+      "entity_id": "T002",
+      "id": "TOOL:T002"
+    },
+    {
+      "tool_id": "T003",
+      "tool_name": "Carbide End Mill",
+      "tool_type": "Cutter",
+      "condition_score": 0.92,
+      "remaining_life": 140.3,
+      "compatible_process": "PRC003",
+      "node_type": "Tool",
+      "entity_id": "T003",
+      "id": "TOOL:T003"
+    },
+    {
+      "tool_id": "T004",
+      "tool_name": "HSS Twist Drill",
+      "tool_type": "DrillBit",
+      "condition_score": 0.96,
+      "remaining_life": 98.3,
+      "compatible_process": "PRC004",
+      "node_type": "Tool",
+      "entity_id": "T004",
+      "id": "TOOL:T004"
+    },
+    {
+      "tool_id": "T005",
+      "tool_name": "Carbide Indexable Drill",
+      "tool_type": "DrillBit",
+      "condition_score": 0.83,
+      "remaining_life": 81.0,
+      "compatible_process": "PRC004",
+      "node_type": "Tool",
+      "entity_id": "T005",
+      "id": "TOOL:T005"
+    },
+    {
+      "tool_id": "T006",
+      "tool_name": "Precision Grinding Wheel",
+      "tool_type": "GrindWheel",
+      "condition_score": 0.78,
+      "remaining_life": 107.6,
+      "compatible_process": "PRC005",
+      "node_type": "Tool",
+      "entity_id": "T006",
+      "id": "TOOL:T006"
+    },
+    {
+      "tool_id": "T007",
+      "tool_name": "Touch Probe Gauge",
+      "tool_type": "Gauge",
+      "condition_score": 0.73,
+      "remaining_life": 81.7,
+      "compatible_process": "PRC006",
+      "node_type": "Tool",
+      "entity_id": "T007",
+      "id": "TOOL:T007"
+    },
+    {
+      "tool_id": "T008",
+      "tool_name": "Face Mill Cutter",
+      "tool_type": "Cutter",
+      "condition_score": 0.9,
+      "remaining_life": 127.2,
+      "compatible_process": "PRC003",
+      "node_type": "Tool",
+      "entity_id": "T008",
+      "id": "TOOL:T008"
+    }
+  ],
+  "links": [
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M01",
+      "target_entity": "PRC001",
+      "capability_level": 1,
+      "source": "MACHINE:M01",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M01",
+      "target_entity": "PRC003",
+      "capability_level": 3,
+      "source": "MACHINE:M01",
+      "target": "PROCESS:PRC003"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M01",
+      "target_entity": "PRC004",
+      "capability_level": 2,
+      "source": "MACHINE:M01",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M01",
+      "target_entity": "PRC006",
+      "capability_level": 1,
+      "source": "MACHINE:M01",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M02",
+      "target_entity": "PRC001",
+      "capability_level": 1,
+      "source": "MACHINE:M02",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M02",
+      "target_entity": "PRC002",
+      "capability_level": 3,
+      "source": "MACHINE:M02",
+      "target": "PROCESS:PRC002"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M03",
+      "target_entity": "PRC004",
+      "capability_level": 3,
+      "source": "MACHINE:M03",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M04",
+      "target_entity": "PRC005",
+      "capability_level": 3,
+      "source": "MACHINE:M04",
+      "target": "PROCESS:PRC005"
+    },
+    {
+      "relationship": "HAS_CAPABILITY",
+      "source_entity": "M04",
+      "target_entity": "PRC006",
+      "capability_level": 1,
+      "source": "MACHINE:M04",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "MADE_FROM",
+      "source_entity": "PRD001",
+      "target_entity": "MAT003",
+      "source": "PRODUCT:PRD001",
+      "target": "MATERIAL:MAT003"
+    },
+    {
+      "relationship": "MADE_FROM",
+      "source_entity": "PRD002",
+      "target_entity": "MAT001",
+      "source": "PRODUCT:PRD002",
+      "target": "MATERIAL:MAT001"
+    },
+    {
+      "relationship": "MADE_FROM",
+      "source_entity": "PRD003",
+      "target_entity": "MAT004",
+      "source": "PRODUCT:PRD003",
+      "target": "MATERIAL:MAT004"
+    },
+    {
+      "relationship": "MADE_FROM",
+      "source_entity": "PRD004",
+      "target_entity": "MAT002",
+      "source": "PRODUCT:PRD004",
+      "target": "MATERIAL:MAT002"
+    },
+    {
+      "relationship": "MADE_FROM",
+      "source_entity": "PRD005",
+      "target_entity": "MAT005",
+      "source": "PRODUCT:PRD005",
+      "target": "MATERIAL:MAT005"
+    },
+    {
+      "relationship": "PRODUCES",
+      "source_entity": "O001",
+      "target_entity": "PRD001",
+      "source": "ORDER:O001",
+      "target": "PRODUCT:PRD001"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O001",
+      "target_entity": "O001-01",
+      "source": "ORDER:O001",
+      "target": "OPERATION:O001-01"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O001",
+      "target_entity": "O001-02",
+      "source": "ORDER:O001",
+      "target": "OPERATION:O001-02"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O001",
+      "target_entity": "O001-03",
+      "source": "ORDER:O001",
+      "target": "OPERATION:O001-03"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O001",
+      "target_entity": "O001-04",
+      "source": "ORDER:O001",
+      "target": "OPERATION:O001-04"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O001",
+      "target_entity": "O001-05",
+      "source": "ORDER:O001",
+      "target": "OPERATION:O001-05"
+    },
+    {
+      "relationship": "PRODUCES",
+      "source_entity": "O002",
+      "target_entity": "PRD002",
+      "source": "ORDER:O002",
+      "target": "PRODUCT:PRD002"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O002",
+      "target_entity": "O002-01",
+      "source": "ORDER:O002",
+      "target": "OPERATION:O002-01"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O002",
+      "target_entity": "O002-02",
+      "source": "ORDER:O002",
+      "target": "OPERATION:O002-02"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O002",
+      "target_entity": "O002-03",
+      "source": "ORDER:O002",
+      "target": "OPERATION:O002-03"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O002",
+      "target_entity": "O002-04",
+      "source": "ORDER:O002",
+      "target": "OPERATION:O002-04"
+    },
+    {
+      "relationship": "PRODUCES",
+      "source_entity": "O003",
+      "target_entity": "PRD003",
+      "source": "ORDER:O003",
+      "target": "PRODUCT:PRD003"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O003",
+      "target_entity": "O003-01",
+      "source": "ORDER:O003",
+      "target": "OPERATION:O003-01"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O003",
+      "target_entity": "O003-02",
+      "source": "ORDER:O003",
+      "target": "OPERATION:O003-02"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O003",
+      "target_entity": "O003-03",
+      "source": "ORDER:O003",
+      "target": "OPERATION:O003-03"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O003",
+      "target_entity": "O003-04",
+      "source": "ORDER:O003",
+      "target": "OPERATION:O003-04"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O003",
+      "target_entity": "O003-05",
+      "source": "ORDER:O003",
+      "target": "OPERATION:O003-05"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O003",
+      "target_entity": "O003-06",
+      "source": "ORDER:O003",
+      "target": "OPERATION:O003-06"
+    },
+    {
+      "relationship": "PRODUCES",
+      "source_entity": "O004",
+      "target_entity": "PRD004",
+      "source": "ORDER:O004",
+      "target": "PRODUCT:PRD004"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O004",
+      "target_entity": "O004-01",
+      "source": "ORDER:O004",
+      "target": "OPERATION:O004-01"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O004",
+      "target_entity": "O004-02",
+      "source": "ORDER:O004",
+      "target": "OPERATION:O004-02"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O004",
+      "target_entity": "O004-03",
+      "source": "ORDER:O004",
+      "target": "OPERATION:O004-03"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O004",
+      "target_entity": "O004-04",
+      "source": "ORDER:O004",
+      "target": "OPERATION:O004-04"
+    },
+    {
+      "relationship": "PRODUCES",
+      "source_entity": "O005",
+      "target_entity": "PRD005",
+      "source": "ORDER:O005",
+      "target": "PRODUCT:PRD005"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O005",
+      "target_entity": "O005-01",
+      "source": "ORDER:O005",
+      "target": "OPERATION:O005-01"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O005",
+      "target_entity": "O005-02",
+      "source": "ORDER:O005",
+      "target": "OPERATION:O005-02"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O005",
+      "target_entity": "O005-03",
+      "source": "ORDER:O005",
+      "target": "OPERATION:O005-03"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O005",
+      "target_entity": "O005-04",
+      "source": "ORDER:O005",
+      "target": "OPERATION:O005-04"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O005",
+      "target_entity": "O005-05",
+      "source": "ORDER:O005",
+      "target": "OPERATION:O005-05"
+    },
+    {
+      "relationship": "CONTAINS",
+      "source_entity": "O005",
+      "target_entity": "O005-06",
+      "source": "ORDER:O005",
+      "target": "OPERATION:O005-06"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O001-01",
+      "target_entity": "PRC001",
+      "source": "OPERATION:O001-01",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O001-01",
+      "target_entity": "T001",
+      "source": "OPERATION:O001-01",
+      "target": "TOOL:T001"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O001-01",
+      "target_entity": "O001-02",
+      "source": "OPERATION:O001-01",
+      "target": "OPERATION:O001-02"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-01",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.71,
+      "capability_level": 1,
+      "source": "OPERATION:O001-01",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-01",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.78,
+      "capability_level": 1,
+      "source": "OPERATION:O001-01",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O001-02",
+      "target_entity": "PRC002",
+      "source": "OPERATION:O001-02",
+      "target": "PROCESS:PRC002"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O001-02",
+      "target_entity": "T002",
+      "source": "OPERATION:O001-02",
+      "target": "TOOL:T002"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O001-02",
+      "target_entity": "O001-03",
+      "source": "OPERATION:O001-02",
+      "target": "OPERATION:O001-03"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-02",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.96,
+      "capability_level": 3,
+      "source": "OPERATION:O001-02",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O001-03",
+      "target_entity": "PRC004",
+      "source": "OPERATION:O001-03",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O001-03",
+      "target_entity": "T004",
+      "source": "OPERATION:O001-03",
+      "target": "TOOL:T004"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O001-03",
+      "target_entity": "O001-04",
+      "source": "OPERATION:O001-03",
+      "target": "OPERATION:O001-04"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-03",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.78,
+      "capability_level": 2,
+      "source": "OPERATION:O001-03",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-03",
+      "target_entity": "M03",
+      "compatible": true,
+      "compatibility_score": 0.96,
+      "capability_level": 3,
+      "source": "OPERATION:O001-03",
+      "target": "MACHINE:M03"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O001-04",
+      "target_entity": "PRC005",
+      "source": "OPERATION:O001-04",
+      "target": "PROCESS:PRC005"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O001-04",
+      "target_entity": "T006",
+      "source": "OPERATION:O001-04",
+      "target": "TOOL:T006"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O001-04",
+      "target_entity": "O001-05",
+      "source": "OPERATION:O001-04",
+      "target": "OPERATION:O001-05"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-04",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.97,
+      "capability_level": 3,
+      "source": "OPERATION:O001-04",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O001-05",
+      "target_entity": "PRC006",
+      "source": "OPERATION:O001-05",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O001-05",
+      "target_entity": "T007",
+      "source": "OPERATION:O001-05",
+      "target": "TOOL:T007"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-05",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O001-05",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O001-05",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.73,
+      "capability_level": 1,
+      "source": "OPERATION:O001-05",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O002-01",
+      "target_entity": "PRC001",
+      "source": "OPERATION:O002-01",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O002-01",
+      "target_entity": "T001",
+      "source": "OPERATION:O002-01",
+      "target": "TOOL:T001"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O002-01",
+      "target_entity": "O002-02",
+      "source": "OPERATION:O002-01",
+      "target": "OPERATION:O002-02"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-01",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.69,
+      "capability_level": 1,
+      "source": "OPERATION:O002-01",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-01",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O002-01",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O002-02",
+      "target_entity": "PRC003",
+      "source": "OPERATION:O002-02",
+      "target": "PROCESS:PRC003"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O002-02",
+      "target_entity": "T008",
+      "source": "OPERATION:O002-02",
+      "target": "TOOL:T008"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O002-02",
+      "target_entity": "O002-03",
+      "source": "OPERATION:O002-02",
+      "target": "OPERATION:O002-03"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-02",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.94,
+      "capability_level": 3,
+      "source": "OPERATION:O002-02",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O002-03",
+      "target_entity": "PRC004",
+      "source": "OPERATION:O002-03",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O002-03",
+      "target_entity": "T005",
+      "source": "OPERATION:O002-03",
+      "target": "TOOL:T005"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O002-03",
+      "target_entity": "O002-04",
+      "source": "OPERATION:O002-03",
+      "target": "OPERATION:O002-04"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-03",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.76,
+      "capability_level": 2,
+      "source": "OPERATION:O002-03",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-03",
+      "target_entity": "M03",
+      "compatible": true,
+      "compatibility_score": 0.98,
+      "capability_level": 3,
+      "source": "OPERATION:O002-03",
+      "target": "MACHINE:M03"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O002-04",
+      "target_entity": "PRC006",
+      "source": "OPERATION:O002-04",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O002-04",
+      "target_entity": "T007",
+      "source": "OPERATION:O002-04",
+      "target": "TOOL:T007"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-04",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O002-04",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O002-04",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O002-04",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O003-01",
+      "target_entity": "PRC001",
+      "source": "OPERATION:O003-01",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O003-01",
+      "target_entity": "T001",
+      "source": "OPERATION:O003-01",
+      "target": "TOOL:T001"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O003-01",
+      "target_entity": "O003-02",
+      "source": "OPERATION:O003-01",
+      "target": "OPERATION:O003-02"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-01",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.71,
+      "capability_level": 1,
+      "source": "OPERATION:O003-01",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-01",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.72,
+      "capability_level": 1,
+      "source": "OPERATION:O003-01",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O003-02",
+      "target_entity": "PRC002",
+      "source": "OPERATION:O003-02",
+      "target": "PROCESS:PRC002"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O003-02",
+      "target_entity": "T002",
+      "source": "OPERATION:O003-02",
+      "target": "TOOL:T002"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O003-02",
+      "target_entity": "O003-03",
+      "source": "OPERATION:O003-02",
+      "target": "OPERATION:O003-03"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-02",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.97,
+      "capability_level": 3,
+      "source": "OPERATION:O003-02",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O003-03",
+      "target_entity": "PRC004",
+      "source": "OPERATION:O003-03",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O003-03",
+      "target_entity": "T005",
+      "source": "OPERATION:O003-03",
+      "target": "TOOL:T005"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O003-03",
+      "target_entity": "O003-04",
+      "source": "OPERATION:O003-03",
+      "target": "OPERATION:O003-04"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-03",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 2,
+      "source": "OPERATION:O003-03",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-03",
+      "target_entity": "M03",
+      "compatible": true,
+      "compatibility_score": 0.94,
+      "capability_level": 3,
+      "source": "OPERATION:O003-03",
+      "target": "MACHINE:M03"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O003-04",
+      "target_entity": "PRC003",
+      "source": "OPERATION:O003-04",
+      "target": "PROCESS:PRC003"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O003-04",
+      "target_entity": "T008",
+      "source": "OPERATION:O003-04",
+      "target": "TOOL:T008"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O003-04",
+      "target_entity": "O003-05",
+      "source": "OPERATION:O003-04",
+      "target": "OPERATION:O003-05"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-04",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.93,
+      "capability_level": 3,
+      "source": "OPERATION:O003-04",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O003-05",
+      "target_entity": "PRC005",
+      "source": "OPERATION:O003-05",
+      "target": "PROCESS:PRC005"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O003-05",
+      "target_entity": "T006",
+      "source": "OPERATION:O003-05",
+      "target": "TOOL:T006"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O003-05",
+      "target_entity": "O003-06",
+      "source": "OPERATION:O003-05",
+      "target": "OPERATION:O003-06"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-05",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.95,
+      "capability_level": 3,
+      "source": "OPERATION:O003-05",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O003-06",
+      "target_entity": "PRC006",
+      "source": "OPERATION:O003-06",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O003-06",
+      "target_entity": "T007",
+      "source": "OPERATION:O003-06",
+      "target": "TOOL:T007"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-06",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.69,
+      "capability_level": 1,
+      "source": "OPERATION:O003-06",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O003-06",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O003-06",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O004-01",
+      "target_entity": "PRC001",
+      "source": "OPERATION:O004-01",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O004-01",
+      "target_entity": "T001",
+      "source": "OPERATION:O004-01",
+      "target": "TOOL:T001"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O004-01",
+      "target_entity": "O004-02",
+      "source": "OPERATION:O004-01",
+      "target": "OPERATION:O004-02"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-01",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O004-01",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-01",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.74,
+      "capability_level": 1,
+      "source": "OPERATION:O004-01",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O004-02",
+      "target_entity": "PRC003",
+      "source": "OPERATION:O004-02",
+      "target": "PROCESS:PRC003"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O004-02",
+      "target_entity": "T003",
+      "source": "OPERATION:O004-02",
+      "target": "TOOL:T003"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O004-02",
+      "target_entity": "O004-03",
+      "source": "OPERATION:O004-02",
+      "target": "OPERATION:O004-03"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-02",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.93,
+      "capability_level": 3,
+      "source": "OPERATION:O004-02",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O004-03",
+      "target_entity": "PRC004",
+      "source": "OPERATION:O004-03",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O004-03",
+      "target_entity": "T004",
+      "source": "OPERATION:O004-03",
+      "target": "TOOL:T004"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O004-03",
+      "target_entity": "O004-04",
+      "source": "OPERATION:O004-03",
+      "target": "OPERATION:O004-04"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-03",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.81,
+      "capability_level": 2,
+      "source": "OPERATION:O004-03",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-03",
+      "target_entity": "M03",
+      "compatible": true,
+      "compatibility_score": 0.95,
+      "capability_level": 3,
+      "source": "OPERATION:O004-03",
+      "target": "MACHINE:M03"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O004-04",
+      "target_entity": "PRC006",
+      "source": "OPERATION:O004-04",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O004-04",
+      "target_entity": "T007",
+      "source": "OPERATION:O004-04",
+      "target": "TOOL:T007"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-04",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.7,
+      "capability_level": 1,
+      "source": "OPERATION:O004-04",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O004-04",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.72,
+      "capability_level": 1,
+      "source": "OPERATION:O004-04",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O005-01",
+      "target_entity": "PRC001",
+      "source": "OPERATION:O005-01",
+      "target": "PROCESS:PRC001"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O005-01",
+      "target_entity": "T001",
+      "source": "OPERATION:O005-01",
+      "target": "TOOL:T001"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O005-01",
+      "target_entity": "O005-02",
+      "source": "OPERATION:O005-01",
+      "target": "OPERATION:O005-02"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-01",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.7,
+      "capability_level": 1,
+      "source": "OPERATION:O005-01",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-01",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.76,
+      "capability_level": 1,
+      "source": "OPERATION:O005-01",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O005-02",
+      "target_entity": "PRC003",
+      "source": "OPERATION:O005-02",
+      "target": "PROCESS:PRC003"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O005-02",
+      "target_entity": "T008",
+      "source": "OPERATION:O005-02",
+      "target": "TOOL:T008"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O005-02",
+      "target_entity": "O005-03",
+      "source": "OPERATION:O005-02",
+      "target": "OPERATION:O005-03"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-02",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.97,
+      "capability_level": 3,
+      "source": "OPERATION:O005-02",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O005-03",
+      "target_entity": "PRC002",
+      "source": "OPERATION:O005-03",
+      "target": "PROCESS:PRC002"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O005-03",
+      "target_entity": "T002",
+      "source": "OPERATION:O005-03",
+      "target": "TOOL:T002"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O005-03",
+      "target_entity": "O005-04",
+      "source": "OPERATION:O005-03",
+      "target": "OPERATION:O005-04"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-03",
+      "target_entity": "M02",
+      "compatible": true,
+      "compatibility_score": 0.95,
+      "capability_level": 3,
+      "source": "OPERATION:O005-03",
+      "target": "MACHINE:M02"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O005-04",
+      "target_entity": "PRC004",
+      "source": "OPERATION:O005-04",
+      "target": "PROCESS:PRC004"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O005-04",
+      "target_entity": "T004",
+      "source": "OPERATION:O005-04",
+      "target": "TOOL:T004"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O005-04",
+      "target_entity": "O005-05",
+      "source": "OPERATION:O005-04",
+      "target": "OPERATION:O005-05"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-04",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.73,
+      "capability_level": 2,
+      "source": "OPERATION:O005-04",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-04",
+      "target_entity": "M03",
+      "compatible": true,
+      "compatibility_score": 0.94,
+      "capability_level": 3,
+      "source": "OPERATION:O005-04",
+      "target": "MACHINE:M03"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O005-05",
+      "target_entity": "PRC005",
+      "source": "OPERATION:O005-05",
+      "target": "PROCESS:PRC005"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O005-05",
+      "target_entity": "T006",
+      "source": "OPERATION:O005-05",
+      "target": "TOOL:T006"
+    },
+    {
+      "relationship": "NEXT_OPERATION",
+      "source_entity": "O005-05",
+      "target_entity": "O005-06",
+      "source": "OPERATION:O005-05",
+      "target": "OPERATION:O005-06"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-05",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.98,
+      "capability_level": 3,
+      "source": "OPERATION:O005-05",
+      "target": "MACHINE:M04"
+    },
+    {
+      "relationship": "REQUIRES_PROCESS",
+      "source_entity": "O005-06",
+      "target_entity": "PRC006",
+      "source": "OPERATION:O005-06",
+      "target": "PROCESS:PRC006"
+    },
+    {
+      "relationship": "REQUIRES_TOOL",
+      "source_entity": "O005-06",
+      "target_entity": "T007",
+      "source": "OPERATION:O005-06",
+      "target": "TOOL:T007"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-06",
+      "target_entity": "M01",
+      "compatible": true,
+      "compatibility_score": 0.72,
+      "capability_level": 1,
+      "source": "OPERATION:O005-06",
+      "target": "MACHINE:M01"
+    },
+    {
+      "relationship": "CAN_RUN_ON",
+      "source_entity": "O005-06",
+      "target_entity": "M04",
+      "compatible": true,
+      "compatibility_score": 0.78,
+      "capability_level": 1,
+      "source": "OPERATION:O005-06",
+      "target": "MACHINE:M04"
+    }
+  ]
+}

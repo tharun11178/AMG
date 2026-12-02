@@ -1,0 +1,196 @@
+{
+  "graph_type": "nx.DiGraph",
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "info": {
+      "total_nodes": 60,
+      "total_edges": 154,
+      "nodes_by_type": {
+        "Machine": 4,
+        "Product": 5,
+        "Order": 5,
+        "Operation": 25,
+        "Process": 6,
+        "Material": 7,
+        "Tool": 8
+      },
+      "edges_by_relationship": {
+        "HAS_CAPABILITY": 9,
+        "MADE_FROM": 5,
+        "PRODUCES": 5,
+        "CONTAINS": 25,
+        "REQUIRES_PROCESS": 25,
+        "REQUIRES_TOOL": 25,
+        "NEXT_OPERATION": 20,
+        "CAN_RUN_ON": 40
+      },
+      "precedence_is_dag": true
+    }
+  },
+  "analysis": {
+    "total_nodes": 60,
+    "total_edges": 154,
+    "nodes_by_entity_type": {
+      "Machine": 4,
+      "Product": 5,
+      "Order": 5,
+      "Operation": 25,
+      "Process": 6,
+      "Material": 7,
+      "Tool": 8
+    },
+    "edges_by_relationship_type": {
+      "HAS_CAPABILITY": 9,
+      "MADE_FROM": 5,
+      "PRODUCES": 5,
+      "CONTAINS": 25,
+      "REQUIRES_PROCESS": 25,
+      "REQUIRES_TOOL": 25,
+      "NEXT_OPERATION": 20,
+      "CAN_RUN_ON": 40
+    },
+    "degree_statistics": {
+      "min_degree": 0,
+      "max_degree": 23,
+      "mean_degree": 5.133,
+      "mean_in_degree": 2.567,
+      "mean_out_degree": 2.567
+    },
+    "fjsp_flexibility": {
+      "total_operations": 25,
+      "operations_with_multiple_compatible_machines": 15,
+      "flexibility_ratio": 0.6,
+      "mean_compatible_machines_per_op": 1.6,
+      "flexible_operations_sample": [
+        {
+          "operation_id": "O001-01",
+          "process_id": "PRC001",
+          "compatible_machines": [
+            "M01",
+            "M02"
+          ]
+        },
+        {
+          "operation_id": "O001-03",
+          "process_id": "PRC004",
+          "compatible_machines": [
+            "M01",
+            "M03"
+          ]
+        },
+        {
+          "operation_id": "O001-05",
+          "process_id": "PRC006",
+          "compatible_machines": [
+            "M01",
+            "M04"
+          ]
+        },
+        {
+          "operation_id": "O002-01",
+          "process_id": "PRC001",
+          "compatible_machines": [
+            "M01",
+            "M02"
+          ]
+        },
+        {
+          "operation_id": "O002-03",
+          "process_id": "PRC004",
+          "compatible_machines": [
+            "M01",
+            "M03"
+          ]
+        },
+        {
+          "operation_id": "O002-04",
+          "process_id": "PRC006",
+          "compatible_machines": [
+            "M01",
+            "M04"
+          ]
+        },
+        {
+          "operation_id": "O003-01",
+          "process_id": "PRC001",
+          "compatible_machines": [
+            "M01",
+            "M02"
+          ]
+        },
+        {
+          "operation_id": "O003-03",
+          "process_id": "PRC004",
+          "compatible_machines": [
+            "M01",
+            "M03"
+          ]
+        },
+        {
+          "operation_id": "O003-06",
+          "process_id": "PRC006",
+          "compatible_machines": [
+            "M01",
+            "M04"
+          ]
+        },
+        {
+          "operation_id": "O004-01",
+          "process_id": "PRC001",
+          "compatible_machines": [
+            "M01",
+            "M02"
+          ]
+        }
+      ]
+    },
+    "machine_capability_counts": {
+      "M01": {
+        "count": 4,
+        "processes": [
+          "Cutting",
+          "Drilling",
+          "Inspection",
+          "Milling"
+        ]
+      },
+      "M02": {
+        "count": 2,
+        "processes": [
+          "Cutting",
+          "Turning"
+        ]
+      },
+      "M03": {
+        "count": 1,
+        "processes": [
+          "Drilling"
+        ]
+      },
+      "M04": {
+        "count": 2,
+        "processes": [
+          "Grinding",
+          "Inspection"
+        ]
+      }
+    },
+    "route_statistics": {
+      "total_orders": 5,
+      "min_ops_per_order": 4,
+      "max_ops_per_order": 6,
+      "mean_ops_per_order": 5
+    },
+    "precedence_statistics": {
+      "precedence_edge_count": 20,
+      "is_dag": true,
+      "longest_chain_ops": 6
+    },
+    "connectivity": {
+      "weakly_connected_components": 3,
+      "undirected_connected_components": 3
+    }
+  }
+}

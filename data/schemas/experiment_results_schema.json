@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Experiment Results Schema",
+  "description": "Schema definition for experiment_results.csv (Comparative Research Evaluation).",
+  "type": "object",
+  "required": [
+    "experiment_id",
+    "scenario_id",
+    "algorithm_name",
+    "makespan",
+    "total_tardiness",
+    "on_time_orders",
+    "machine_utilization",
+    "total_cost",
+    "total_energy",
+    "runtime_seconds",
+    "feasibility"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^EXP[0-9]{3,6}$",
+      "description": "Unique experiment result ID (e.g., EXP001)."
+    },
+    "simulation_id": {
+      "type": ["string", "null"],
+      "pattern": "^SIM[0-9]{3,6}$",
+      "description": "Optional foreign key referencing simulation_runs.simulation_id."
+    },
+    "scenario_id": {
+      "type": "string",
+      "pattern": "^SC[0-9]{3,5}$",
+      "description": "Scenario identifier."
+    },
+    "algorithm_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Evaluated algorithm (FCFS, SPT, EDD, GA, NSGA2, FULL_RESCHEDULE, SELECTIVE_REPAIR)."
+    },
+    "makespan": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Actual simulated makespan in minutes."
+    },
+    "total_tardiness": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Actual total tardiness in minutes."
+    },
+    "on_time_orders": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Count of orders completed on or before due_time."
+    },
+    "machine_utilization": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "description": "Average machine busy percentage (0-100)."
+    },
+    "total_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Actual total production cost in INR."
+    },
+    "total_energy": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Actual total energy in kWh."
+    },
+    "schedule_stability": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Optional schedule stability index (0-1; higher = fewer unnecessary changes)."
+    },
+    "recovery_time": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Optional rescheduling recovery compute time in seconds."
+    },
+    "runtime_seconds": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Total algorithm execution wall-clock runtime in seconds."
+    },
+    "feasibility": {
+      "type": "boolean",
+      "description": "True if validated feasible by independent Schedule Validator."
+    }
+  }
+}

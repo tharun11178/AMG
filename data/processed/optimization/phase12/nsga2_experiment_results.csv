@@ -1,0 +1,6 @@
+experiment_id,random_seed,population_size,generations_executed,pareto_front_size,min_makespan,min_tardiness,min_cost,min_energy,hypervolume_norm,spacing,gd_vs_empirical_ref,igd_vs_empirical_ref,feasibility_rate,infeasible_candidates_seen,total_repairs_recorded,runtime_seconds,estimation_source
+NSGA2_v1_S42,42,50,100,14,406.63,0.0,6385.7,98.575,0.372367,0.007729,0.004449,0.003425,1.0,0,622,10.7865,ml_selected_linear_regression
+NSGA2_v1_S101,101,50,100,12,406.63,0.0,6385.7,98.575,0.37227,0.009592,0.004715,0.005852,1.0,0,608,10.7503,ml_selected_linear_regression
+NSGA2_v1_S202,202,50,100,15,406.63,0.0,6385.7,98.575,0.372385,0.007549,0.004006,0.002265,1.0,0,596,9.95,ml_selected_linear_regression
+NSGA2_v1_S303,303,50,100,11,406.63,0.0,6385.7,98.575,0.372379,0.012543,0.000684,0.005396,1.0,0,583,10.8246,ml_selected_linear_regression
+NSGA2_v1_S404,404,50,100,14,406.63,0.0,6385.7,98.575,0.372488,0.009176,0.0,0.0,1.0,0,569,9.8486,ml_selected_linear_regression

@@ -1,0 +1,5 @@
+schedule_id,parent_schedule_id,scenario_id,algorithm,schedule_stage,schedule_version,creation_time,makespan,total_tardiness,total_cost,total_energy,feasibility
+SCH001,,SC001,FCFS,BASELINE,1,0.0,471.53,0.0,7002.31,108.852,True
+SCH002,,SC001,SPT,BASELINE,2,0.0,874.64,403.39,7411.83,115.681,True
+SCH003,,SC001,EDD,BASELINE,3,0.0,740.93,0.0,7427.51,115.945,True
+SCH004,,SC001,PRIORITY,BASELINE,4,0.0,740.93,200.93,7427.51,115.945,True

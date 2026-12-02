@@ -1,0 +1,1646 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d50" for="edge" attr.name="compatibility_score" attr.type="double" />
+  <key id="d49" for="edge" attr.name="compatible" attr.type="boolean" />
+  <key id="d48" for="edge" attr.name="capability_level" attr.type="long" />
+  <key id="d47" for="edge" attr.name="target_entity" attr.type="string" />
+  <key id="d46" for="edge" attr.name="source_entity" attr.type="string" />
+  <key id="d45" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="d44" for="node" attr.name="compatible_process" attr.type="string" />
+  <key id="d43" for="node" attr.name="remaining_life" attr.type="double" />
+  <key id="d42" for="node" attr.name="condition_score" attr.type="double" />
+  <key id="d41" for="node" attr.name="tool_type" attr.type="string" />
+  <key id="d40" for="node" attr.name="tool_name" attr.type="string" />
+  <key id="d39" for="node" attr.name="tool_id" attr.type="string" />
+  <key id="d38" for="node" attr.name="unit" attr.type="string" />
+  <key id="d37" for="node" attr.name="unit_cost" attr.type="double" />
+  <key id="d36" for="node" attr.name="density" attr.type="double" />
+  <key id="d35" for="node" attr.name="hardness" attr.type="double" />
+  <key id="d34" for="node" attr.name="material_type" attr.type="string" />
+  <key id="d33" for="node" attr.name="material_name" attr.type="string" />
+  <key id="d32" for="node" attr.name="process_category" attr.type="string" />
+  <key id="d31" for="node" attr.name="process_name" attr.type="string" />
+  <key id="d30" for="node" attr.name="operation_complexity" attr.type="long" />
+  <key id="d29" for="node" attr.name="batch_size" attr.type="long" />
+  <key id="d28" for="node" attr.name="setup_time" attr.type="double" />
+  <key id="d27" for="node" attr.name="required_tool_id" attr.type="string" />
+  <key id="d26" for="node" attr.name="sequence_number" attr.type="long" />
+  <key id="d25" for="node" attr.name="process_id" attr.type="string" />
+  <key id="d24" for="node" attr.name="operation_id" attr.type="string" />
+  <key id="d23" for="node" attr.name="order_status" attr.type="string" />
+  <key id="d22" for="node" attr.name="priority" attr.type="long" />
+  <key id="d21" for="node" attr.name="due_time" attr.type="double" />
+  <key id="d20" for="node" attr.name="release_time" attr.type="double" />
+  <key id="d19" for="node" attr.name="quantity" attr.type="long" />
+  <key id="d18" for="node" attr.name="order_id" attr.type="string" />
+  <key id="d17" for="node" attr.name="description" attr.type="string" />
+  <key id="d16" for="node" attr.name="weight_kg" attr.type="double" />
+  <key id="d15" for="node" attr.name="complexity" attr.type="long" />
+  <key id="d14" for="node" attr.name="material_id" attr.type="string" />
+  <key id="d13" for="node" attr.name="product_name" attr.type="string" />
+  <key id="d12" for="node" attr.name="product_id" attr.type="string" />
+  <key id="d11" for="node" attr.name="entity_id" attr.type="string" />
+  <key id="d10" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d9" for="node" attr.name="status" attr.type="string" />
+  <key id="d8" for="node" attr.name="machine_age" attr.type="long" />
+  <key id="d7" for="node" attr.name="availability" attr.type="double" />
+  <key id="d6" for="node" attr.name="reliability" attr.type="double" />
+  <key id="d5" for="node" attr.name="power_kw" attr.type="double" />
+  <key id="d4" for="node" attr.name="hourly_cost" attr.type="double" />
+  <key id="d3" for="node" attr.name="speed_factor" attr.type="double" />
+  <key id="d2" for="node" attr.name="machine_type" attr.type="string" />
+  <key id="d1" for="node" attr.name="machine_name" attr.type="string" />
+  <key id="d0" for="node" attr.name="machine_id" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="MACHINE:M01">
+      <data key="d0">M01</data>
+      <data key="d1">CNC Milling</data>
+      <data key="d2">Milling</data>
+      <data key="d3">1.0</data>
+      <data key="d4">500.0</data>
+      <data key="d5">8.0</data>
+      <data key="d6">0.95</data>
+      <data key="d7">0.98</data>
+      <data key="d8">5</data>
+      <data key="d9">IDLE</data>
+      <data key="d10">Machine</data>
+      <data key="d11">M01</data>
+    </node>
+    <node id="MACHINE:M02">
+      <data key="d0">M02</data>
+      <data key="d1">CNC Lathe</data>
+      <data key="d2">Turning</data>
+      <data key="d3">1.1</data>
+      <data key="d4">450.0</data>
+      <data key="d5">7.0</data>
+      <data key="d6">0.96</data>
+      <data key="d7">0.97</data>
+      <data key="d8">4</data>
+      <data key="d9">IDLE</data>
+      <data key="d10">Machine</data>
+      <data key="d11">M02</data>
+    </node>
+    <node id="MACHINE:M03">
+      <data key="d0">M03</data>
+      <data key="d1">Drilling Machine</data>
+      <data key="d2">Drilling</data>
+      <data key="d3">0.9</data>
+      <data key="d4">250.0</data>
+      <data key="d5">4.0</data>
+      <data key="d6">0.94</data>
+      <data key="d7">0.96</data>
+      <data key="d8">7</data>
+      <data key="d9">IDLE</data>
+      <data key="d10">Machine</data>
+      <data key="d11">M03</data>
+    </node>
+    <node id="MACHINE:M04">
+      <data key="d0">M04</data>
+      <data key="d1">Grinding Machine</data>
+      <data key="d2">Grinding</data>
+      <data key="d3">1.0</data>
+      <data key="d4">350.0</data>
+      <data key="d5">5.0</data>
+      <data key="d6">0.95</data>
+      <data key="d7">0.98</data>
+      <data key="d8">6</data>
+      <data key="d9">IDLE</data>
+      <data key="d10">Machine</data>
+      <data key="d11">M04</data>
+    </node>
+    <node id="PRODUCT:PRD001">
+      <data key="d12">PRD001</data>
+      <data key="d13">Shaft</data>
+      <data key="d14">MAT003</data>
+      <data key="d15">3</data>
+      <data key="d16">2.5</data>
+      <data key="d17">Cylindrical power-transmission shaft requiring turning, drilling, and grinding.</data>
+      <data key="d10">Product</data>
+      <data key="d11">PRD001</data>
+    </node>
+    <node id="PRODUCT:PRD002">
+      <data key="d12">PRD002</data>
+      <data key="d13">Bracket</data>
+      <data key="d14">MAT001</data>
+      <data key="d15">2</data>
+      <data key="d16">1.2</data>
+      <data key="d17">Structural mounting bracket with milled faces and fastener holes.</data>
+      <data key="d10">Product</data>
+      <data key="d11">PRD002</data>
+    </node>
+    <node id="PRODUCT:PRD003">
+      <data key="d12">PRD003</data>
+      <data key="d13">Gear</data>
+      <data key="d14">MAT004</data>
+      <data key="d15">5</data>
+      <data key="d16">3.1</data>
+      <data key="d17">Precision mechanical gear requiring turning, drilling, milling, and grinding.</data>
+      <data key="d10">Product</data>
+      <data key="d11">PRD003</data>
+    </node>
+    <node id="PRODUCT:PRD004">
+      <data key="d12">PRD004</data>
+      <data key="d13">Plate</data>
+      <data key="d14">MAT002</data>
+      <data key="d15">1</data>
+      <data key="d16">4.0</data>
+      <data key="d17">Flat mounting plate requiring face milling and hole drilling.</data>
+      <data key="d10">Product</data>
+      <data key="d11">PRD004</data>
+    </node>
+    <node id="PRODUCT:PRD005">
+      <data key="d12">PRD005</data>
+      <data key="d13">Housing</data>
+      <data key="d14">MAT005</data>
+      <data key="d15">4</data>
+      <data key="d16">6.5</data>
+      <data key="d17">Complex cast enclosure requiring multi-face milling, turning, drilling, and grinding.</data>
+      <data key="d10">Product</data>
+      <data key="d11">PRD005</data>
+    </node>
+    <node id="ORDER:O001">
+      <data key="d18">O001</data>
+      <data key="d12">PRD001</data>
+      <data key="d19">20</data>
+      <data key="d20">0.0</data>
+      <data key="d21">480.0</data>
+      <data key="d22">3</data>
+      <data key="d23">PENDING</data>
+      <data key="d10">Order</data>
+      <data key="d11">O001</data>
+    </node>
+    <node id="ORDER:O002">
+      <data key="d18">O002</data>
+      <data key="d12">PRD002</data>
+      <data key="d19">15</data>
+      <data key="d20">30.0</data>
+      <data key="d21">600.0</data>
+      <data key="d22">2</data>
+      <data key="d23">PENDING</data>
+      <data key="d10">Order</data>
+      <data key="d11">O002</data>
+    </node>
+    <node id="ORDER:O003">
+      <data key="d18">O003</data>
+      <data key="d12">PRD003</data>
+      <data key="d19">10</data>
+      <data key="d20">60.0</data>
+      <data key="d21">720.0</data>
+      <data key="d22">2</data>
+      <data key="d23">PENDING</data>
+      <data key="d10">Order</data>
+      <data key="d11">O003</data>
+    </node>
+    <node id="ORDER:O004">
+      <data key="d18">O004</data>
+      <data key="d12">PRD004</data>
+      <data key="d19">25</data>
+      <data key="d20">0.0</data>
+      <data key="d21">540.0</data>
+      <data key="d22">1</data>
+      <data key="d23">PENDING</data>
+      <data key="d10">Order</data>
+      <data key="d11">O004</data>
+    </node>
+    <node id="ORDER:O005">
+      <data key="d18">O005</data>
+      <data key="d12">PRD005</data>
+      <data key="d19">12</data>
+      <data key="d20">120.0</data>
+      <data key="d21">900.0</data>
+      <data key="d22">3</data>
+      <data key="d23">PENDING</data>
+      <data key="d10">Order</data>
+      <data key="d11">O005</data>
+    </node>
+    <node id="OPERATION:O001-01">
+      <data key="d24">O001-01</data>
+      <data key="d18">O001</data>
+      <data key="d25">PRC001</data>
+      <data key="d26">1</data>
+      <data key="d19">20</data>
+      <data key="d27">T001</data>
+      <data key="d28">5.1</data>
+      <data key="d29">20</data>
+      <data key="d30">2</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O001-01</data>
+    </node>
+    <node id="OPERATION:O001-02">
+      <data key="d24">O001-02</data>
+      <data key="d18">O001</data>
+      <data key="d25">PRC002</data>
+      <data key="d26">2</data>
+      <data key="d19">20</data>
+      <data key="d27">T002</data>
+      <data key="d28">14.5</data>
+      <data key="d29">20</data>
+      <data key="d30">3</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O001-02</data>
+    </node>
+    <node id="OPERATION:O001-03">
+      <data key="d24">O001-03</data>
+      <data key="d18">O001</data>
+      <data key="d25">PRC004</data>
+      <data key="d26">3</data>
+      <data key="d19">20</data>
+      <data key="d27">T004</data>
+      <data key="d28">9.4</data>
+      <data key="d29">20</data>
+      <data key="d30">3</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O001-03</data>
+    </node>
+    <node id="OPERATION:O001-04">
+      <data key="d24">O001-04</data>
+      <data key="d18">O001</data>
+      <data key="d25">PRC005</data>
+      <data key="d26">4</data>
+      <data key="d19">20</data>
+      <data key="d27">T006</data>
+      <data key="d28">16.1</data>
+      <data key="d29">20</data>
+      <data key="d30">4</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O001-04</data>
+    </node>
+    <node id="OPERATION:O001-05">
+      <data key="d24">O001-05</data>
+      <data key="d18">O001</data>
+      <data key="d25">PRC006</data>
+      <data key="d26">5</data>
+      <data key="d19">20</data>
+      <data key="d27">T007</data>
+      <data key="d28">3.8</data>
+      <data key="d29">20</data>
+      <data key="d30">2</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O001-05</data>
+    </node>
+    <node id="OPERATION:O002-01">
+      <data key="d24">O002-01</data>
+      <data key="d18">O002</data>
+      <data key="d25">PRC001</data>
+      <data key="d26">1</data>
+      <data key="d19">15</data>
+      <data key="d27">T001</data>
+      <data key="d28">6.4</data>
+      <data key="d29">15</data>
+      <data key="d30">1</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O002-01</data>
+    </node>
+    <node id="OPERATION:O002-02">
+      <data key="d24">O002-02</data>
+      <data key="d18">O002</data>
+      <data key="d25">PRC003</data>
+      <data key="d26">2</data>
+      <data key="d19">15</data>
+      <data key="d27">T008</data>
+      <data key="d28">12.8</data>
+      <data key="d29">15</data>
+      <data key="d30">2</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O002-02</data>
+    </node>
+    <node id="OPERATION:O002-03">
+      <data key="d24">O002-03</data>
+      <data key="d18">O002</data>
+      <data key="d25">PRC004</data>
+      <data key="d26">3</data>
+      <data key="d19">15</data>
+      <data key="d27">T005</data>
+      <data key="d28">6.8</data>
+      <data key="d29">15</data>
+      <data key="d30">2</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O002-03</data>
+    </node>
+    <node id="OPERATION:O002-04">
+      <data key="d24">O002-04</data>
+      <data key="d18">O002</data>
+      <data key="d25">PRC006</data>
+      <data key="d26">4</data>
+      <data key="d19">15</data>
+      <data key="d27">T007</data>
+      <data key="d28">4.4</data>
+      <data key="d29">15</data>
+      <data key="d30">1</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O002-04</data>
+    </node>
+    <node id="OPERATION:O003-01">
+      <data key="d24">O003-01</data>
+      <data key="d18">O003</data>
+      <data key="d25">PRC001</data>
+      <data key="d26">1</data>
+      <data key="d19">10</data>
+      <data key="d27">T001</data>
+      <data key="d28">5.8</data>
+      <data key="d29">10</data>
+      <data key="d30">4</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O003-01</data>
+    </node>
+    <node id="OPERATION:O003-02">
+      <data key="d24">O003-02</data>
+      <data key="d18">O003</data>
+      <data key="d25">PRC002</data>
+      <data key="d26">2</data>
+      <data key="d19">10</data>
+      <data key="d27">T002</data>
+      <data key="d28">15.4</data>
+      <data key="d29">10</data>
+      <data key="d30">5</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O003-02</data>
+    </node>
+    <node id="OPERATION:O003-03">
+      <data key="d24">O003-03</data>
+      <data key="d18">O003</data>
+      <data key="d25">PRC004</data>
+      <data key="d26">3</data>
+      <data key="d19">10</data>
+      <data key="d27">T005</data>
+      <data key="d28">6.7</data>
+      <data key="d29">10</data>
+      <data key="d30">5</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O003-03</data>
+    </node>
+    <node id="OPERATION:O003-04">
+      <data key="d24">O003-04</data>
+      <data key="d18">O003</data>
+      <data key="d25">PRC003</data>
+      <data key="d26">4</data>
+      <data key="d19">10</data>
+      <data key="d27">T008</data>
+      <data key="d28">18.2</data>
+      <data key="d29">10</data>
+      <data key="d30">5</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O003-04</data>
+    </node>
+    <node id="OPERATION:O003-05">
+      <data key="d24">O003-05</data>
+      <data key="d18">O003</data>
+      <data key="d25">PRC005</data>
+      <data key="d26">5</data>
+      <data key="d19">10</data>
+      <data key="d27">T006</data>
+      <data key="d28">15.2</data>
+      <data key="d29">10</data>
+      <data key="d30">5</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O003-05</data>
+    </node>
+    <node id="OPERATION:O003-06">
+      <data key="d24">O003-06</data>
+      <data key="d18">O003</data>
+      <data key="d25">PRC006</data>
+      <data key="d26">6</data>
+      <data key="d19">10</data>
+      <data key="d27">T007</data>
+      <data key="d28">3.3</data>
+      <data key="d29">10</data>
+      <data key="d30">4</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O003-06</data>
+    </node>
+    <node id="OPERATION:O004-01">
+      <data key="d24">O004-01</data>
+      <data key="d18">O004</data>
+      <data key="d25">PRC001</data>
+      <data key="d26">1</data>
+      <data key="d19">25</data>
+      <data key="d27">T001</data>
+      <data key="d28">5.9</data>
+      <data key="d29">25</data>
+      <data key="d30">1</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O004-01</data>
+    </node>
+    <node id="OPERATION:O004-02">
+      <data key="d24">O004-02</data>
+      <data key="d18">O004</data>
+      <data key="d25">PRC003</data>
+      <data key="d26">2</data>
+      <data key="d19">25</data>
+      <data key="d27">T003</data>
+      <data key="d28">18.4</data>
+      <data key="d29">25</data>
+      <data key="d30">1</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O004-02</data>
+    </node>
+    <node id="OPERATION:O004-03">
+      <data key="d24">O004-03</data>
+      <data key="d18">O004</data>
+      <data key="d25">PRC004</data>
+      <data key="d26">3</data>
+      <data key="d19">25</data>
+      <data key="d27">T004</data>
+      <data key="d28">7.9</data>
+      <data key="d29">25</data>
+      <data key="d30">1</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O004-03</data>
+    </node>
+    <node id="OPERATION:O004-04">
+      <data key="d24">O004-04</data>
+      <data key="d18">O004</data>
+      <data key="d25">PRC006</data>
+      <data key="d26">4</data>
+      <data key="d19">25</data>
+      <data key="d27">T007</data>
+      <data key="d28">4.5</data>
+      <data key="d29">25</data>
+      <data key="d30">1</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O004-04</data>
+    </node>
+    <node id="OPERATION:O005-01">
+      <data key="d24">O005-01</data>
+      <data key="d18">O005</data>
+      <data key="d25">PRC001</data>
+      <data key="d26">1</data>
+      <data key="d19">12</data>
+      <data key="d27">T001</data>
+      <data key="d28">4.4</data>
+      <data key="d29">12</data>
+      <data key="d30">3</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O005-01</data>
+    </node>
+    <node id="OPERATION:O005-02">
+      <data key="d24">O005-02</data>
+      <data key="d18">O005</data>
+      <data key="d25">PRC003</data>
+      <data key="d26">2</data>
+      <data key="d19">12</data>
+      <data key="d27">T008</data>
+      <data key="d28">13.6</data>
+      <data key="d29">12</data>
+      <data key="d30">4</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O005-02</data>
+    </node>
+    <node id="OPERATION:O005-03">
+      <data key="d24">O005-03</data>
+      <data key="d18">O005</data>
+      <data key="d25">PRC002</data>
+      <data key="d26">3</data>
+      <data key="d19">12</data>
+      <data key="d27">T002</data>
+      <data key="d28">13.8</data>
+      <data key="d29">12</data>
+      <data key="d30">4</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O005-03</data>
+    </node>
+    <node id="OPERATION:O005-04">
+      <data key="d24">O005-04</data>
+      <data key="d18">O005</data>
+      <data key="d25">PRC004</data>
+      <data key="d26">4</data>
+      <data key="d19">12</data>
+      <data key="d27">T004</data>
+      <data key="d28">8.8</data>
+      <data key="d29">12</data>
+      <data key="d30">4</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O005-04</data>
+    </node>
+    <node id="OPERATION:O005-05">
+      <data key="d24">O005-05</data>
+      <data key="d18">O005</data>
+      <data key="d25">PRC005</data>
+      <data key="d26">5</data>
+      <data key="d19">12</data>
+      <data key="d27">T006</data>
+      <data key="d28">14.9</data>
+      <data key="d29">12</data>
+      <data key="d30">5</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O005-05</data>
+    </node>
+    <node id="OPERATION:O005-06">
+      <data key="d24">O005-06</data>
+      <data key="d18">O005</data>
+      <data key="d25">PRC006</data>
+      <data key="d26">6</data>
+      <data key="d19">12</data>
+      <data key="d27">T007</data>
+      <data key="d28">3.5</data>
+      <data key="d29">12</data>
+      <data key="d30">3</data>
+      <data key="d10">Operation</data>
+      <data key="d11">O005-06</data>
+    </node>
+    <node id="PROCESS:PRC001">
+      <data key="d25">PRC001</data>
+      <data key="d31">Cutting</data>
+      <data key="d32">Preparation</data>
+      <data key="d17">Cutting raw stock to rough blank dimensions.</data>
+      <data key="d10">Process</data>
+      <data key="d11">PRC001</data>
+    </node>
+    <node id="PROCESS:PRC002">
+      <data key="d25">PRC002</data>
+      <data key="d31">Turning</data>
+      <data key="d32">Material Removal</data>
+      <data key="d17">Rotational shaping of cylindrical surfaces and faces.</data>
+      <data key="d10">Process</data>
+      <data key="d11">PRC002</data>
+    </node>
+    <node id="PROCESS:PRC003">
+      <data key="d25">PRC003</data>
+      <data key="d31">Milling</data>
+      <data key="d32">Material Removal</data>
+      <data key="d17">Multi-point rotary cutting of flat faces, slots, and pockets.</data>
+      <data key="d10">Process</data>
+      <data key="d11">PRC003</data>
+    </node>
+    <node id="PROCESS:PRC004">
+      <data key="d25">PRC004</data>
+      <data key="d31">Drilling</data>
+      <data key="d32">Material Removal</data>
+      <data key="d17">Hole creation and precision bore processing.</data>
+      <data key="d10">Process</data>
+      <data key="d11">PRC004</data>
+    </node>
+    <node id="PROCESS:PRC005">
+      <data key="d25">PRC005</data>
+      <data key="d31">Grinding</data>
+      <data key="d32">Finishing</data>
+      <data key="d17">Abrasive surface finishing for tight dimensional tolerances.</data>
+      <data key="d10">Process</data>
+      <data key="d11">PRC005</data>
+    </node>
+    <node id="PROCESS:PRC006">
+      <data key="d25">PRC006</data>
+      <data key="d31">Inspection</data>
+      <data key="d32">Quality Assurance</data>
+      <data key="d17">Dimensional and visual verification before part release.</data>
+      <data key="d10">Process</data>
+      <data key="d11">PRC006</data>
+    </node>
+    <node id="MATERIAL:MAT001">
+      <data key="d14">MAT001</data>
+      <data key="d33">Aluminum</data>
+      <data key="d34">Metal</data>
+      <data key="d35">70.0</data>
+      <data key="d36">2.7</data>
+      <data key="d37">250.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT001</data>
+    </node>
+    <node id="MATERIAL:MAT002">
+      <data key="d14">MAT002</data>
+      <data key="d33">Mild Steel</data>
+      <data key="d34">Metal</data>
+      <data key="d35">125.0</data>
+      <data key="d36">7.85</data>
+      <data key="d37">140.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT002</data>
+    </node>
+    <node id="MATERIAL:MAT003">
+      <data key="d14">MAT003</data>
+      <data key="d33">Carbon Steel</data>
+      <data key="d34">Metal</data>
+      <data key="d35">180.0</data>
+      <data key="d36">7.85</data>
+      <data key="d37">180.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT003</data>
+    </node>
+    <node id="MATERIAL:MAT004">
+      <data key="d14">MAT004</data>
+      <data key="d33">Alloy Steel</data>
+      <data key="d34">Metal</data>
+      <data key="d35">240.0</data>
+      <data key="d36">7.85</data>
+      <data key="d37">310.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT004</data>
+    </node>
+    <node id="MATERIAL:MAT005">
+      <data key="d14">MAT005</data>
+      <data key="d33">Cast Iron</data>
+      <data key="d34">Metal</data>
+      <data key="d35">210.0</data>
+      <data key="d36">7.2</data>
+      <data key="d37">160.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT005</data>
+    </node>
+    <node id="MATERIAL:MAT006">
+      <data key="d14">MAT006</data>
+      <data key="d33">Stainless Steel</data>
+      <data key="d34">Metal</data>
+      <data key="d35">220.0</data>
+      <data key="d36">7.9</data>
+      <data key="d37">360.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT006</data>
+    </node>
+    <node id="MATERIAL:MAT007">
+      <data key="d14">MAT007</data>
+      <data key="d33">Brass</data>
+      <data key="d34">Metal</data>
+      <data key="d35">95.0</data>
+      <data key="d36">8.5</data>
+      <data key="d37">420.0</data>
+      <data key="d38">kg</data>
+      <data key="d10">Material</data>
+      <data key="d11">MAT007</data>
+    </node>
+    <node id="TOOL:T001">
+      <data key="d39">T001</data>
+      <data key="d40">Stock Roughing Cutter</data>
+      <data key="d41">Cutter</data>
+      <data key="d42">0.89</data>
+      <data key="d43">86.4</data>
+      <data key="d44">PRC001</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T001</data>
+    </node>
+    <node id="TOOL:T002">
+      <data key="d39">T002</data>
+      <data key="d40">Carbide Turning Insert</data>
+      <data key="d41">Insert</data>
+      <data key="d42">0.79</data>
+      <data key="d43">90.0</data>
+      <data key="d44">PRC002</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T002</data>
+    </node>
+    <node id="TOOL:T003">
+      <data key="d39">T003</data>
+      <data key="d40">Carbide End Mill</data>
+      <data key="d41">Cutter</data>
+      <data key="d42">0.92</data>
+      <data key="d43">140.3</data>
+      <data key="d44">PRC003</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T003</data>
+    </node>
+    <node id="TOOL:T004">
+      <data key="d39">T004</data>
+      <data key="d40">HSS Twist Drill</data>
+      <data key="d41">DrillBit</data>
+      <data key="d42">0.96</data>
+      <data key="d43">98.3</data>
+      <data key="d44">PRC004</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T004</data>
+    </node>
+    <node id="TOOL:T005">
+      <data key="d39">T005</data>
+      <data key="d40">Carbide Indexable Drill</data>
+      <data key="d41">DrillBit</data>
+      <data key="d42">0.83</data>
+      <data key="d43">81.0</data>
+      <data key="d44">PRC004</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T005</data>
+    </node>
+    <node id="TOOL:T006">
+      <data key="d39">T006</data>
+      <data key="d40">Precision Grinding Wheel</data>
+      <data key="d41">GrindWheel</data>
+      <data key="d42">0.78</data>
+      <data key="d43">107.6</data>
+      <data key="d44">PRC005</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T006</data>
+    </node>
+    <node id="TOOL:T007">
+      <data key="d39">T007</data>
+      <data key="d40">Touch Probe Gauge</data>
+      <data key="d41">Gauge</data>
+      <data key="d42">0.73</data>
+      <data key="d43">81.7</data>
+      <data key="d44">PRC006</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T007</data>
+    </node>
+    <node id="TOOL:T008">
+      <data key="d39">T008</data>
+      <data key="d40">Face Mill Cutter</data>
+      <data key="d41">Cutter</data>
+      <data key="d42">0.9</data>
+      <data key="d43">127.2</data>
+      <data key="d44">PRC003</data>
+      <data key="d10">Tool</data>
+      <data key="d11">T008</data>
+    </node>
+    <edge source="MACHINE:M01" target="PROCESS:PRC001">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M01</data>
+      <data key="d47">PRC001</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="MACHINE:M01" target="PROCESS:PRC003">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M01</data>
+      <data key="d47">PRC003</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="MACHINE:M01" target="PROCESS:PRC004">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M01</data>
+      <data key="d47">PRC004</data>
+      <data key="d48">2</data>
+    </edge>
+    <edge source="MACHINE:M01" target="PROCESS:PRC006">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M01</data>
+      <data key="d47">PRC006</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="MACHINE:M02" target="PROCESS:PRC001">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M02</data>
+      <data key="d47">PRC001</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="MACHINE:M02" target="PROCESS:PRC002">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M02</data>
+      <data key="d47">PRC002</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="MACHINE:M03" target="PROCESS:PRC004">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M03</data>
+      <data key="d47">PRC004</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="MACHINE:M04" target="PROCESS:PRC005">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M04</data>
+      <data key="d47">PRC005</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="MACHINE:M04" target="PROCESS:PRC006">
+      <data key="d45">HAS_CAPABILITY</data>
+      <data key="d46">M04</data>
+      <data key="d47">PRC006</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="PRODUCT:PRD001" target="MATERIAL:MAT003">
+      <data key="d45">MADE_FROM</data>
+      <data key="d46">PRD001</data>
+      <data key="d47">MAT003</data>
+    </edge>
+    <edge source="PRODUCT:PRD002" target="MATERIAL:MAT001">
+      <data key="d45">MADE_FROM</data>
+      <data key="d46">PRD002</data>
+      <data key="d47">MAT001</data>
+    </edge>
+    <edge source="PRODUCT:PRD003" target="MATERIAL:MAT004">
+      <data key="d45">MADE_FROM</data>
+      <data key="d46">PRD003</data>
+      <data key="d47">MAT004</data>
+    </edge>
+    <edge source="PRODUCT:PRD004" target="MATERIAL:MAT002">
+      <data key="d45">MADE_FROM</data>
+      <data key="d46">PRD004</data>
+      <data key="d47">MAT002</data>
+    </edge>
+    <edge source="PRODUCT:PRD005" target="MATERIAL:MAT005">
+      <data key="d45">MADE_FROM</data>
+      <data key="d46">PRD005</data>
+      <data key="d47">MAT005</data>
+    </edge>
+    <edge source="ORDER:O001" target="PRODUCT:PRD001">
+      <data key="d45">PRODUCES</data>
+      <data key="d46">O001</data>
+      <data key="d47">PRD001</data>
+    </edge>
+    <edge source="ORDER:O001" target="OPERATION:O001-01">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O001</data>
+      <data key="d47">O001-01</data>
+    </edge>
+    <edge source="ORDER:O001" target="OPERATION:O001-02">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O001</data>
+      <data key="d47">O001-02</data>
+    </edge>
+    <edge source="ORDER:O001" target="OPERATION:O001-03">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O001</data>
+      <data key="d47">O001-03</data>
+    </edge>
+    <edge source="ORDER:O001" target="OPERATION:O001-04">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O001</data>
+      <data key="d47">O001-04</data>
+    </edge>
+    <edge source="ORDER:O001" target="OPERATION:O001-05">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O001</data>
+      <data key="d47">O001-05</data>
+    </edge>
+    <edge source="ORDER:O002" target="PRODUCT:PRD002">
+      <data key="d45">PRODUCES</data>
+      <data key="d46">O002</data>
+      <data key="d47">PRD002</data>
+    </edge>
+    <edge source="ORDER:O002" target="OPERATION:O002-01">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O002</data>
+      <data key="d47">O002-01</data>
+    </edge>
+    <edge source="ORDER:O002" target="OPERATION:O002-02">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O002</data>
+      <data key="d47">O002-02</data>
+    </edge>
+    <edge source="ORDER:O002" target="OPERATION:O002-03">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O002</data>
+      <data key="d47">O002-03</data>
+    </edge>
+    <edge source="ORDER:O002" target="OPERATION:O002-04">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O002</data>
+      <data key="d47">O002-04</data>
+    </edge>
+    <edge source="ORDER:O003" target="PRODUCT:PRD003">
+      <data key="d45">PRODUCES</data>
+      <data key="d46">O003</data>
+      <data key="d47">PRD003</data>
+    </edge>
+    <edge source="ORDER:O003" target="OPERATION:O003-01">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O003</data>
+      <data key="d47">O003-01</data>
+    </edge>
+    <edge source="ORDER:O003" target="OPERATION:O003-02">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O003</data>
+      <data key="d47">O003-02</data>
+    </edge>
+    <edge source="ORDER:O003" target="OPERATION:O003-03">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O003</data>
+      <data key="d47">O003-03</data>
+    </edge>
+    <edge source="ORDER:O003" target="OPERATION:O003-04">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O003</data>
+      <data key="d47">O003-04</data>
+    </edge>
+    <edge source="ORDER:O003" target="OPERATION:O003-05">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O003</data>
+      <data key="d47">O003-05</data>
+    </edge>
+    <edge source="ORDER:O003" target="OPERATION:O003-06">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O003</data>
+      <data key="d47">O003-06</data>
+    </edge>
+    <edge source="ORDER:O004" target="PRODUCT:PRD004">
+      <data key="d45">PRODUCES</data>
+      <data key="d46">O004</data>
+      <data key="d47">PRD004</data>
+    </edge>
+    <edge source="ORDER:O004" target="OPERATION:O004-01">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O004</data>
+      <data key="d47">O004-01</data>
+    </edge>
+    <edge source="ORDER:O004" target="OPERATION:O004-02">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O004</data>
+      <data key="d47">O004-02</data>
+    </edge>
+    <edge source="ORDER:O004" target="OPERATION:O004-03">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O004</data>
+      <data key="d47">O004-03</data>
+    </edge>
+    <edge source="ORDER:O004" target="OPERATION:O004-04">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O004</data>
+      <data key="d47">O004-04</data>
+    </edge>
+    <edge source="ORDER:O005" target="PRODUCT:PRD005">
+      <data key="d45">PRODUCES</data>
+      <data key="d46">O005</data>
+      <data key="d47">PRD005</data>
+    </edge>
+    <edge source="ORDER:O005" target="OPERATION:O005-01">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O005</data>
+      <data key="d47">O005-01</data>
+    </edge>
+    <edge source="ORDER:O005" target="OPERATION:O005-02">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O005</data>
+      <data key="d47">O005-02</data>
+    </edge>
+    <edge source="ORDER:O005" target="OPERATION:O005-03">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O005</data>
+      <data key="d47">O005-03</data>
+    </edge>
+    <edge source="ORDER:O005" target="OPERATION:O005-04">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O005</data>
+      <data key="d47">O005-04</data>
+    </edge>
+    <edge source="ORDER:O005" target="OPERATION:O005-05">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O005</data>
+      <data key="d47">O005-05</data>
+    </edge>
+    <edge source="ORDER:O005" target="OPERATION:O005-06">
+      <data key="d45">CONTAINS</data>
+      <data key="d46">O005</data>
+      <data key="d47">O005-06</data>
+    </edge>
+    <edge source="OPERATION:O001-01" target="PROCESS:PRC001">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O001-01</data>
+      <data key="d47">PRC001</data>
+    </edge>
+    <edge source="OPERATION:O001-01" target="TOOL:T001">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O001-01</data>
+      <data key="d47">T001</data>
+    </edge>
+    <edge source="OPERATION:O001-01" target="OPERATION:O001-02">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O001-01</data>
+      <data key="d47">O001-02</data>
+    </edge>
+    <edge source="OPERATION:O001-01" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-01</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.71</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O001-01" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-01</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.78</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O001-02" target="PROCESS:PRC002">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O001-02</data>
+      <data key="d47">PRC002</data>
+    </edge>
+    <edge source="OPERATION:O001-02" target="TOOL:T002">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O001-02</data>
+      <data key="d47">T002</data>
+    </edge>
+    <edge source="OPERATION:O001-02" target="OPERATION:O001-03">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O001-02</data>
+      <data key="d47">O001-03</data>
+    </edge>
+    <edge source="OPERATION:O001-02" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-02</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.96</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O001-03" target="PROCESS:PRC004">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O001-03</data>
+      <data key="d47">PRC004</data>
+    </edge>
+    <edge source="OPERATION:O001-03" target="TOOL:T004">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O001-03</data>
+      <data key="d47">T004</data>
+    </edge>
+    <edge source="OPERATION:O001-03" target="OPERATION:O001-04">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O001-03</data>
+      <data key="d47">O001-04</data>
+    </edge>
+    <edge source="OPERATION:O001-03" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-03</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.78</data>
+      <data key="d48">2</data>
+    </edge>
+    <edge source="OPERATION:O001-03" target="MACHINE:M03">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-03</data>
+      <data key="d47">M03</data>
+      <data key="d49">True</data>
+      <data key="d50">0.96</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O001-04" target="PROCESS:PRC005">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O001-04</data>
+      <data key="d47">PRC005</data>
+    </edge>
+    <edge source="OPERATION:O001-04" target="TOOL:T006">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O001-04</data>
+      <data key="d47">T006</data>
+    </edge>
+    <edge source="OPERATION:O001-04" target="OPERATION:O001-05">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O001-04</data>
+      <data key="d47">O001-05</data>
+    </edge>
+    <edge source="OPERATION:O001-04" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-04</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.97</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O001-05" target="PROCESS:PRC006">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O001-05</data>
+      <data key="d47">PRC006</data>
+    </edge>
+    <edge source="OPERATION:O001-05" target="TOOL:T007">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O001-05</data>
+      <data key="d47">T007</data>
+    </edge>
+    <edge source="OPERATION:O001-05" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-05</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O001-05" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O001-05</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.73</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O002-01" target="PROCESS:PRC001">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O002-01</data>
+      <data key="d47">PRC001</data>
+    </edge>
+    <edge source="OPERATION:O002-01" target="TOOL:T001">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O002-01</data>
+      <data key="d47">T001</data>
+    </edge>
+    <edge source="OPERATION:O002-01" target="OPERATION:O002-02">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O002-01</data>
+      <data key="d47">O002-02</data>
+    </edge>
+    <edge source="OPERATION:O002-01" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-01</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.69</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O002-01" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-01</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O002-02" target="PROCESS:PRC003">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O002-02</data>
+      <data key="d47">PRC003</data>
+    </edge>
+    <edge source="OPERATION:O002-02" target="TOOL:T008">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O002-02</data>
+      <data key="d47">T008</data>
+    </edge>
+    <edge source="OPERATION:O002-02" target="OPERATION:O002-03">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O002-02</data>
+      <data key="d47">O002-03</data>
+    </edge>
+    <edge source="OPERATION:O002-02" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-02</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.94</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O002-03" target="PROCESS:PRC004">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O002-03</data>
+      <data key="d47">PRC004</data>
+    </edge>
+    <edge source="OPERATION:O002-03" target="TOOL:T005">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O002-03</data>
+      <data key="d47">T005</data>
+    </edge>
+    <edge source="OPERATION:O002-03" target="OPERATION:O002-04">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O002-03</data>
+      <data key="d47">O002-04</data>
+    </edge>
+    <edge source="OPERATION:O002-03" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-03</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.76</data>
+      <data key="d48">2</data>
+    </edge>
+    <edge source="OPERATION:O002-03" target="MACHINE:M03">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-03</data>
+      <data key="d47">M03</data>
+      <data key="d49">True</data>
+      <data key="d50">0.98</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O002-04" target="PROCESS:PRC006">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O002-04</data>
+      <data key="d47">PRC006</data>
+    </edge>
+    <edge source="OPERATION:O002-04" target="TOOL:T007">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O002-04</data>
+      <data key="d47">T007</data>
+    </edge>
+    <edge source="OPERATION:O002-04" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-04</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O002-04" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O002-04</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O003-01" target="PROCESS:PRC001">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O003-01</data>
+      <data key="d47">PRC001</data>
+    </edge>
+    <edge source="OPERATION:O003-01" target="TOOL:T001">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O003-01</data>
+      <data key="d47">T001</data>
+    </edge>
+    <edge source="OPERATION:O003-01" target="OPERATION:O003-02">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O003-01</data>
+      <data key="d47">O003-02</data>
+    </edge>
+    <edge source="OPERATION:O003-01" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-01</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.71</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O003-01" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-01</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.72</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O003-02" target="PROCESS:PRC002">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O003-02</data>
+      <data key="d47">PRC002</data>
+    </edge>
+    <edge source="OPERATION:O003-02" target="TOOL:T002">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O003-02</data>
+      <data key="d47">T002</data>
+    </edge>
+    <edge source="OPERATION:O003-02" target="OPERATION:O003-03">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O003-02</data>
+      <data key="d47">O003-03</data>
+    </edge>
+    <edge source="OPERATION:O003-02" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-02</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.97</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O003-03" target="PROCESS:PRC004">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O003-03</data>
+      <data key="d47">PRC004</data>
+    </edge>
+    <edge source="OPERATION:O003-03" target="TOOL:T005">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O003-03</data>
+      <data key="d47">T005</data>
+    </edge>
+    <edge source="OPERATION:O003-03" target="OPERATION:O003-04">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O003-03</data>
+      <data key="d47">O003-04</data>
+    </edge>
+    <edge source="OPERATION:O003-03" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-03</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">2</data>
+    </edge>
+    <edge source="OPERATION:O003-03" target="MACHINE:M03">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-03</data>
+      <data key="d47">M03</data>
+      <data key="d49">True</data>
+      <data key="d50">0.94</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O003-04" target="PROCESS:PRC003">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O003-04</data>
+      <data key="d47">PRC003</data>
+    </edge>
+    <edge source="OPERATION:O003-04" target="TOOL:T008">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O003-04</data>
+      <data key="d47">T008</data>
+    </edge>
+    <edge source="OPERATION:O003-04" target="OPERATION:O003-05">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O003-04</data>
+      <data key="d47">O003-05</data>
+    </edge>
+    <edge source="OPERATION:O003-04" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-04</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.93</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O003-05" target="PROCESS:PRC005">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O003-05</data>
+      <data key="d47">PRC005</data>
+    </edge>
+    <edge source="OPERATION:O003-05" target="TOOL:T006">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O003-05</data>
+      <data key="d47">T006</data>
+    </edge>
+    <edge source="OPERATION:O003-05" target="OPERATION:O003-06">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O003-05</data>
+      <data key="d47">O003-06</data>
+    </edge>
+    <edge source="OPERATION:O003-05" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-05</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.95</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O003-06" target="PROCESS:PRC006">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O003-06</data>
+      <data key="d47">PRC006</data>
+    </edge>
+    <edge source="OPERATION:O003-06" target="TOOL:T007">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O003-06</data>
+      <data key="d47">T007</data>
+    </edge>
+    <edge source="OPERATION:O003-06" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-06</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.69</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O003-06" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O003-06</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O004-01" target="PROCESS:PRC001">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O004-01</data>
+      <data key="d47">PRC001</data>
+    </edge>
+    <edge source="OPERATION:O004-01" target="TOOL:T001">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O004-01</data>
+      <data key="d47">T001</data>
+    </edge>
+    <edge source="OPERATION:O004-01" target="OPERATION:O004-02">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O004-01</data>
+      <data key="d47">O004-02</data>
+    </edge>
+    <edge source="OPERATION:O004-01" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-01</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O004-01" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-01</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.74</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O004-02" target="PROCESS:PRC003">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O004-02</data>
+      <data key="d47">PRC003</data>
+    </edge>
+    <edge source="OPERATION:O004-02" target="TOOL:T003">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O004-02</data>
+      <data key="d47">T003</data>
+    </edge>
+    <edge source="OPERATION:O004-02" target="OPERATION:O004-03">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O004-02</data>
+      <data key="d47">O004-03</data>
+    </edge>
+    <edge source="OPERATION:O004-02" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-02</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.93</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O004-03" target="PROCESS:PRC004">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O004-03</data>
+      <data key="d47">PRC004</data>
+    </edge>
+    <edge source="OPERATION:O004-03" target="TOOL:T004">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O004-03</data>
+      <data key="d47">T004</data>
+    </edge>
+    <edge source="OPERATION:O004-03" target="OPERATION:O004-04">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O004-03</data>
+      <data key="d47">O004-04</data>
+    </edge>
+    <edge source="OPERATION:O004-03" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-03</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.81</data>
+      <data key="d48">2</data>
+    </edge>
+    <edge source="OPERATION:O004-03" target="MACHINE:M03">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-03</data>
+      <data key="d47">M03</data>
+      <data key="d49">True</data>
+      <data key="d50">0.95</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O004-04" target="PROCESS:PRC006">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O004-04</data>
+      <data key="d47">PRC006</data>
+    </edge>
+    <edge source="OPERATION:O004-04" target="TOOL:T007">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O004-04</data>
+      <data key="d47">T007</data>
+    </edge>
+    <edge source="OPERATION:O004-04" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-04</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.7</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O004-04" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O004-04</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.72</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O005-01" target="PROCESS:PRC001">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O005-01</data>
+      <data key="d47">PRC001</data>
+    </edge>
+    <edge source="OPERATION:O005-01" target="TOOL:T001">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O005-01</data>
+      <data key="d47">T001</data>
+    </edge>
+    <edge source="OPERATION:O005-01" target="OPERATION:O005-02">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O005-01</data>
+      <data key="d47">O005-02</data>
+    </edge>
+    <edge source="OPERATION:O005-01" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-01</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.7</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O005-01" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-01</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.76</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O005-02" target="PROCESS:PRC003">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O005-02</data>
+      <data key="d47">PRC003</data>
+    </edge>
+    <edge source="OPERATION:O005-02" target="TOOL:T008">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O005-02</data>
+      <data key="d47">T008</data>
+    </edge>
+    <edge source="OPERATION:O005-02" target="OPERATION:O005-03">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O005-02</data>
+      <data key="d47">O005-03</data>
+    </edge>
+    <edge source="OPERATION:O005-02" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-02</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.97</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O005-03" target="PROCESS:PRC002">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O005-03</data>
+      <data key="d47">PRC002</data>
+    </edge>
+    <edge source="OPERATION:O005-03" target="TOOL:T002">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O005-03</data>
+      <data key="d47">T002</data>
+    </edge>
+    <edge source="OPERATION:O005-03" target="OPERATION:O005-04">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O005-03</data>
+      <data key="d47">O005-04</data>
+    </edge>
+    <edge source="OPERATION:O005-03" target="MACHINE:M02">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-03</data>
+      <data key="d47">M02</data>
+      <data key="d49">True</data>
+      <data key="d50">0.95</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O005-04" target="PROCESS:PRC004">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O005-04</data>
+      <data key="d47">PRC004</data>
+    </edge>
+    <edge source="OPERATION:O005-04" target="TOOL:T004">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O005-04</data>
+      <data key="d47">T004</data>
+    </edge>
+    <edge source="OPERATION:O005-04" target="OPERATION:O005-05">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O005-04</data>
+      <data key="d47">O005-05</data>
+    </edge>
+    <edge source="OPERATION:O005-04" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-04</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.73</data>
+      <data key="d48">2</data>
+    </edge>
+    <edge source="OPERATION:O005-04" target="MACHINE:M03">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-04</data>
+      <data key="d47">M03</data>
+      <data key="d49">True</data>
+      <data key="d50">0.94</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O005-05" target="PROCESS:PRC005">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O005-05</data>
+      <data key="d47">PRC005</data>
+    </edge>
+    <edge source="OPERATION:O005-05" target="TOOL:T006">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O005-05</data>
+      <data key="d47">T006</data>
+    </edge>
+    <edge source="OPERATION:O005-05" target="OPERATION:O005-06">
+      <data key="d45">NEXT_OPERATION</data>
+      <data key="d46">O005-05</data>
+      <data key="d47">O005-06</data>
+    </edge>
+    <edge source="OPERATION:O005-05" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-05</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.98</data>
+      <data key="d48">3</data>
+    </edge>
+    <edge source="OPERATION:O005-06" target="PROCESS:PRC006">
+      <data key="d45">REQUIRES_PROCESS</data>
+      <data key="d46">O005-06</data>
+      <data key="d47">PRC006</data>
+    </edge>
+    <edge source="OPERATION:O005-06" target="TOOL:T007">
+      <data key="d45">REQUIRES_TOOL</data>
+      <data key="d46">O005-06</data>
+      <data key="d47">T007</data>
+    </edge>
+    <edge source="OPERATION:O005-06" target="MACHINE:M01">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-06</data>
+      <data key="d47">M01</data>
+      <data key="d49">True</data>
+      <data key="d50">0.72</data>
+      <data key="d48">1</data>
+    </edge>
+    <edge source="OPERATION:O005-06" target="MACHINE:M04">
+      <data key="d45">CAN_RUN_ON</data>
+      <data key="d46">O005-06</data>
+      <data key="d47">M04</data>
+      <data key="d49">True</data>
+      <data key="d50">0.78</data>
+      <data key="d48">1</data>
+    </edge>
+  </graph>
+</graphml>

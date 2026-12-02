@@ -1,0 +1,6 @@
+product_id,product_name,material_id,complexity,weight_kg,description
+PRD001,Shaft,MAT003,3,2.5,"Cylindrical power-transmission shaft requiring turning, drilling, and grinding."
+PRD002,Bracket,MAT001,2,1.2,Structural mounting bracket with milled faces and fastener holes.
+PRD003,Gear,MAT004,5,3.1,"Precision mechanical gear requiring turning, drilling, milling, and grinding."
+PRD004,Plate,MAT002,1,4.0,Flat mounting plate requiring face milling and hole drilling.
+PRD005,Housing,MAT005,4,6.5,"Complex cast enclosure requiring multi-face milling, turning, drilling, and grinding."

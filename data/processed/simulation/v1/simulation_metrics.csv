@@ -1,0 +1,5 @@
+simulation_id,schedule_id,scenario_id,algorithm,makespan,simulation_duration,operations_executed,orders_completed,throughput,total_tardiness,tardy_orders,on_time_orders,average_machine_utilization_pct,total_busy_time,total_idle_time,mean_waiting_time,max_waiting_time,mean_start_deviation,mean_completion_deviation
+SIM001,SCH001,SC001,FCFS,471.53,471.53,25,5,5,0.0,0,5,53.52,1009.45,876.67,16.9,61.4,0.0,0.0
+SIM002,SCH002,SC001,SPT,874.64,874.64,25,5,5,403.39,2,3,28.43,994.53,2504.03,67.36,508.77,0.0,0.0
+SIM003,SCH003,SC001,EDD,740.93,740.93,25,5,5,0.0,0,5,33.61,996.02,1967.7,44.31,259.78,0.0,0.0
+SIM004,SCH004,SC001,PRIORITY,740.93,740.93,25,5,5,200.93,1,4,33.61,996.02,1967.7,58.59,456.73,0.0,0.0

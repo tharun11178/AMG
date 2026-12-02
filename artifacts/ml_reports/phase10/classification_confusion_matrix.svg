@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="370.0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Quality Classification Confusion Matrices (Test Split, n=30, 3 defects)</text>
+<text x="195" y="68" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0f172a">logistic_regression</text>
+<rect x="95" y="95" width="106" height="90" fill="#dbeafe" stroke="#334155" stroke-width="1.2"/>
+<text x="148" y="145" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">TN: 27</text>
+<rect x="205" y="95" width="106" height="90" fill="#fee2e2" stroke="#334155" stroke-width="1.2"/>
+<text x="258" y="145" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">FP: 0</text>
+<rect x="95" y="190" width="106" height="90" fill="#fecaca" stroke="#334155" stroke-width="1.2"/>
+<text x="148" y="240" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">FN: 3</text>
+<rect x="205" y="190" width="106" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="1.2"/>
+<text x="258" y="240" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">TP: 0</text>
+<text x="148" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">Pred: 0</text>
+<text x="258" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">Pred: 1</text>
+<text x="80" y="145" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">Act: 0</text>
+<text x="80" y="240" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">Act: 1</text>
+<text x="535" y="68" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0f172a">random_forest</text>
+<rect x="435" y="95" width="106" height="90" fill="#dbeafe" stroke="#334155" stroke-width="1.2"/>
+<text x="488" y="145" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">TN: 27</text>
+<rect x="545" y="95" width="106" height="90" fill="#fee2e2" stroke="#334155" stroke-width="1.2"/>
+<text x="598" y="145" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">FP: 0</text>
+<rect x="435" y="190" width="106" height="90" fill="#fecaca" stroke="#334155" stroke-width="1.2"/>
+<text x="488" y="240" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">FN: 3</text>
+<rect x="545" y="190" width="106" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="1.2"/>
+<text x="598" y="240" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#0f172a">TP: 0</text>
+<text x="488" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">Pred: 0</text>
+<text x="598" y="88" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">Pred: 1</text>
+<text x="420" y="145" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">Act: 0</text>
+<text x="420" y="240" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">Act: 1</text>
+<text x="370.0" y="335" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">Both models predicted 0 defects (TP=0, FN=3) at threshold 0.5 due to V1 positive scarcity (3 train defects).</text>
+</svg>

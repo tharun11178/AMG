@@ -1,0 +1,5 @@
+schedule_id,algorithm,is_feasible,error_count,warning_count,expected_operations,scheduled_operations,fallback_estimates_used
+SCH001,FCFS,True,0,0,25,25,0
+SCH002,SPT,True,0,1,25,25,1
+SCH003,EDD,True,0,1,25,25,1
+SCH004,PRIORITY,True,0,1,25,25,1

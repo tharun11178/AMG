@@ -1,0 +1,651 @@
+{
+  "dataset_version": "v1",
+  "total_observations": 150,
+  "split_metadata": {
+    "strategy": "stratified_scenario_grouped_split",
+    "train_scenarios": [
+      "SC001",
+      "SC003",
+      "SC005",
+      "SC006",
+      "SC009",
+      "SC010"
+    ],
+    "val_scenarios": [
+      "SC004",
+      "SC008"
+    ],
+    "test_scenarios": [
+      "SC002",
+      "SC007"
+    ],
+    "train_rows": 90,
+    "val_rows": 30,
+    "test_rows": 30,
+    "train_defects": 3,
+    "val_defects": 0,
+    "test_defects": 3
+  },
+  "targets": {
+    "processing_time": {
+      "linear_regression": {
+        "metrics": {
+          "train": {
+            "mae": 3.014,
+            "rmse": 4.1446,
+            "r2": 0.9528
+          },
+          "validation": {
+            "mae": 4.2912,
+            "rmse": 5.6038,
+            "r2": 0.9064
+          },
+          "test": {
+            "mae": 3.4767,
+            "rmse": 4.5917,
+            "r2": 0.935
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.15924
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 0.1226
+          },
+          {
+            "feature": "quantity",
+            "importance": 0.09811
+          },
+          {
+            "feature": "batch_size",
+            "importance": 0.09811
+          },
+          {
+            "feature": "product_complexity",
+            "importance": 0.08882
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 6.52324
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 4.8982
+          },
+          {
+            "feature": "quantity",
+            "importance": 4.79836
+          },
+          {
+            "feature": "batch_size",
+            "importance": 4.189
+          },
+          {
+            "feature": "product_complexity",
+            "importance": 2.56938
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\processing_time\\linear_regression\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\processing_time\\linear_regression\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\processing_time\\linear_regression\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\processing_time\\linear_regression\\feature_importance.json"
+        }
+      },
+      "random_forest": {
+        "metrics": {
+          "train": {
+            "mae": 1.9494,
+            "rmse": 2.9094,
+            "r2": 0.9768
+          },
+          "validation": {
+            "mae": 5.4758,
+            "rmse": 7.1711,
+            "r2": 0.8467
+          },
+          "test": {
+            "mae": 3.9711,
+            "rmse": 5.2223,
+            "r2": 0.9159
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.60333
+          },
+          {
+            "feature": "tool_remaining_life",
+            "importance": 0.19855
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 0.05944
+          },
+          {
+            "feature": "machine_workload",
+            "importance": 0.02998
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.02413
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 7.43434
+          },
+          {
+            "feature": "tool_remaining_life",
+            "importance": 1.2389
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 0.80128
+          },
+          {
+            "feature": "material_density",
+            "importance": 0.47308
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.30358
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\processing_time\\random_forest\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\processing_time\\random_forest\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\processing_time\\random_forest\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\processing_time\\random_forest\\feature_importance.json"
+        }
+      }
+    },
+    "cost": {
+      "linear_regression": {
+        "metrics": {
+          "train": {
+            "mae": 21.6738,
+            "rmse": 30.9124,
+            "r2": 0.9592
+          },
+          "validation": {
+            "mae": 36.0187,
+            "rmse": 46.2195,
+            "r2": 0.9203
+          },
+          "test": {
+            "mae": 21.6877,
+            "rmse": 30.123,
+            "r2": 0.9501
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.11627
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 0.07754
+          },
+          {
+            "feature": "product_complexity",
+            "importance": 0.07697
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 0.07552
+          },
+          {
+            "feature": "quantity",
+            "importance": 0.0735
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 43.67552
+          },
+          {
+            "feature": "quantity",
+            "importance": 32.79074
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 29.96074
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 28.43048
+          },
+          {
+            "feature": "batch_size",
+            "importance": 27.99442
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\cost\\linear_regression\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\cost\\linear_regression\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\cost\\linear_regression\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\cost\\linear_regression\\feature_importance.json"
+        }
+      },
+      "random_forest": {
+        "metrics": {
+          "train": {
+            "mae": 19.0587,
+            "rmse": 28.2807,
+            "r2": 0.9658
+          },
+          "validation": {
+            "mae": 50.8157,
+            "rmse": 66.6217,
+            "r2": 0.8344
+          },
+          "test": {
+            "mae": 26.0742,
+            "rmse": 35.2297,
+            "r2": 0.9317
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.70136
+          },
+          {
+            "feature": "tool_remaining_life",
+            "importance": 0.07698
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.0477
+          },
+          {
+            "feature": "machine_workload",
+            "importance": 0.02589
+          },
+          {
+            "feature": "material_hardness",
+            "importance": 0.0251
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 72.57836
+          },
+          {
+            "feature": "tool_remaining_life",
+            "importance": 4.88468
+          },
+          {
+            "feature": "machine_workload",
+            "importance": 2.60856
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 2.028
+          },
+          {
+            "feature": "machine_hourly_cost",
+            "importance": 1.54934
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\cost\\random_forest\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\cost\\random_forest\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\cost\\random_forest\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\cost\\random_forest\\feature_importance.json"
+        }
+      }
+    },
+    "energy_kwh": {
+      "linear_regression": {
+        "metrics": {
+          "train": {
+            "mae": 0.3354,
+            "rmse": 0.4713,
+            "r2": 0.9364
+          },
+          "validation": {
+            "mae": 0.7093,
+            "rmse": 0.8866,
+            "r2": 0.8221
+          },
+          "test": {
+            "mae": 0.3022,
+            "rmse": 0.4127,
+            "r2": 0.9341
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.11819
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.09291
+          },
+          {
+            "feature": "process_category",
+            "importance": 0.08212
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 0.07511
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 0.07292
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.63986
+          },
+          {
+            "feature": "compatibility_score",
+            "importance": 0.38762
+          },
+          {
+            "feature": "quantity",
+            "importance": 0.36482
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 0.3364
+          },
+          {
+            "feature": "batch_size",
+            "importance": 0.31542
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\energy\\linear_regression\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\energy\\linear_regression\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\energy\\linear_regression\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\energy\\linear_regression\\feature_importance.json"
+        }
+      },
+      "random_forest": {
+        "metrics": {
+          "train": {
+            "mae": 0.2655,
+            "rmse": 0.4193,
+            "r2": 0.9497
+          },
+          "validation": {
+            "mae": 0.8141,
+            "rmse": 1.0589,
+            "r2": 0.7462
+          },
+          "test": {
+            "mae": 0.3406,
+            "rmse": 0.4588,
+            "r2": 0.9186
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.49864
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.15256
+          },
+          {
+            "feature": "tool_remaining_life",
+            "importance": 0.13829
+          },
+          {
+            "feature": "machine_workload",
+            "importance": 0.03113
+          },
+          {
+            "feature": "machine_type",
+            "importance": 0.03008
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "setup_time",
+            "importance": 0.72968
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.04854
+          },
+          {
+            "feature": "machine_type",
+            "importance": 0.04416
+          },
+          {
+            "feature": "tool_remaining_life",
+            "importance": 0.03558
+          },
+          {
+            "feature": "machine_age",
+            "importance": 0.0214
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\energy\\random_forest\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\energy\\random_forest\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\energy\\random_forest\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\energy\\random_forest\\feature_importance.json"
+        }
+      }
+    },
+    "quality_label": {
+      "logistic_regression": {
+        "metrics": {
+          "train": {
+            "accuracy": 0.8556,
+            "precision": 0.1875,
+            "recall": 1.0,
+            "f1_score": 0.3158,
+            "roc_auc": 0.9808,
+            "confusion_matrix": {
+              "tn": 74,
+              "fp": 13,
+              "fn": 0,
+              "tp": 3
+            },
+            "support_positive": 3,
+            "support_negative": 87
+          },
+          "validation": {
+            "accuracy": 0.9667,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "roc_auc": null,
+            "confusion_matrix": {
+              "tn": 29,
+              "fp": 1,
+              "fn": 0,
+              "tp": 0
+            },
+            "support_positive": 0,
+            "support_negative": 30
+          },
+          "test": {
+            "accuracy": 0.9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "roc_auc": 0.7531,
+            "confusion_matrix": {
+              "tn": 27,
+              "fp": 0,
+              "fn": 3,
+              "tp": 0
+            },
+            "support_positive": 3,
+            "support_negative": 27
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "machine_workload",
+            "importance": 0.19407
+          },
+          {
+            "feature": "tool_condition",
+            "importance": 0.07078
+          },
+          {
+            "feature": "machine_power_kw",
+            "importance": 0.06736
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.06135
+          },
+          {
+            "feature": "machine_hourly_cost",
+            "importance": 0.06069
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "quantity",
+            "importance": 0.0
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 0.0
+          },
+          {
+            "feature": "setup_time",
+            "importance": 0.0
+          },
+          {
+            "feature": "batch_size",
+            "importance": 0.0
+          },
+          {
+            "feature": "machine_speed_factor",
+            "importance": 0.0
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\quality\\logistic_regression\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\quality\\logistic_regression\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\quality\\logistic_regression\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\quality\\logistic_regression\\feature_importance.json"
+        }
+      },
+      "random_forest": {
+        "metrics": {
+          "train": {
+            "accuracy": 0.9889,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1_score": 0.8571,
+            "roc_auc": 1.0,
+            "confusion_matrix": {
+              "tn": 86,
+              "fp": 1,
+              "fn": 0,
+              "tp": 3
+            },
+            "support_positive": 3,
+            "support_negative": 87
+          },
+          "validation": {
+            "accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "roc_auc": null,
+            "confusion_matrix": {
+              "tn": 30,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "support_positive": 0,
+            "support_negative": 30
+          },
+          "test": {
+            "accuracy": 0.9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "roc_auc": 0.3951,
+            "confusion_matrix": {
+              "tn": 27,
+              "fp": 0,
+              "fn": 3,
+              "tp": 0
+            },
+            "support_positive": 3,
+            "support_negative": 27
+          }
+        },
+        "native_top_5_features": [
+          {
+            "feature": "machine_workload",
+            "importance": 0.22548
+          },
+          {
+            "feature": "tool_condition",
+            "importance": 0.13733
+          },
+          {
+            "feature": "setup_time",
+            "importance": 0.08692
+          },
+          {
+            "feature": "process_category",
+            "importance": 0.05351
+          },
+          {
+            "feature": "process_id",
+            "importance": 0.05345
+          }
+        ],
+        "permutation_top_5_features": [
+          {
+            "feature": "quantity",
+            "importance": 0.0
+          },
+          {
+            "feature": "operation_complexity",
+            "importance": 0.0
+          },
+          {
+            "feature": "setup_time",
+            "importance": 0.0
+          },
+          {
+            "feature": "batch_size",
+            "importance": 0.0
+          },
+          {
+            "feature": "machine_speed_factor",
+            "importance": 0.0
+          }
+        ],
+        "artifact_paths": {
+          "model": "artifacts\\ml_models\\quality\\random_forest\\model.pkl",
+          "preprocessor": "artifacts\\ml_models\\quality\\random_forest\\preprocessor.pkl",
+          "metadata": "artifacts\\ml_models\\quality\\random_forest\\metadata.json",
+          "feature_importance": "artifacts\\ml_models\\quality\\random_forest\\feature_importance.json"
+        }
+      }
+    }
+  }
+}

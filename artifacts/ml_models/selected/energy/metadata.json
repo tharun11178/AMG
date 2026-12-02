@@ -1,0 +1,136 @@
+{
+  "model_name": "linear_regression",
+  "model_version": "0.1.0-phase9",
+  "target_name": "energy_kwh",
+  "target_definition": {
+    "task_type": "regression",
+    "unit": "kWh",
+    "description": "Actual simulated electrical energy consumed during setup and active machining.",
+    "min_valid": 0.0
+  },
+  "feature_list": [
+    "quantity",
+    "operation_complexity",
+    "setup_time",
+    "batch_size",
+    "machine_speed_factor",
+    "machine_hourly_cost",
+    "machine_power_kw",
+    "machine_workload",
+    "machine_reliability",
+    "machine_availability",
+    "machine_age",
+    "product_complexity",
+    "product_weight_kg",
+    "material_hardness",
+    "material_density",
+    "tool_condition",
+    "tool_remaining_life",
+    "compatibility_score",
+    "capability_level",
+    "process_id",
+    "process_category",
+    "machine_type",
+    "material_type",
+    "shift"
+  ],
+  "transformed_feature_count": 36,
+  "dataset_version": "v1",
+  "data_provenance": "synthetic",
+  "random_seed": 42,
+  "training_timestamp_utc": "2026-12-01T14:51:55.636583+00:00",
+  "training_configuration": {
+    "dataset_version": "v1",
+    "processed_dir": "data\\processed\\v1",
+    "schema_dir": "data\\schemas",
+    "artifacts_dir": "artifacts\\ml_models",
+    "reports_dir": "artifacts\\ml_reports",
+    "random_seed": 42,
+    "n_estimators": 40,
+    "rf_max_depth": 6,
+    "rf_min_samples_leaf": 2,
+    "ridge_alpha": 1.0,
+    "logistic_lr": 0.1,
+    "logistic_epochs": 600,
+    "logistic_l2": 0.05
+  },
+  "split_metadata": {
+    "strategy": "stratified_scenario_grouped_split",
+    "train_scenarios": [
+      "SC001",
+      "SC003",
+      "SC005",
+      "SC006",
+      "SC009",
+      "SC010"
+    ],
+    "val_scenarios": [
+      "SC004",
+      "SC008"
+    ],
+    "test_scenarios": [
+      "SC002",
+      "SC007"
+    ],
+    "train_rows": 90,
+    "val_rows": 30,
+    "test_rows": 30,
+    "train_defects": 3,
+    "val_defects": 0,
+    "test_defects": 3
+  },
+  "metrics": {
+    "train": {
+      "mae": 0.3354,
+      "rmse": 0.4713,
+      "r2": 0.9364
+    },
+    "validation": {
+      "mae": 0.7093,
+      "rmse": 0.8866,
+      "r2": 0.8221
+    },
+    "test": {
+      "mae": 0.3022,
+      "rmse": 0.4127,
+      "r2": 0.9341
+    }
+  },
+  "selected_status": "selected",
+  "selection_phase": "phase10",
+  "evaluation_date_utc": "2026-12-01T15:06:35.076417+00:00",
+  "selection_rationale": "Selected 'linear_regression' for 'energy_kwh' based on superior held-out Test accuracy (MAE=0.3022, RMSE=0.4127, R2=0.9341), consistent 4-fold Scenario-Grouped CV (mean R2=0.8615, std=0.0434), lower train-to-test overfitting gap (mild_validation_gap_stable_test), and fast deterministic inference for repeated scheduler/GA fitness evaluations.",
+  "evaluation_metrics": {
+    "train": {
+      "n": 90,
+      "mae": 0.3354,
+      "rmse": 0.4713,
+      "r2": 0.9364,
+      "median_ae": 0.237,
+      "mape_pct": 14.0054,
+      "mape_valid": false,
+      "mape_note": "MAPE caution: 10/90 values are below 1.0 (min=0.4160), which inflates percentage error even for small absolute errors."
+    },
+    "validation": {
+      "n": 30,
+      "mae": 0.7093,
+      "rmse": 0.8866,
+      "r2": 0.8221,
+      "median_ae": 0.6574,
+      "mape_pct": 21.5654,
+      "mape_valid": false,
+      "mape_note": "MAPE caution: 3/30 values are below 1.0 (min=0.5250), which inflates percentage error even for small absolute errors."
+    },
+    "test": {
+      "n": 30,
+      "mae": 0.3022,
+      "rmse": 0.4127,
+      "r2": 0.9341,
+      "median_ae": 0.2325,
+      "mape_pct": 12.5354,
+      "mape_valid": true,
+      "mape_note": "MAPE valid: all actual target values are comfortably positive away from zero."
+    }
+  },
+  "source_artifact_dir": "artifacts\\ml_models\\energy\\linear_regression"
+}

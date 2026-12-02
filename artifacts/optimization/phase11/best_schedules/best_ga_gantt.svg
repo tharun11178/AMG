@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="334">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="550.0" y="28" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold">Gantt — GA (Makespan=406.63 min)</text>
+<text x="15" y="82" font-family="Arial" font-size="12" font-weight="bold">M01</text>
+<text x="15" y="138" font-family="Arial" font-size="12" font-weight="bold">M02</text>
+<text x="15" y="194" font-family="Arial" font-size="12" font-weight="bold">M03</text>
+<text x="15" y="250" font-family="Arial" font-size="12" font-weight="bold">M04</text>
+<rect x="376.3" y="60" width="46.1" height="34" fill="#dc2626" stroke="#fff" rx="3"/>
+<text x="399.3" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O005-01</text>
+<rect x="90.0" y="60" width="57.8" height="34" fill="#2563eb" stroke="#fff" rx="3"/>
+<text x="118.9" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O001-01</text>
+<rect x="147.8" y="116" width="136.2" height="34" fill="#2563eb" stroke="#fff" rx="3"/>
+<text x="215.9" y="137" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O001-02</text>
+<rect x="147.8" y="60" width="57.1" height="34" fill="#7c3aed" stroke="#fff" rx="3"/>
+<text x="176.3" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O004-01</text>
+<rect x="284.0" y="116" width="55.2" height="34" fill="#d97706" stroke="#fff" rx="3"/>
+<text x="311.6" y="137" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O003-01</text>
+<rect x="339.1" y="116" width="137.6" height="34" fill="#d97706" stroke="#fff" rx="3"/>
+<text x="407.9" y="137" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O003-02</text>
+<rect x="476.7" y="172" width="78.5" height="34" fill="#d97706" stroke="#fff" rx="3"/>
+<text x="516.0" y="193" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O003-03</text>
+<rect x="422.3" y="60" width="146.8" height="34" fill="#dc2626" stroke="#fff" rx="3"/>
+<text x="495.7" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O005-02</text>
+<rect x="476.7" y="116" width="30.5" height="34" fill="#059669" stroke="#fff" rx="3"/>
+<text x="492.0" y="137" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O002-01</text>
+<rect x="569.1" y="60" width="170.1" height="34" fill="#d97706" stroke="#fff" rx="3"/>
+<text x="654.2" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O003-04</text>
+<rect x="204.9" y="60" width="163.8" height="34" fill="#7c3aed" stroke="#fff" rx="3"/>
+<text x="286.8" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O004-02</text>
+<rect x="284.0" y="172" width="102.7" height="34" fill="#2563eb" stroke="#fff" rx="3"/>
+<text x="335.3" y="193" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O001-03</text>
+<rect x="739.2" y="60" width="116.6" height="34" fill="#059669" stroke="#fff" rx="3"/>
+<text x="797.5" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O002-02</text>
+<rect x="569.1" y="116" width="124.5" height="34" fill="#dc2626" stroke="#fff" rx="3"/>
+<text x="631.4" y="137" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O005-03</text>
+<rect x="855.8" y="60" width="43.1" height="34" fill="#059669" stroke="#fff" rx="3"/>
+<text x="877.3" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O002-03</text>
+<rect x="739.2" y="228" width="135.9" height="34" fill="#d97706" stroke="#fff" rx="3"/>
+<text x="807.2" y="249" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O003-05</text>
+<rect x="386.7" y="228" width="157.0" height="34" fill="#2563eb" stroke="#fff" rx="3"/>
+<text x="465.2" y="249" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O001-04</text>
+<rect x="543.7" y="228" width="50.0" height="34" fill="#2563eb" stroke="#fff" rx="3"/>
+<text x="568.7" y="249" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O001-05</text>
+<rect x="693.6" y="172" width="90.8" height="34" fill="#dc2626" stroke="#fff" rx="3"/>
+<text x="739.0" y="193" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O005-04</text>
+<rect x="898.9" y="60" width="21.7" height="34" fill="#059669" stroke="#fff" rx="3"/>
+<text x="909.7" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O002-04</text>
+<rect x="920.5" y="60" width="42.0" height="34" fill="#d97706" stroke="#fff" rx="3"/>
+<text x="941.5" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O003-06</text>
+<rect x="386.7" y="172" width="76.5" height="34" fill="#7c3aed" stroke="#fff" rx="3"/>
+<text x="424.9" y="193" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O004-03</text>
+<rect x="962.5" y="60" width="45.3" height="34" fill="#7c3aed" stroke="#fff" rx="3"/>
+<text x="985.2" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O004-04</text>
+<rect x="875.1" y="228" width="144.2" height="34" fill="#dc2626" stroke="#fff" rx="3"/>
+<text x="947.2" y="249" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O005-05</text>
+<rect x="1019.4" y="60" width="40.6" height="34" fill="#dc2626" stroke="#fff" rx="3"/>
+<text x="1039.7" y="81" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">O005-06</text>
+</svg>

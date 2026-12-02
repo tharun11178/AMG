@@ -1,0 +1,16 @@
+event_id,machine_id,event_type,start_time,duration,severity,description,scenario_id
+E001,M01,BREAKDOWN,165.0,45.0,HIGH,Servo drive overload fault,SC001
+E002,M04,BREAKDOWN,60.0,60.0,CRITICAL,Servo drive overload fault,SC002
+E003,M04,BREAKDOWN,270.0,75.0,MEDIUM,Unexpected spindle motor trip during machining,SC003
+E004,M01,BREAKDOWN,330.0,75.0,HIGH,Unexpected spindle motor trip during machining,SC004
+E005,M01,REPAIR,405.0,0.0,LOW,Technician repair completed and calibration verified for M01,SC004
+E006,,MATERIAL_DELAY,255.0,45.0,HIGH,Upstream material inspection hold,SC006
+E007,M01,BREAKDOWN,60.0,45.0,MEDIUM,Unexpected spindle motor trip during machining,SC007
+E008,M04,MAINTENANCE,75.0,45.0,LOW,Scheduled preventive lubrication and alignment check,SC008
+E009,M01,BREAKDOWN,135.0,90.0,HIGH,Hydraulic chuck pressure drop,SC009
+E010,M04,BREAKDOWN,315.0,105.0,MEDIUM,Hydraulic chuck pressure drop,SC010
+E011,M03,MAINTENANCE,225.0,30.0,LOW,Coolant tank flush and filter replacement,SC001
+E012,M04,BREAKDOWN,105.0,120.0,HIGH,Hydraulic chuck pressure drop,SC002
+E013,M01,BREAKDOWN,210.0,90.0,MEDIUM,Servo drive overload fault,SC003
+E014,M01,BREAKDOWN,195.0,45.0,HIGH,Hydraulic chuck pressure drop,SC004
+E015,M03,BREAKDOWN,90.0,45.0,HIGH,Servo drive overload fault,SC005

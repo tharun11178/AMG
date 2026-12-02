@@ -1,0 +1,8 @@
+material_id,material_name,material_type,hardness,density,unit_cost,unit
+MAT001,Aluminum,Metal,70.0,2.7,250.0,kg
+MAT002,Mild Steel,Metal,125.0,7.85,140.0,kg
+MAT003,Carbon Steel,Metal,180.0,7.85,180.0,kg
+MAT004,Alloy Steel,Metal,240.0,7.85,310.0,kg
+MAT005,Cast Iron,Metal,210.0,7.2,160.0,kg
+MAT006,Stainless Steel,Metal,220.0,7.9,360.0,kg
+MAT007,Brass,Metal,95.0,8.5,420.0,kg

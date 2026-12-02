@@ -1,0 +1,6 @@
+algorithm,seed_info,pareto_count,best_makespan,total_tardiness,cost_inr,energy_kwh,runtime_seconds,feasibility,notes
+Phase 11 GA (Makespan-Only),seed=42,1,406.63,0.0,6643.24,103.574,5.195,True,Single-objective makespan minimization winner
+NSGA-II (Fastest Pareto Pick),seed=404,14,406.63,0.0,6485.63,100.695,9.8486,True,Minimum makespan member of Rank-1 Pareto set
+NSGA-II (Balanced Utopia Pick),seed=404,14,435.71,0.0,6414.26,99.18,9.8486,True,Minimum normalized distance to Pareto ideal
+NSGA-II (Lowest Cost Pick),seed=404,14,462.75,0.0,6385.7,98.575,9.8486,True,Minimum INR cost member of Rank-1 Pareto set
+NSGA-II (Lowest Energy Pick),seed=404,14,462.75,0.0,6385.7,98.575,9.8486,True,Minimum kWh energy member of Rank-1 Pareto set

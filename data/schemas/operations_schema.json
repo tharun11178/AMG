@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Operations Schema",
+  "description": "Schema definition for operations.csv (Transactional Data).",
+  "type": "object",
+  "required": [
+    "operation_id",
+    "order_id",
+    "process_id",
+    "sequence_number",
+    "setup_time",
+    "operation_complexity"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "operation_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}-[0-9]{2}$",
+      "description": "Unique order-operation identifier (e.g., O001-01)."
+    },
+    "order_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}$",
+      "description": "Foreign key referencing orders.order_id."
+    },
+    "process_id": {
+      "type": "string",
+      "pattern": "^PRC[0-9]{3}$",
+      "description": "Foreign key referencing processes.process_id."
+    },
+    "sequence_number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Nominal operation sequence step within the order."
+    },
+    "quantity": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "Optional operation unit count (must equal or divide orders.quantity)."
+    },
+    "required_tool_id": {
+      "type": ["string", "null"],
+      "pattern": "^T[0-9]{3}$",
+      "description": "Optional foreign key referencing tools.tool_id."
+    },
+    "setup_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Machine setup time in minutes (>= 0)."
+    },
+    "batch_size": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "Optional processing lot size in units (<= orders.quantity)."
+    },
+    "operation_complexity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Step-specific complexity score (1-5)."
+    }
+  }
+}

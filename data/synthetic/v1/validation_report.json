@@ -1,0 +1,28 @@
+{
+  "is_valid": true,
+  "checks_run": [
+    "json_schema_conformance",
+    "unique_primary_keys",
+    "referential_integrity",
+    "manufacturing_time_quantity_and_routing",
+    "precedence_dag_acyclicity",
+    "fjsp_machine_compatibility",
+    "observations_targets_and_distributions",
+    "machine_events_logic"
+  ],
+  "errors": [],
+  "warnings": [],
+  "row_counts": {
+    "machines": 4,
+    "materials": 7,
+    "processes": 6,
+    "tools": 8,
+    "products": 5,
+    "orders": 5,
+    "operations": 25,
+    "operation_precedence": 20,
+    "operation_machine_compatibility": 100,
+    "observations": 150,
+    "machine_events": 15
+  }
+}

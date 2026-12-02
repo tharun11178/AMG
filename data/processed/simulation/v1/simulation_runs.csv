@@ -1,0 +1,5 @@
+simulation_id,scenario_id,schedule_id,random_seed,data_provenance,simulation_start,simulation_end,status
+SIM001,SC001,SCH001,42,synthetic,0.0,471.53,COMPLETED
+SIM002,SC001,SCH002,42,synthetic,0.0,874.64,COMPLETED
+SIM003,SC001,SCH003,42,synthetic,0.0,740.93,COMPLETED
+SIM004,SC001,SCH004,42,synthetic,0.0,740.93,COMPLETED

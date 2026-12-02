@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Machine Events Schema",
+  "description": "Schema definition for machine_events.csv (Dynamic Disruption Event Data).",
+  "type": "object",
+  "required": [
+    "event_id",
+    "event_type",
+    "start_time",
+    "duration",
+    "severity",
+    "scenario_id"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^E[0-9]{3,5}$",
+      "description": "Unique event identifier (e.g., E001)."
+    },
+    "machine_id": {
+      "type": ["string", "null"],
+      "pattern": "^M[0-9]{2,3}$",
+      "description": "Target machine ID (null allowed for non-machine events such as MATERIAL_DELAY)."
+    },
+    "event_type": {
+      "type": "string",
+      "enum": ["BREAKDOWN", "REPAIR", "MAINTENANCE", "TOOL_FAILURE", "MATERIAL_DELAY"],
+      "description": "Disruption or recovery event category."
+    },
+    "start_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Event trigger time in minutes (>= 0)."
+    },
+    "duration": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Event unavailability/delay duration in minutes (>= 0)."
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"],
+      "description": "Event severity rating."
+    },
+    "description": {
+      "type": ["string", "null"],
+      "description": "Optional human-readable event summary."
+    },
+    "scenario_id": {
+      "type": "string",
+      "pattern": "^SC[0-9]{3,5}$",
+      "description": "Scenario identifier."
+    }
+  }
+}

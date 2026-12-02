@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Schedules Schema",
+  "description": "Schema definition for schedules.csv (Versioned Production Schedules).",
+  "type": "object",
+  "required": [
+    "schedule_id",
+    "scenario_id",
+    "algorithm",
+    "schedule_stage",
+    "schedule_version",
+    "creation_time",
+    "makespan",
+    "total_tardiness",
+    "total_cost",
+    "total_energy",
+    "feasibility"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schedule_id": {
+      "type": "string",
+      "pattern": "^SCH[0-9]{3,5}$",
+      "description": "Unique schedule identifier (e.g., SCH001)."
+    },
+    "parent_schedule_id": {
+      "type": ["string", "null"],
+      "pattern": "^SCH[0-9]{3,5}$",
+      "description": "Optional parent schedule ID for tracking optimization/repair lineage."
+    },
+    "scenario_id": {
+      "type": "string",
+      "pattern": "^SC[0-9]{3,5}$",
+      "description": "Scenario identifier."
+    },
+    "algorithm": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Algorithm name (e.g., FCFS, GA, NSGA2, SELECTIVE_REPAIR, FULL_RESCHEDULE)."
+    },
+    "schedule_stage": {
+      "type": "string",
+      "enum": [
+        "BASELINE",
+        "OPTIMIZED",
+        "PRE_DISRUPTION",
+        "POST_DISRUPTION",
+        "SELECTIVE_REPAIRED",
+        "FULL_RESCHEDULED"
+      ],
+      "description": "Schedule lifecycle stage for comparative analysis."
+    },
+    "schedule_version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Sequential version number within scenario."
+    },
+    "creation_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Simulated clock time when schedule was created (minutes)."
+    },
+    "makespan": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Planned makespan in minutes."
+    },
+    "total_tardiness": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Planned total tardiness in minutes."
+    },
+    "total_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Planned total operating cost in INR."
+    },
+    "total_energy": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Planned total energy in kWh."
+    },
+    "feasibility": {
+      "type": "boolean",
+      "description": "True if verified feasible by independent Schedule Validator."
+    }
+  }
+}

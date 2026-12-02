@@ -1,0 +1,8 @@
+{
+  "target_name": "quality_label",
+  "status": "no_reliable_model_selected",
+  "selected_model": null,
+  "message": "No reliable model selected for this prediction task.",
+  "evaluation_date_utc": "2026-12-01T15:06:35.076417+00:00",
+  "selection_rationale": "No reliable model selected for this prediction task. Both candidate classifiers achieved Test Precision=0.0, Recall=0.0, and F1=0.0 at threshold 0.5 (missing all 3 test defects, FN=3, TP=0), performing no better than the majority-class baseline on positive defect detection. This stems from extreme V1 class imbalance (only 6 total defects across 150 synthetic observations: 3 train, 0 val, 3 test). Informational note: 'logistic_regression' retained moderate probability ranking (Test ROC-AUC=0.7531) without severe overfitting and warrants revisiting once a larger, defect-enriched V2 dataset and calibrated decision threshold are available."
+}

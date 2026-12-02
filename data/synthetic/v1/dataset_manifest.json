@@ -1,0 +1,37 @@
+{
+  "dataset_version": "v1",
+  "generator_version": "0.1.0-phase4",
+  "schema_version": "1.0.0",
+  "random_seed": 42,
+  "creation_date_utc": "2026-11-28T06:19:07.093205+00:00",
+  "configuration": {
+    "dataset_version": "v1",
+    "random_seed": 42,
+    "num_machines": 4,
+    "num_products": 5,
+    "num_orders": 5,
+    "min_operations_per_order": 4,
+    "max_operations_per_order": 8,
+    "num_observations": 150,
+    "num_disruption_events": 15,
+    "num_scenarios": 10,
+    "allow_branching_precedence": false,
+    "output_dir": "data\\synthetic\\v1",
+    "schema_dir": "data\\schemas"
+  },
+  "configuration_hash": "sha256:4024c851ec7b62547892081a3ac65885d8433dfcbd897e9667cb1ddbc03b1df0",
+  "data_provenance": "synthetic",
+  "row_counts": {
+    "machines": 4,
+    "materials": 7,
+    "processes": 6,
+    "tools": 8,
+    "products": 5,
+    "orders": 5,
+    "operations": 25,
+    "operation_precedence": 20,
+    "operation_machine_compatibility": 100,
+    "observations": 150,
+    "machine_events": 15
+  }
+}

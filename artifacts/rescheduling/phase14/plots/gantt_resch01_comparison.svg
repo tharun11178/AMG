@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="659" viewBox="0 0 1040 659">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="75" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="bold" fill="#0f172a">RESCH01 (M01 Breakdown t=125..170, PREEMPTIVE_RESUME): Baseline vs Full vs Graph-Guided Selective</text>
+<text x="75" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">Red hatched box = machine disruption outage; Dashed vertical line = t_resched (125.0 min); Gold border = moved/reassigned operation.</text>
+<text x="75" y="63" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">1. Original Pre-Disruption GA Schedule (SCH_GA_S42)</text>
+<rect x="75" y="70" width="940" height="165" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="75" y1="70.0" x2="1015" y2="70.0" stroke="#e2e8f0"/>
+<text x="67" y="94.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M01</text>
+<rect x="322.8" y="74.0" width="89.2" height="33.2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+<line x1="75" y1="111.2" x2="1015" y2="111.2" stroke="#e2e8f0"/>
+<text x="67" y="135.9" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M02</text>
+<line x1="75" y1="152.5" x2="1015" y2="152.5" stroke="#e2e8f0"/>
+<text x="67" y="177.1" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M03</text>
+<line x1="75" y1="193.8" x2="1015" y2="193.8" stroke="#e2e8f0"/>
+<text x="67" y="218.4" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M04</text>
+<rect x="312.9" y="76.0" width="38.3" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="332.0" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-01</text>
+<rect x="75.0" y="76.0" width="48.0" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="99.0" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-01</text>
+<rect x="123.0" y="117.2" width="113.2" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="179.6" y="134.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-02</text>
+<rect x="123.0" y="76.0" width="47.4" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="146.7" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-01</text>
+<rect x="236.2" y="117.2" width="45.8" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="259.1" y="134.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-01</text>
+<rect x="282.0" y="117.2" width="114.3" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="339.2" y="134.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-02</text>
+<rect x="396.4" y="158.5" width="65.2" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="429.0" y="176.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-03</text>
+<rect x="351.1" y="76.0" width="122.0" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="412.1" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-02</text>
+<rect x="396.4" y="117.2" width="25.4" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<rect x="473.2" y="76.0" width="141.3" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="543.8" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-04</text>
+<rect x="170.5" y="76.0" width="136.1" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="238.5" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-02</text>
+<rect x="236.2" y="158.5" width="85.3" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="278.9" y="176.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-03</text>
+<rect x="614.5" y="76.0" width="96.9" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="662.9" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O002-02</text>
+<rect x="473.2" y="117.2" width="103.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="524.9" y="134.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-03</text>
+<rect x="711.3" y="76.0" width="35.8" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="729.2" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O002-03</text>
+<rect x="614.5" y="199.8" width="112.9" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="670.9" y="217.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-05</text>
+<rect x="321.5" y="199.8" width="130.5" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="386.8" y="217.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-04</text>
+<rect x="452.0" y="199.8" width="41.5" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="472.8" y="217.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-05</text>
+<rect x="576.6" y="158.5" width="75.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="614.3" y="176.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-04</text>
+<rect x="747.1" y="76.0" width="18.0" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<rect x="765.2" y="76.0" width="34.9" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="782.6" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-06</text>
+<rect x="321.5" y="158.5" width="63.5" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="353.3" y="176.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-03</text>
+<rect x="800.0" y="76.0" width="37.7" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="818.9" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-04</text>
+<rect x="727.4" y="199.8" width="119.9" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="787.3" y="217.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-05</text>
+<rect x="847.3" y="76.0" width="33.8" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="864.1" y="93.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-06</text>
+<line x1="322.8" y1="70" x2="322.8" y2="235" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="75" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">2. Traditional Full Rescheduling Baseline</text>
+<rect x="75" y="263" width="940" height="165" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="75" y1="263.0" x2="1015" y2="263.0" stroke="#e2e8f0"/>
+<text x="67" y="287.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M01</text>
+<rect x="322.8" y="267.0" width="89.2" height="33.2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+<line x1="75" y1="304.2" x2="1015" y2="304.2" stroke="#e2e8f0"/>
+<text x="67" y="328.9" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M02</text>
+<line x1="75" y1="345.5" x2="1015" y2="345.5" stroke="#e2e8f0"/>
+<text x="67" y="370.1" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M03</text>
+<line x1="75" y1="386.8" x2="1015" y2="386.8" stroke="#e2e8f0"/>
+<text x="67" y="411.4" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M04</text>
+<rect x="75.0" y="269.0" width="48.0" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="99.0" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-01</text>
+<rect x="123.0" y="269.0" width="47.4" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="146.7" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-01</text>
+<rect x="123.0" y="310.2" width="113.2" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="179.6" y="327.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-02</text>
+<rect x="170.5" y="269.0" width="136.1" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="238.5" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-02</text>
+<rect x="236.2" y="310.2" width="45.8" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="259.1" y="327.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-01</text>
+<rect x="236.2" y="351.5" width="85.3" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="278.9" y="369.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-03</text>
+<rect x="282.0" y="310.2" width="114.3" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="339.2" y="327.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-02</text>
+<rect x="321.5" y="351.5" width="63.5" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="353.3" y="369.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-03</text>
+<rect x="321.5" y="392.8" width="130.5" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="386.8" y="410.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-04</text>
+<rect x="396.4" y="310.2" width="39.0" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="415.9" y="327.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-01</text>
+<rect x="396.4" y="351.5" width="65.2" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="429.0" y="369.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-03</text>
+<rect x="435.4" y="269.0" width="122.0" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="496.4" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-02</text>
+<rect x="435.4" y="310.2" width="25.4" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<rect x="452.0" y="392.8" width="41.5" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="472.8" y="410.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-05</text>
+<rect x="557.4" y="269.0" width="141.3" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="628.1" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-04</text>
+<rect x="557.4" y="310.2" width="103.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="609.1" y="327.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-03</text>
+<rect x="660.8" y="351.5" width="75.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="698.5" y="369.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-04</text>
+<rect x="698.7" y="269.0" width="96.9" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="747.1" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O002-02</text>
+<rect x="698.7" y="392.8" width="112.9" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="755.2" y="410.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-05</text>
+<rect x="795.6" y="269.0" width="37.7" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="814.4" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-04</text>
+<rect x="795.6" y="351.5" width="43.9" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="817.5" y="369.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O002-03</text>
+<rect x="811.6" y="392.8" width="119.9" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="871.6" y="410.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-05</text>
+<rect x="839.5" y="269.0" width="18.0" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<rect x="857.5" y="269.0" width="34.9" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="874.9" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-06</text>
+<rect x="931.5" y="269.0" width="33.8" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="948.4" y="286.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-06</text>
+<line x1="322.8" y1="263" x2="322.8" y2="428" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="75" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">3. Graph-Guided Selective Rescheduling (Frozen Ops Preserved)</text>
+<rect x="75" y="456" width="940" height="165" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="75" y1="456.0" x2="1015" y2="456.0" stroke="#e2e8f0"/>
+<text x="67" y="480.6" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M01</text>
+<rect x="322.8" y="460.0" width="89.2" height="33.2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+<line x1="75" y1="497.2" x2="1015" y2="497.2" stroke="#e2e8f0"/>
+<text x="67" y="521.9" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M02</text>
+<line x1="75" y1="538.5" x2="1015" y2="538.5" stroke="#e2e8f0"/>
+<text x="67" y="563.1" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M03</text>
+<line x1="75" y1="579.8" x2="1015" y2="579.8" stroke="#e2e8f0"/>
+<text x="67" y="604.4" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">M04</text>
+<rect x="75.0" y="462.0" width="48.0" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="99.0" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-01</text>
+<rect x="123.0" y="462.0" width="47.4" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="146.7" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-01</text>
+<rect x="123.0" y="503.2" width="113.2" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="179.6" y="520.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-02</text>
+<rect x="170.5" y="462.0" width="136.1" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="238.5" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-02</text>
+<rect x="236.2" y="503.2" width="45.8" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="259.1" y="520.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-01</text>
+<rect x="236.2" y="544.5" width="85.3" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="278.9" y="562.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-03</text>
+<rect x="282.0" y="503.2" width="114.3" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="339.2" y="520.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-02</text>
+<rect x="321.5" y="544.5" width="63.5" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="353.3" y="562.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-03</text>
+<rect x="321.5" y="585.8" width="130.5" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="386.8" y="603.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-04</text>
+<rect x="396.4" y="503.2" width="25.4" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<rect x="396.4" y="544.5" width="65.2" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="429.0" y="562.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-03</text>
+<rect x="412.0" y="462.0" width="28.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="426.2" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-01</text>
+<rect x="440.3" y="462.0" width="122.0" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="501.3" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-02</text>
+<rect x="452.0" y="585.8" width="41.5" height="29.2" fill="#2563eb" fill-opacity="0.88" stroke="#0f172a" stroke-width="0.8" rx="3"/>
+<text x="472.8" y="603.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O001-05</text>
+<rect x="562.4" y="462.0" width="141.3" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="633.0" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-04</text>
+<rect x="562.4" y="503.2" width="103.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="614.1" y="520.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-03</text>
+<rect x="665.8" y="544.5" width="75.4" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="703.5" y="562.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-04</text>
+<rect x="703.7" y="462.0" width="96.9" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="752.1" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O002-02</text>
+<rect x="703.7" y="585.8" width="112.9" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="760.1" y="603.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-05</text>
+<rect x="800.5" y="462.0" width="37.7" height="29.2" fill="#7c3aed" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="819.4" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O004-04</text>
+<rect x="800.5" y="544.5" width="43.9" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="822.5" y="562.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O002-03</text>
+<rect x="816.6" y="585.8" width="119.9" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="876.5" y="603.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-05</text>
+<rect x="844.4" y="462.0" width="18.0" height="29.2" fill="#16a34a" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<rect x="862.4" y="462.0" width="34.9" height="29.2" fill="#d97706" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="879.9" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O003-06</text>
+<rect x="936.5" y="462.0" width="33.8" height="29.2" fill="#0891b2" fill-opacity="0.88" stroke="#facc15" stroke-width="2.2" rx="3"/>
+<text x="953.3" y="479.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#ffffff">O005-06</text>
+<line x1="322.8" y1="456" x2="322.8" y2="621" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="5,3"/>
+</svg>

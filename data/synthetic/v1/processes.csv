@@ -1,0 +1,7 @@
+process_id,process_name,process_category,description
+PRC001,Cutting,Preparation,Cutting raw stock to rough blank dimensions.
+PRC002,Turning,Material Removal,Rotational shaping of cylindrical surfaces and faces.
+PRC003,Milling,Material Removal,"Multi-point rotary cutting of flat faces, slots, and pockets."
+PRC004,Drilling,Material Removal,Hole creation and precision bore processing.
+PRC005,Grinding,Finishing,Abrasive surface finishing for tight dimensional tolerances.
+PRC006,Inspection,Quality Assurance,Dimensional and visual verification before part release.

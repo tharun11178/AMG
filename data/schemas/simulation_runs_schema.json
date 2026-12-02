@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Simulation Runs Schema",
+  "description": "Schema definition for simulation_runs.csv (Reproducibility and provenance metadata).",
+  "type": "object",
+  "required": [
+    "simulation_id",
+    "scenario_id",
+    "schedule_id",
+    "random_seed",
+    "data_provenance",
+    "simulation_start",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "simulation_id": {
+      "type": "string",
+      "pattern": "^SIM[0-9]{3,6}$",
+      "description": "Unique simulation run identifier (e.g., SIM001)."
+    },
+    "scenario_id": {
+      "type": "string",
+      "pattern": "^SC[0-9]{3,5}$",
+      "description": "Scenario identifier."
+    },
+    "schedule_id": {
+      "type": "string",
+      "pattern": "^SCH[0-9]{3,5}$",
+      "description": "Foreign key referencing schedules.schedule_id."
+    },
+    "random_seed": {
+      "type": "integer",
+      "description": "Explicit RNG seed for reproducible replay."
+    },
+    "data_provenance": {
+      "type": "string",
+      "enum": ["synthetic", "benchmark"],
+      "description": "Dataset provenance classification."
+    },
+    "simulation_start": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Simulation start time in minutes."
+    },
+    "simulation_end": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Optional simulation end time in minutes (>= simulation_start)."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["RUNNING", "COMPLETED", "FAILED"],
+      "description": "Simulation execution status."
+    }
+  }
+}

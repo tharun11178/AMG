@@ -1,0 +1,7 @@
+{
+  "target_name": "energy_kwh",
+  "status": "selected",
+  "selected_model": "linear_regression",
+  "evaluation_date_utc": "2026-12-01T15:06:35.076417+00:00",
+  "selection_rationale": "Selected 'linear_regression' for 'energy_kwh' based on superior held-out Test accuracy (MAE=0.3022, RMSE=0.4127, R2=0.9341), consistent 4-fold Scenario-Grouped CV (mean R2=0.8615, std=0.0434), lower train-to-test overfitting gap (mild_validation_gap_stable_test), and fast deterministic inference for repeated scheduler/GA fitness evaluations."
+}

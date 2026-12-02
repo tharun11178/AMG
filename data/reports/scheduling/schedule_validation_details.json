@@ -1,0 +1,64 @@
+[
+  {
+    "schedule_id": "SCH001",
+    "algorithm": "FCFS",
+    "is_feasible": true,
+    "errors": [],
+    "warnings": [],
+    "info": {
+      "expected_operations": 25,
+      "scheduled_operations": 25,
+      "machines_used": 4,
+      "precedence_edges_checked": 20,
+      "fallback_estimates_used": 0
+    }
+  },
+  {
+    "schedule_id": "SCH002",
+    "algorithm": "SPT",
+    "is_feasible": true,
+    "errors": [],
+    "warnings": [
+      "Operation O004-04 on M01 used fallback duration estimate (18.96 min)."
+    ],
+    "info": {
+      "expected_operations": 25,
+      "scheduled_operations": 25,
+      "machines_used": 4,
+      "precedence_edges_checked": 20,
+      "fallback_estimates_used": 1
+    }
+  },
+  {
+    "schedule_id": "SCH003",
+    "algorithm": "EDD",
+    "is_feasible": true,
+    "errors": [],
+    "warnings": [
+      "Operation O004-04 on M01 used fallback duration estimate (18.96 min)."
+    ],
+    "info": {
+      "expected_operations": 25,
+      "scheduled_operations": 25,
+      "machines_used": 4,
+      "precedence_edges_checked": 20,
+      "fallback_estimates_used": 1
+    }
+  },
+  {
+    "schedule_id": "SCH004",
+    "algorithm": "PRIORITY",
+    "is_feasible": true,
+    "errors": [],
+    "warnings": [
+      "Operation O004-04 on M01 used fallback duration estimate (18.96 min)."
+    ],
+    "info": {
+      "expected_operations": 25,
+      "scheduled_operations": 25,
+      "machines_used": 4,
+      "precedence_edges_checked": 20,
+      "fallback_estimates_used": 1
+    }
+  }
+]

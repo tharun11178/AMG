@@ -1,0 +1,7 @@
+{
+  "target_name": "cost",
+  "status": "selected",
+  "selected_model": "linear_regression",
+  "evaluation_date_utc": "2026-12-01T15:06:35.076417+00:00",
+  "selection_rationale": "Selected 'linear_regression' for 'cost' based on superior held-out Test accuracy (MAE=21.6877, RMSE=30.123, R2=0.9501), consistent 4-fold Scenario-Grouped CV (mean R2=0.9261, std=0.0222), lower train-to-test overfitting gap (well_generalized), and fast deterministic inference for repeated scheduler/GA fitness evaluations."
+}

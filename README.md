@@ -124,4 +124,5 @@ Verified result: **`89 passed` in `50.36s`** (`0` failures, `0` skipped).
 - **Order due-date slack** yields `0.0 min` tardiness across recovered V1 runs, emphasizing makespan, schedule stability, and machine reassignments as primary V1 discriminators.
 - See [`docs/117_known_limitations.md`](docs/117_known_limitations.md) for the complete register.
 #   A M G  
+ #   A M G  
  

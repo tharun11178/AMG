@@ -1,0 +1,209 @@
+{
+  "native_importance": {
+    "method": "normalized_abs_coefficient_magnitude",
+    "available": true,
+    "ranked_features": [
+      {
+        "feature": "machine_workload",
+        "importance": 0.19407
+      },
+      {
+        "feature": "tool_condition",
+        "importance": 0.07078
+      },
+      {
+        "feature": "machine_power_kw",
+        "importance": 0.06736
+      },
+      {
+        "feature": "process_id",
+        "importance": 0.06135
+      },
+      {
+        "feature": "machine_hourly_cost",
+        "importance": 0.06069
+      },
+      {
+        "feature": "product_weight_kg",
+        "importance": 0.05682
+      },
+      {
+        "feature": "tool_remaining_life",
+        "importance": 0.05005
+      },
+      {
+        "feature": "material_type",
+        "importance": 0.04945
+      },
+      {
+        "feature": "process_category",
+        "importance": 0.04871
+      },
+      {
+        "feature": "compatibility_score",
+        "importance": 0.0484
+      },
+      {
+        "feature": "capability_level",
+        "importance": 0.03648
+      },
+      {
+        "feature": "machine_age",
+        "importance": 0.0351
+      },
+      {
+        "feature": "machine_type",
+        "importance": 0.03432
+      },
+      {
+        "feature": "shift",
+        "importance": 0.02549
+      },
+      {
+        "feature": "operation_complexity",
+        "importance": 0.02297
+      },
+      {
+        "feature": "material_hardness",
+        "importance": 0.02266
+      },
+      {
+        "feature": "quantity",
+        "importance": 0.02179
+      },
+      {
+        "feature": "batch_size",
+        "importance": 0.02179
+      },
+      {
+        "feature": "machine_availability",
+        "importance": 0.02141
+      },
+      {
+        "feature": "product_complexity",
+        "importance": 0.01661
+      },
+      {
+        "feature": "material_density",
+        "importance": 0.01218
+      },
+      {
+        "feature": "setup_time",
+        "importance": 0.01046
+      },
+      {
+        "feature": "machine_speed_factor",
+        "importance": 0.00553
+      },
+      {
+        "feature": "machine_reliability",
+        "importance": 0.00553
+      }
+    ],
+    "note": "Normalized absolute weight magnitude on standardized inputs; sensitive to collinearity and does NOT establish causality."
+  },
+  "permutation_importance": {
+    "method": "permutation_importance",
+    "metric": "f1_drop",
+    "available": true,
+    "ranked_features": [
+      {
+        "feature": "quantity",
+        "importance": 0.0
+      },
+      {
+        "feature": "operation_complexity",
+        "importance": 0.0
+      },
+      {
+        "feature": "setup_time",
+        "importance": 0.0
+      },
+      {
+        "feature": "batch_size",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_speed_factor",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_hourly_cost",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_power_kw",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_reliability",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_availability",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_age",
+        "importance": 0.0
+      },
+      {
+        "feature": "product_complexity",
+        "importance": 0.0
+      },
+      {
+        "feature": "product_weight_kg",
+        "importance": 0.0
+      },
+      {
+        "feature": "material_hardness",
+        "importance": 0.0
+      },
+      {
+        "feature": "material_density",
+        "importance": 0.0
+      },
+      {
+        "feature": "tool_condition",
+        "importance": 0.0
+      },
+      {
+        "feature": "tool_remaining_life",
+        "importance": 0.0
+      },
+      {
+        "feature": "compatibility_score",
+        "importance": 0.0
+      },
+      {
+        "feature": "capability_level",
+        "importance": 0.0
+      },
+      {
+        "feature": "process_id",
+        "importance": 0.0
+      },
+      {
+        "feature": "process_category",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_type",
+        "importance": 0.0
+      },
+      {
+        "feature": "material_type",
+        "importance": 0.0
+      },
+      {
+        "feature": "shift",
+        "importance": 0.0
+      },
+      {
+        "feature": "machine_workload",
+        "importance": -0.08
+      }
+    ],
+    "note": "Measures predictive reliance on held-out rows; correlated features can split importance, and importance does NOT imply causality."
+  }
+}

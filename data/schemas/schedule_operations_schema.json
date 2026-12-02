@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Schedule Operations Schema",
+  "description": "Schema definition for schedule_operations.csv (Operation-level schedule assignments).",
+  "type": "object",
+  "required": [
+    "schedule_id",
+    "operation_id",
+    "machine_id",
+    "start_time",
+    "end_time",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schedule_id": {
+      "type": "string",
+      "pattern": "^SCH[0-9]{3,5}$",
+      "description": "Foreign key referencing schedules.schedule_id."
+    },
+    "operation_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}-[0-9]{2}$",
+      "description": "Foreign key referencing operations.operation_id."
+    },
+    "machine_id": {
+      "type": "string",
+      "pattern": "^M[0-9]{2,3}$",
+      "description": "Foreign key referencing machines.machine_id."
+    },
+    "start_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Planned start time in minutes (>= 0)."
+    },
+    "end_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Planned end time in minutes (>= start_time)."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["PLANNED", "COMPLETED", "LOCKED", "REASSIGNED", "SHIFTED", "INTERRUPTED"],
+      "description": "Operation assignment status."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Operation Precedence Schema",
+  "description": "Schema definition for operation_precedence.csv (Transactional DAG Edges).",
+  "type": "object",
+  "required": [
+    "predecessor_operation_id",
+    "successor_operation_id"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "predecessor_operation_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}-[0-9]{2}$",
+      "description": "Foreign key referencing operations.operation_id (must complete first)."
+    },
+    "successor_operation_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}-[0-9]{2}$",
+      "description": "Foreign key referencing operations.operation_id (depends on predecessor)."
+    }
+  }
+}

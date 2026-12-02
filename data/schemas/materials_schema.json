@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Materials Schema",
+  "description": "Schema definition for materials.csv (Master Data). Properties are simulated assumptions.",
+  "type": "object",
+  "required": [
+    "material_id",
+    "material_name",
+    "material_type",
+    "hardness",
+    "unit_cost",
+    "unit"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "material_id": {
+      "type": "string",
+      "pattern": "^MAT[0-9]{3}$",
+      "description": "Unique material identifier (e.g., MAT001)."
+    },
+    "material_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Material name."
+    },
+    "material_type": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Broad material category (e.g., Metal)."
+    },
+    "hardness": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Simulated relative hardness index."
+    },
+    "density": {
+      "type": ["number", "null"],
+      "exclusiveMinimum": 0,
+      "description": "Optional simulated relative density (g/cm^3)."
+    },
+    "unit_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Simulated raw material unit cost in INR."
+    },
+    "unit": {
+      "type": "string",
+      "enum": ["kg", "unit"],
+      "description": "Cost basis unit."
+    }
+  }
+}

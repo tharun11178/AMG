@@ -1,0 +1,99 @@
+{
+  "model_name": "random_forest",
+  "model_version": "0.1.0-phase9",
+  "target_name": "processing_time",
+  "target_definition": {
+    "task_type": "regression",
+    "unit": "minutes",
+    "description": "Actual duration of a manufacturing operation from start to completion.",
+    "min_valid": 0.0
+  },
+  "feature_list": [
+    "quantity",
+    "operation_complexity",
+    "setup_time",
+    "batch_size",
+    "machine_speed_factor",
+    "machine_hourly_cost",
+    "machine_power_kw",
+    "machine_workload",
+    "machine_reliability",
+    "machine_availability",
+    "machine_age",
+    "product_complexity",
+    "product_weight_kg",
+    "material_hardness",
+    "material_density",
+    "tool_condition",
+    "tool_remaining_life",
+    "compatibility_score",
+    "capability_level",
+    "process_id",
+    "process_category",
+    "machine_type",
+    "material_type",
+    "shift"
+  ],
+  "transformed_feature_count": 36,
+  "dataset_version": "v1",
+  "data_provenance": "synthetic",
+  "random_seed": 42,
+  "training_timestamp_utc": "2026-12-01T14:51:52.297667+00:00",
+  "training_configuration": {
+    "dataset_version": "v1",
+    "processed_dir": "data\\processed\\v1",
+    "schema_dir": "data\\schemas",
+    "artifacts_dir": "artifacts\\ml_models",
+    "reports_dir": "artifacts\\ml_reports",
+    "random_seed": 42,
+    "n_estimators": 40,
+    "rf_max_depth": 6,
+    "rf_min_samples_leaf": 2,
+    "ridge_alpha": 1.0,
+    "logistic_lr": 0.1,
+    "logistic_epochs": 600,
+    "logistic_l2": 0.05
+  },
+  "split_metadata": {
+    "strategy": "stratified_scenario_grouped_split",
+    "train_scenarios": [
+      "SC001",
+      "SC003",
+      "SC005",
+      "SC006",
+      "SC009",
+      "SC010"
+    ],
+    "val_scenarios": [
+      "SC004",
+      "SC008"
+    ],
+    "test_scenarios": [
+      "SC002",
+      "SC007"
+    ],
+    "train_rows": 90,
+    "val_rows": 30,
+    "test_rows": 30,
+    "train_defects": 3,
+    "val_defects": 0,
+    "test_defects": 3
+  },
+  "metrics": {
+    "train": {
+      "mae": 1.9494,
+      "rmse": 2.9094,
+      "r2": 0.9768
+    },
+    "validation": {
+      "mae": 5.4758,
+      "rmse": 7.1711,
+      "r2": 0.8467
+    },
+    "test": {
+      "mae": 3.9711,
+      "rmse": 5.2223,
+      "r2": 0.9159
+    }
+  }
+}

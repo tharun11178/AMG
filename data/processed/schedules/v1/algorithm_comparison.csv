@@ -1,0 +1,5 @@
+schedule_id,algorithm,machine_strategy,makespan,total_completion_time,total_tardiness,tardy_orders,on_time_orders,machine_utilization_pct,total_idle_time,total_cost,total_energy,runtime_seconds,feasibility
+SCH001,FCFS,earliest_completion_time,471.53,1641.89,0.0,0,5,53.52,876.67,7002.31,108.852,0.002348,True
+SCH002,SPT,earliest_completion_time,874.64,2888.46,403.39,2,3,28.43,2504.03,7411.83,115.681,0.001765,True
+SCH003,EDD,earliest_completion_time,740.93,2313.76,0.0,0,5,33.61,1967.7,7427.51,115.945,0.002276,True
+SCH004,PRIORITY,earliest_completion_time,740.93,2670.7,200.93,1,4,33.61,1967.7,7427.51,115.945,0.001342,True

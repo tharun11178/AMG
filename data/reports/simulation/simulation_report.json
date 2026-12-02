@@ -1,0 +1,184 @@
+{
+  "runs_count": 4,
+  "metrics": [
+    {
+      "simulation_id": "SIM001",
+      "schedule_id": "SCH001",
+      "scenario_id": "SC001",
+      "algorithm": "FCFS",
+      "makespan": 471.53,
+      "simulation_duration": 471.53,
+      "operations_executed": 25,
+      "orders_completed": 5,
+      "throughput": 5,
+      "total_tardiness": 0.0,
+      "tardy_orders": 0,
+      "on_time_orders": 5,
+      "average_machine_utilization_pct": 53.52,
+      "total_busy_time": 1009.45,
+      "total_idle_time": 876.67,
+      "mean_waiting_time": 16.9,
+      "max_waiting_time": 61.4,
+      "mean_start_deviation": 0.0,
+      "mean_completion_deviation": 0.0
+    },
+    {
+      "simulation_id": "SIM002",
+      "schedule_id": "SCH002",
+      "scenario_id": "SC001",
+      "algorithm": "SPT",
+      "makespan": 874.64,
+      "simulation_duration": 874.64,
+      "operations_executed": 25,
+      "orders_completed": 5,
+      "throughput": 5,
+      "total_tardiness": 403.39,
+      "tardy_orders": 2,
+      "on_time_orders": 3,
+      "average_machine_utilization_pct": 28.43,
+      "total_busy_time": 994.53,
+      "total_idle_time": 2504.03,
+      "mean_waiting_time": 67.36,
+      "max_waiting_time": 508.77,
+      "mean_start_deviation": 0.0,
+      "mean_completion_deviation": 0.0
+    },
+    {
+      "simulation_id": "SIM003",
+      "schedule_id": "SCH003",
+      "scenario_id": "SC001",
+      "algorithm": "EDD",
+      "makespan": 740.93,
+      "simulation_duration": 740.93,
+      "operations_executed": 25,
+      "orders_completed": 5,
+      "throughput": 5,
+      "total_tardiness": 0.0,
+      "tardy_orders": 0,
+      "on_time_orders": 5,
+      "average_machine_utilization_pct": 33.61,
+      "total_busy_time": 996.02,
+      "total_idle_time": 1967.7,
+      "mean_waiting_time": 44.31,
+      "max_waiting_time": 259.78,
+      "mean_start_deviation": 0.0,
+      "mean_completion_deviation": 0.0
+    },
+    {
+      "simulation_id": "SIM004",
+      "schedule_id": "SCH004",
+      "scenario_id": "SC001",
+      "algorithm": "PRIORITY",
+      "makespan": 740.93,
+      "simulation_duration": 740.93,
+      "operations_executed": 25,
+      "orders_completed": 5,
+      "throughput": 5,
+      "total_tardiness": 200.93,
+      "tardy_orders": 1,
+      "on_time_orders": 4,
+      "average_machine_utilization_pct": 33.61,
+      "total_busy_time": 996.02,
+      "total_idle_time": 1967.7,
+      "mean_waiting_time": 58.59,
+      "max_waiting_time": 456.73,
+      "mean_start_deviation": 0.0,
+      "mean_completion_deviation": 0.0
+    }
+  ],
+  "per_machine_details": [
+    {
+      "simulation_id": "SIM001",
+      "algorithm": "FCFS",
+      "busy_time": {
+        "M01": 381.88,
+        "M02": 242.72,
+        "M03": 147.23,
+        "M04": 237.62
+      },
+      "idle_time": {
+        "M01": 89.65,
+        "M02": 228.81,
+        "M03": 324.3,
+        "M04": 233.91
+      },
+      "utilization_pct": {
+        "M01": 80.99,
+        "M02": 51.47,
+        "M03": 31.22,
+        "M04": 50.39
+      }
+    },
+    {
+      "simulation_id": "SIM002",
+      "algorithm": "SPT",
+      "busy_time": {
+        "M01": 486.04,
+        "M02": 272.93,
+        "M03": 35.75,
+        "M04": 199.81
+      },
+      "idle_time": {
+        "M01": 388.6,
+        "M02": 601.71,
+        "M03": 838.89,
+        "M04": 674.83
+      },
+      "utilization_pct": {
+        "M01": 55.57,
+        "M02": 31.2,
+        "M03": 4.09,
+        "M04": 22.84
+      }
+    },
+    {
+      "simulation_id": "SIM003",
+      "algorithm": "EDD",
+      "busy_time": {
+        "M01": 491.45,
+        "M02": 269.01,
+        "M03": 35.75,
+        "M04": 199.81
+      },
+      "idle_time": {
+        "M01": 249.48,
+        "M02": 471.92,
+        "M03": 705.18,
+        "M04": 541.12
+      },
+      "utilization_pct": {
+        "M01": 66.33,
+        "M02": 36.31,
+        "M03": 4.83,
+        "M04": 26.97
+      }
+    },
+    {
+      "simulation_id": "SIM004",
+      "algorithm": "PRIORITY",
+      "busy_time": {
+        "M01": 491.45,
+        "M02": 269.01,
+        "M03": 35.75,
+        "M04": 199.81
+      },
+      "idle_time": {
+        "M01": 249.48,
+        "M02": 471.92,
+        "M03": 705.18,
+        "M04": 541.12
+      },
+      "utilization_pct": {
+        "M01": 66.33,
+        "M02": 36.31,
+        "M03": 4.83,
+        "M04": 26.97
+      }
+    }
+  ],
+  "visualizations": {
+    "execution_timeline": "artifacts\\simulation\\execution_timeline_SCH001.png",
+    "utilization_comparison": "artifacts\\simulation\\machine_utilization_comparison.png",
+    "order_progress": "artifacts\\simulation\\order_progress_SCH001.png"
+  }
+}

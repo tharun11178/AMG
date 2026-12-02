@@ -1,0 +1,6 @@
+algorithm,random_seed,objective,population_size,generations_configured,generations_executed,termination_reason,makespan,total_tardiness,tardy_orders,on_time_orders,total_completion_time,machine_utilization_pct,total_idle_time,total_cost,total_energy,feasibility,runtime_seconds,total_repairs_recorded,estimation_source
+GENETIC_ALGORITHM,42,makespan,50,100,100,max_generations_reached,406.63,0.0,0,5,1716.47,58.52,674.76,6643.24,103.574,True,7.1007,572,ml_selected_linear_regression
+GENETIC_ALGORITHM,101,makespan,50,100,100,max_generations_reached,408.07,0.0,0,5,1488.01,58.3,680.69,6565.25,102.019,True,6.5121,541,ml_selected_linear_regression
+GENETIC_ALGORITHM,202,makespan,50,100,100,max_generations_reached,406.63,0.0,0,5,1552.05,58.82,669.8,6533.93,101.591,True,6.5118,566,ml_selected_linear_regression
+GENETIC_ALGORITHM,303,makespan,50,100,100,max_generations_reached,406.63,0.0,0,5,1567.21,58.46,675.73,6567.98,102.101,True,6.6808,560,ml_selected_linear_regression
+GENETIC_ALGORITHM,404,makespan,50,100,100,max_generations_reached,426.13,0.0,0,5,1708.69,55.8,753.32,6634.4,103.415,True,6.9009,580,ml_selected_linear_regression

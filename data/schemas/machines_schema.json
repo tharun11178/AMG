@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Machines Schema",
+  "description": "Schema definition for machines.csv (Master Data). Values are simulated factory assumptions.",
+  "type": "object",
+  "required": [
+    "machine_id",
+    "machine_name",
+    "machine_type",
+    "speed_factor",
+    "hourly_cost",
+    "power_kw",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "machine_id": {
+      "type": "string",
+      "pattern": "^M[0-9]{2,3}$",
+      "description": "Unique machine identifier (e.g., M01)."
+    },
+    "machine_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable machine name."
+    },
+    "machine_type": {
+      "type": "string",
+      "enum": ["Milling", "Turning", "Drilling", "Grinding"],
+      "description": "Machine category."
+    },
+    "speed_factor": {
+      "type": "number",
+      "minimum": 0.2,
+      "maximum": 3.0,
+      "description": "Relative processing speed multiplier (1.0 = nominal)."
+    },
+    "hourly_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Simulated operating cost in INR/hour."
+    },
+    "power_kw": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Simulated operating power draw in kW."
+    },
+    "reliability": {
+      "type": ["number", "null"],
+      "exclusiveMinimum": 0,
+      "maximum": 1.0,
+      "description": "Optional simulated baseline reliability index (0-1)."
+    },
+    "availability": {
+      "type": ["number", "null"],
+      "exclusiveMinimum": 0,
+      "maximum": 1.0,
+      "description": "Optional simulated baseline uptime ratio (0-1)."
+    },
+    "machine_age": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Optional simulated machine age in years."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["IDLE", "BUSY", "DOWN", "MAINTENANCE"],
+      "description": "Current operational status."
+    }
+  }
+}

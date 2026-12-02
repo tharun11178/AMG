@@ -1,0 +1,132 @@
+{
+  "model_name": "logistic_regression",
+  "model_version": "0.1.0-phase9",
+  "target_name": "quality_label",
+  "target_definition": {
+    "task_type": "classification",
+    "unit": "binary_class",
+    "encoding": {
+      "0": "Acceptable quality",
+      "1": "Quality issue / defect"
+    },
+    "description": "Binary quality outcome observed after executing the operation."
+  },
+  "feature_list": [
+    "quantity",
+    "operation_complexity",
+    "setup_time",
+    "batch_size",
+    "machine_speed_factor",
+    "machine_hourly_cost",
+    "machine_power_kw",
+    "machine_workload",
+    "machine_reliability",
+    "machine_availability",
+    "machine_age",
+    "product_complexity",
+    "product_weight_kg",
+    "material_hardness",
+    "material_density",
+    "tool_condition",
+    "tool_remaining_life",
+    "compatibility_score",
+    "capability_level",
+    "process_id",
+    "process_category",
+    "machine_type",
+    "material_type",
+    "shift"
+  ],
+  "transformed_feature_count": 36,
+  "dataset_version": "v1",
+  "data_provenance": "synthetic",
+  "random_seed": 42,
+  "training_timestamp_utc": "2026-12-01T14:51:59.271389+00:00",
+  "training_configuration": {
+    "dataset_version": "v1",
+    "processed_dir": "data\\processed\\v1",
+    "schema_dir": "data\\schemas",
+    "artifacts_dir": "artifacts\\ml_models",
+    "reports_dir": "artifacts\\ml_reports",
+    "random_seed": 42,
+    "n_estimators": 40,
+    "rf_max_depth": 6,
+    "rf_min_samples_leaf": 2,
+    "ridge_alpha": 1.0,
+    "logistic_lr": 0.1,
+    "logistic_epochs": 600,
+    "logistic_l2": 0.05
+  },
+  "split_metadata": {
+    "strategy": "stratified_scenario_grouped_split",
+    "train_scenarios": [
+      "SC001",
+      "SC003",
+      "SC005",
+      "SC006",
+      "SC009",
+      "SC010"
+    ],
+    "val_scenarios": [
+      "SC004",
+      "SC008"
+    ],
+    "test_scenarios": [
+      "SC002",
+      "SC007"
+    ],
+    "train_rows": 90,
+    "val_rows": 30,
+    "test_rows": 30,
+    "train_defects": 3,
+    "val_defects": 0,
+    "test_defects": 3
+  },
+  "metrics": {
+    "train": {
+      "accuracy": 0.8556,
+      "precision": 0.1875,
+      "recall": 1.0,
+      "f1_score": 0.3158,
+      "roc_auc": 0.9808,
+      "confusion_matrix": {
+        "tn": 74,
+        "fp": 13,
+        "fn": 0,
+        "tp": 3
+      },
+      "support_positive": 3,
+      "support_negative": 87
+    },
+    "validation": {
+      "accuracy": 0.9667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": null,
+      "confusion_matrix": {
+        "tn": 29,
+        "fp": 1,
+        "fn": 0,
+        "tp": 0
+      },
+      "support_positive": 0,
+      "support_negative": 30
+    },
+    "test": {
+      "accuracy": 0.9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.7531,
+      "confusion_matrix": {
+        "tn": 27,
+        "fp": 0,
+        "fn": 3,
+        "tp": 0
+      },
+      "support_positive": 3,
+      "support_negative": 27
+    }
+  }
+}

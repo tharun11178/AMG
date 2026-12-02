@@ -1,0 +1,155 @@
+{
+  "total_log_entries_across_runs": 348,
+  "sample_first_run_logs": [
+    {
+      "timestamp": 0.0,
+      "event_type": "SIMULATION_STARTED",
+      "simulation_id": "SIM001",
+      "machine_id": null,
+      "operation_id": null,
+      "order_id": null,
+      "description": "Simulation SIM001 started for schedule SCH001 (FCFS).",
+      "state_changes": "Simulation: INITIALIZED -> RUNNING"
+    },
+    {
+      "timestamp": 0.0,
+      "event_type": "ORDER_RELEASED",
+      "simulation_id": "SIM001",
+      "machine_id": null,
+      "operation_id": null,
+      "order_id": "O001",
+      "description": "Order O001 released to factory floor (due=480.0 min).",
+      "state_changes": "Order O001: PENDING -> RELEASED"
+    },
+    {
+      "timestamp": 0.0,
+      "event_type": "ORDER_RELEASED",
+      "simulation_id": "SIM001",
+      "machine_id": null,
+      "operation_id": null,
+      "order_id": "O004",
+      "description": "Order O004 released to factory floor (due=540.0 min).",
+      "state_changes": "Order O004: PENDING -> RELEASED"
+    },
+    {
+      "timestamp": 0.0,
+      "event_type": "OPERATION_STARTED",
+      "simulation_id": "SIM001",
+      "machine_id": "M01",
+      "operation_id": "O001-01",
+      "order_id": "O001",
+      "description": "Operation O001-01 started on M01 (planned_end=26.0 min).",
+      "state_changes": "Op O001-01: READY -> RUNNING; Machine M01: IDLE -> BUSY"
+    },
+    {
+      "timestamp": 0.0,
+      "event_type": "OPERATION_STARTED",
+      "simulation_id": "SIM001",
+      "machine_id": "M02",
+      "operation_id": "O004-01",
+      "order_id": "O004",
+      "description": "Operation O004-01 started on M02 (planned_end=22.7 min).",
+      "state_changes": "Op O004-01: READY -> RUNNING; Machine M02: IDLE -> BUSY"
+    },
+    {
+      "timestamp": 22.7,
+      "event_type": "OPERATION_COMPLETED",
+      "simulation_id": "SIM001",
+      "machine_id": "M02",
+      "operation_id": "O004-01",
+      "order_id": "O004",
+      "description": "Operation O004-01 completed on M02 (duration=22.7 min).",
+      "state_changes": "Op O004-01: RUNNING -> COMPLETED"
+    },
+    {
+      "timestamp": 22.7,
+      "event_type": "MACHINE_IDLE",
+      "simulation_id": "SIM001",
+      "machine_id": "M02",
+      "operation_id": null,
+      "order_id": null,
+      "description": "Machine M02 returned to IDLE.",
+      "state_changes": "Machine M02: BUSY -> IDLE"
+    },
+    {
+      "timestamp": 26.0,
+      "event_type": "OPERATION_COMPLETED",
+      "simulation_id": "SIM001",
+      "machine_id": "M01",
+      "operation_id": "O001-01",
+      "order_id": "O001",
+      "description": "Operation O001-01 completed on M01 (duration=26.0 min).",
+      "state_changes": "Op O001-01: RUNNING -> COMPLETED"
+    },
+    {
+      "timestamp": 26.0,
+      "event_type": "MACHINE_IDLE",
+      "simulation_id": "SIM001",
+      "machine_id": "M01",
+      "operation_id": null,
+      "order_id": null,
+      "description": "Machine M01 returned to IDLE.",
+      "state_changes": "Machine M01: BUSY -> IDLE"
+    },
+    {
+      "timestamp": 26.0,
+      "event_type": "OPERATION_STARTED",
+      "simulation_id": "SIM001",
+      "machine_id": "M01",
+      "operation_id": "O004-02",
+      "order_id": "O004",
+      "description": "Operation O004-02 started on M01 (planned_end=95.44 min).",
+      "state_changes": "Op O004-02: READY -> RUNNING; Machine M01: IDLE -> BUSY"
+    },
+    {
+      "timestamp": 26.0,
+      "event_type": "OPERATION_STARTED",
+      "simulation_id": "SIM001",
+      "machine_id": "M02",
+      "operation_id": "O001-02",
+      "order_id": "O001",
+      "description": "Operation O001-02 started on M02 (planned_end=91.4 min).",
+      "state_changes": "Op O001-02: READY -> RUNNING; Machine M02: IDLE -> BUSY"
+    },
+    {
+      "timestamp": 30.0,
+      "event_type": "ORDER_RELEASED",
+      "simulation_id": "SIM001",
+      "machine_id": null,
+      "operation_id": null,
+      "order_id": "O002",
+      "description": "Order O002 released to factory floor (due=600.0 min).",
+      "state_changes": "Order O002: PENDING -> RELEASED"
+    },
+    {
+      "timestamp": 60.0,
+      "event_type": "ORDER_RELEASED",
+      "simulation_id": "SIM001",
+      "machine_id": null,
+      "operation_id": null,
+      "order_id": "O003",
+      "description": "Order O003 released to factory floor (due=720.0 min).",
+      "state_changes": "Order O003: PENDING -> RELEASED"
+    },
+    {
+      "timestamp": 91.4,
+      "event_type": "OPERATION_COMPLETED",
+      "simulation_id": "SIM001",
+      "machine_id": "M02",
+      "operation_id": "O001-02",
+      "order_id": "O001",
+      "description": "Operation O001-02 completed on M02 (duration=65.4 min).",
+      "state_changes": "Op O001-02: RUNNING -> COMPLETED"
+    },
+    {
+      "timestamp": 91.4,
+      "event_type": "MACHINE_IDLE",
+      "simulation_id": "SIM001",
+      "machine_id": "M02",
+      "operation_id": null,
+      "order_id": null,
+      "description": "Machine M02 returned to IDLE.",
+      "state_changes": "Machine M02: BUSY -> IDLE"
+    }
+  ]
+}

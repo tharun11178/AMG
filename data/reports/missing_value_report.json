@@ -1,0 +1,72 @@
+{
+  "has_required_missing_errors": false,
+  "required_missing_error_count": 0,
+  "total_missing_cells": 1,
+  "summary_by_table": {
+    "machines": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "materials": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "processes": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "tools": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "products": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "orders": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "operations": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "operation_precedence": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "operation_machine_compatibility": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "observations": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 0,
+      "recoverable_optional": 0
+    },
+    "machine_events": {
+      "required_missing_errors": 0,
+      "legitimate_nulls": 1,
+      "recoverable_optional": 0
+    }
+  },
+  "findings": [
+    {
+      "table": "machine_events",
+      "row_index": 5,
+      "column": "machine_id",
+      "raw_value": "",
+      "classification": "LEGITIMATE_NULL",
+      "note": "MATERIAL_DELAY event legitimately has no single target machine_id."
+    }
+  ]
+}

@@ -1,0 +1,1272 @@
+{
+  "machines": {
+    "num_rows": 4,
+    "num_columns": 10,
+    "column_names": [
+      "machine_id",
+      "machine_name",
+      "machine_type",
+      "speed_factor",
+      "hourly_cost",
+      "power_kw",
+      "reliability",
+      "availability",
+      "machine_age",
+      "status"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "machine_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        }
+      },
+      "machine_name": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "CNC Milling": 1,
+          "CNC Lathe": 1,
+          "Drilling Machine": 1,
+          "Grinding Machine": 1
+        }
+      },
+      "machine_type": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "Milling": 1,
+          "Turning": 1,
+          "Drilling": 1,
+          "Grinding": 1
+        }
+      },
+      "speed_factor": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "min": 0.9,
+        "max": 1.1,
+        "mean": 1.0,
+        "median": 1.0,
+        "std_dev": 0.0816
+      },
+      "hourly_cost": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 250.0,
+        "max": 500.0,
+        "mean": 387.5,
+        "median": 400.0,
+        "std_dev": 110.8678
+      },
+      "power_kw": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 4.0,
+        "max": 8.0,
+        "mean": 6.0,
+        "median": 6.0,
+        "std_dev": 1.8257
+      },
+      "reliability": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "min": 0.94,
+        "max": 0.96,
+        "mean": 0.95,
+        "median": 0.95,
+        "std_dev": 0.0082
+      },
+      "availability": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "min": 0.96,
+        "max": 0.98,
+        "mean": 0.9725,
+        "median": 0.975,
+        "std_dev": 0.0096
+      },
+      "machine_age": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 4.0,
+        "max": 7.0,
+        "mean": 5.5,
+        "median": 5.5,
+        "std_dev": 1.291
+      },
+      "status": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "top_distribution": {
+          "IDLE": 4
+        }
+      }
+    }
+  },
+  "materials": {
+    "num_rows": 7,
+    "num_columns": 7,
+    "column_names": [
+      "material_id",
+      "material_name",
+      "material_type",
+      "hardness",
+      "density",
+      "unit_cost",
+      "unit"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "material_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "top_distribution": {
+          "MAT001": 1,
+          "MAT002": 1,
+          "MAT003": 1,
+          "MAT004": 1,
+          "MAT005": 1,
+          "MAT006": 1,
+          "MAT007": 1
+        }
+      },
+      "material_name": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "top_distribution": {
+          "Aluminum": 1,
+          "Mild Steel": 1,
+          "Carbon Steel": 1,
+          "Alloy Steel": 1,
+          "Cast Iron": 1,
+          "Stainless Steel": 1,
+          "Brass": 1
+        }
+      },
+      "material_type": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "top_distribution": {
+          "Metal": 7
+        }
+      },
+      "hardness": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "min": 70.0,
+        "max": 240.0,
+        "mean": 162.8571,
+        "median": 180.0,
+        "std_dev": 66.3235
+      },
+      "density": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 2.7,
+        "max": 8.5,
+        "mean": 7.1214,
+        "median": 7.85,
+        "std_dev": 1.9855
+      },
+      "unit_cost": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "min": 140.0,
+        "max": 420.0,
+        "mean": 260.0,
+        "median": 250.0,
+        "std_dev": 107.2381
+      },
+      "unit": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "top_distribution": {
+          "kg": 7
+        }
+      }
+    }
+  },
+  "processes": {
+    "num_rows": 6,
+    "num_columns": 4,
+    "column_names": [
+      "process_id",
+      "process_name",
+      "process_category",
+      "description"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "process_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "top_distribution": {
+          "PRC001": 1,
+          "PRC002": 1,
+          "PRC003": 1,
+          "PRC004": 1,
+          "PRC005": 1,
+          "PRC006": 1
+        }
+      },
+      "process_name": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "top_distribution": {
+          "Cutting": 1,
+          "Turning": 1,
+          "Milling": 1,
+          "Drilling": 1,
+          "Grinding": 1,
+          "Inspection": 1
+        }
+      },
+      "process_category": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "Material Removal": 3,
+          "Preparation": 1,
+          "Finishing": 1,
+          "Quality Assurance": 1
+        }
+      },
+      "description": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "top_distribution": {
+          "Cutting raw stock to rough blank dimensions.": 1,
+          "Rotational shaping of cylindrical surfaces and faces.": 1,
+          "Multi-point rotary cutting of flat faces, slots, and pockets.": 1,
+          "Hole creation and precision bore processing.": 1,
+          "Abrasive surface finishing for tight dimensional tolerances.": 1,
+          "Dimensional and visual verification before part release.": 1
+        }
+      }
+    }
+  },
+  "tools": {
+    "num_rows": 8,
+    "num_columns": 6,
+    "column_names": [
+      "tool_id",
+      "tool_name",
+      "tool_type",
+      "condition_score",
+      "remaining_life",
+      "compatible_process"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "tool_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "top_distribution": {
+          "T001": 1,
+          "T002": 1,
+          "T003": 1,
+          "T004": 1,
+          "T005": 1,
+          "T006": 1,
+          "T007": 1,
+          "T008": 1
+        }
+      },
+      "tool_name": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "top_distribution": {
+          "Stock Roughing Cutter": 1,
+          "Carbide Turning Insert": 1,
+          "Carbide End Mill": 1,
+          "HSS Twist Drill": 1,
+          "Carbide Indexable Drill": 1,
+          "Precision Grinding Wheel": 1,
+          "Touch Probe Gauge": 1,
+          "Face Mill Cutter": 1
+        }
+      },
+      "tool_type": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "Cutter": 3,
+          "DrillBit": 2,
+          "Insert": 1,
+          "GrindWheel": 1,
+          "Gauge": 1
+        }
+      },
+      "condition_score": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "min": 0.73,
+        "max": 0.96,
+        "mean": 0.85,
+        "median": 0.86,
+        "std_dev": 0.0796
+      },
+      "remaining_life": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "min": 81.0,
+        "max": 140.3,
+        "mean": 101.5625,
+        "median": 94.15,
+        "std_dev": 21.9932
+      },
+      "compatible_process": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "top_distribution": {
+          "PRC003": 2,
+          "PRC004": 2,
+          "PRC001": 1,
+          "PRC002": 1,
+          "PRC005": 1,
+          "PRC006": 1
+        }
+      }
+    }
+  },
+  "products": {
+    "num_rows": 5,
+    "num_columns": 6,
+    "column_names": [
+      "product_id",
+      "product_name",
+      "material_id",
+      "complexity",
+      "weight_kg",
+      "description"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "product_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "PRD001": 1,
+          "PRD002": 1,
+          "PRD003": 1,
+          "PRD004": 1,
+          "PRD005": 1
+        }
+      },
+      "product_name": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "Shaft": 1,
+          "Bracket": 1,
+          "Gear": 1,
+          "Plate": 1,
+          "Housing": 1
+        }
+      },
+      "material_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "MAT003": 1,
+          "MAT001": 1,
+          "MAT004": 1,
+          "MAT002": 1,
+          "MAT005": 1
+        }
+      },
+      "complexity": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.0,
+        "median": 3.0,
+        "std_dev": 1.5811
+      },
+      "weight_kg": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 1.2,
+        "max": 6.5,
+        "mean": 3.46,
+        "median": 3.1,
+        "std_dev": 1.9807
+      },
+      "description": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "Cylindrical power-transmission shaft requiring turning, drilling, and grinding.": 1,
+          "Structural mounting bracket with milled faces and fastener holes.": 1,
+          "Precision mechanical gear requiring turning, drilling, milling, and grinding.": 1,
+          "Flat mounting plate requiring face milling and hole drilling.": 1,
+          "Complex cast enclosure requiring multi-face milling, turning, drilling, and grinding.": 1
+        }
+      }
+    }
+  },
+  "orders": {
+    "num_rows": 5,
+    "num_columns": 7,
+    "column_names": [
+      "order_id",
+      "product_id",
+      "quantity",
+      "release_time",
+      "due_time",
+      "priority",
+      "order_status"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "order_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "O001": 1,
+          "O002": 1,
+          "O003": 1,
+          "O004": 1,
+          "O005": 1
+        }
+      },
+      "product_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "PRD001": 1,
+          "PRD002": 1,
+          "PRD003": 1,
+          "PRD004": 1,
+          "PRD005": 1
+        }
+      },
+      "quantity": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 10.0,
+        "max": 25.0,
+        "mean": 16.4,
+        "median": 15.0,
+        "std_dev": 6.1074
+      },
+      "release_time": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 0.0,
+        "max": 120.0,
+        "mean": 42.0,
+        "median": 30.0,
+        "std_dev": 50.1996
+      },
+      "due_time": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 480.0,
+        "max": 900.0,
+        "mean": 648.0,
+        "median": 600.0,
+        "std_dev": 166.4932
+      },
+      "priority": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 2.2,
+        "median": 2.0,
+        "std_dev": 0.8367
+      },
+      "order_status": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1,
+        "top_distribution": {
+          "PENDING": 5
+        }
+      }
+    }
+  },
+  "operations": {
+    "num_rows": 25,
+    "num_columns": 9,
+    "column_names": [
+      "operation_id",
+      "order_id",
+      "process_id",
+      "sequence_number",
+      "quantity",
+      "required_tool_id",
+      "setup_time",
+      "batch_size",
+      "operation_complexity"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "operation_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 25,
+        "top_distribution": {
+          "O001-01": 1,
+          "O001-02": 1,
+          "O001-03": 1,
+          "O001-04": 1,
+          "O001-05": 1,
+          "O002-01": 1,
+          "O002-02": 1,
+          "O002-03": 1,
+          "O002-04": 1,
+          "O003-01": 1
+        }
+      },
+      "order_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "O003": 6,
+          "O005": 6,
+          "O001": 5,
+          "O002": 4,
+          "O004": 4
+        }
+      },
+      "process_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "top_distribution": {
+          "PRC001": 5,
+          "PRC004": 5,
+          "PRC006": 5,
+          "PRC003": 4,
+          "PRC002": 3,
+          "PRC005": 3
+        }
+      },
+      "sequence_number": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "min": 1.0,
+        "max": 6.0,
+        "mean": 3.08,
+        "median": 3.0,
+        "std_dev": 1.579
+      },
+      "quantity": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 10.0,
+        "max": 25.0,
+        "mean": 15.68,
+        "median": 15.0,
+        "std_dev": 5.4675
+      },
+      "required_tool_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "top_distribution": {
+          "T001": 5,
+          "T007": 5,
+          "T002": 3,
+          "T004": 3,
+          "T006": 3,
+          "T008": 3,
+          "T005": 2,
+          "T003": 1
+        }
+      },
+      "setup_time": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 24,
+        "min": 3.3,
+        "max": 18.4,
+        "mean": 9.584,
+        "median": 7.9,
+        "std_dev": 5.0978
+      },
+      "batch_size": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 10.0,
+        "max": 25.0,
+        "mean": 15.68,
+        "median": 15.0,
+        "std_dev": 5.4675
+      },
+      "operation_complexity": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.0,
+        "median": 3.0,
+        "std_dev": 1.5
+      }
+    }
+  },
+  "operation_precedence": {
+    "num_rows": 20,
+    "num_columns": 2,
+    "column_names": [
+      "predecessor_operation_id",
+      "successor_operation_id"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "predecessor_operation_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 20,
+        "top_distribution": {
+          "O001-01": 1,
+          "O001-02": 1,
+          "O001-03": 1,
+          "O001-04": 1,
+          "O002-01": 1,
+          "O002-02": 1,
+          "O002-03": 1,
+          "O003-01": 1,
+          "O003-02": 1,
+          "O003-03": 1
+        }
+      },
+      "successor_operation_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 20,
+        "top_distribution": {
+          "O001-02": 1,
+          "O001-03": 1,
+          "O001-04": 1,
+          "O001-05": 1,
+          "O002-02": 1,
+          "O002-03": 1,
+          "O002-04": 1,
+          "O003-02": 1,
+          "O003-03": 1,
+          "O003-04": 1
+        }
+      }
+    }
+  },
+  "operation_machine_compatibility": {
+    "num_rows": 100,
+    "num_columns": 5,
+    "column_names": [
+      "operation_id",
+      "machine_id",
+      "compatible",
+      "compatibility_score",
+      "capability_level"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "operation_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 25,
+        "top_distribution": {
+          "O001-01": 4,
+          "O001-02": 4,
+          "O001-03": 4,
+          "O001-04": 4,
+          "O001-05": 4,
+          "O002-01": 4,
+          "O002-02": 4,
+          "O002-03": 4,
+          "O002-04": 4,
+          "O003-01": 4
+        }
+      },
+      "machine_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "M01": 25,
+          "M02": 25,
+          "M03": 25,
+          "M04": 25
+        }
+      },
+      "compatible": {
+        "expected_type": "boolean",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "top_distribution": {
+          "False": 60,
+          "True": 40
+        }
+      },
+      "compatibility_score": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 16,
+        "min": 0.0,
+        "max": 0.98,
+        "mean": 0.3273,
+        "median": 0.0,
+        "std_dev": 0.4088
+      },
+      "capability_level": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 0.0,
+        "max": 3.0,
+        "mean": 0.75,
+        "median": 0.0,
+        "std_dev": 1.0952
+      }
+    }
+  },
+  "observations": {
+    "num_rows": 150,
+    "num_columns": 23,
+    "column_names": [
+      "observation_id",
+      "operation_id",
+      "scenario_id",
+      "process_id",
+      "machine_id",
+      "machine_type",
+      "product_id",
+      "material_id",
+      "quantity",
+      "complexity",
+      "material_hardness",
+      "machine_speed_factor",
+      "machine_hourly_cost",
+      "machine_power_kw",
+      "tool_condition",
+      "machine_workload",
+      "setup_time",
+      "batch_size",
+      "shift",
+      "processing_time",
+      "cost",
+      "energy_kwh",
+      "quality_label"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "observation_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 150,
+        "top_distribution": {
+          "OBS00001": 1,
+          "OBS00002": 1,
+          "OBS00003": 1,
+          "OBS00004": 1,
+          "OBS00005": 1,
+          "OBS00006": 1,
+          "OBS00007": 1,
+          "OBS00008": 1,
+          "OBS00009": 1,
+          "OBS00010": 1
+        }
+      },
+      "operation_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 25,
+        "top_distribution": {
+          "O005-06": 14,
+          "O001-05": 11,
+          "O005-01": 11,
+          "O002-03": 8,
+          "O003-03": 8,
+          "O005-04": 8,
+          "O003-01": 7,
+          "O005-03": 7,
+          "O005-02": 7,
+          "O004-01": 7
+        }
+      },
+      "scenario_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 10,
+        "top_distribution": {
+          "SC001": 15,
+          "SC002": 15,
+          "SC003": 15,
+          "SC004": 15,
+          "SC005": 15,
+          "SC006": 15,
+          "SC007": 15,
+          "SC008": 15,
+          "SC009": 15,
+          "SC010": 15
+        }
+      },
+      "process_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "top_distribution": {
+          "PRC006": 39,
+          "PRC001": 35,
+          "PRC004": 35,
+          "PRC002": 16,
+          "PRC003": 15,
+          "PRC005": 10
+        }
+      },
+      "machine_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "M01": 60,
+          "M02": 38,
+          "M04": 29,
+          "M03": 23
+        }
+      },
+      "machine_type": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "Milling": 60,
+          "Turning": 38,
+          "Grinding": 29,
+          "Drilling": 23
+        }
+      },
+      "product_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "PRD005": 49,
+          "PRD003": 35,
+          "PRD001": 28,
+          "PRD002": 20,
+          "PRD004": 18
+        }
+      },
+      "material_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "top_distribution": {
+          "MAT005": 49,
+          "MAT004": 35,
+          "MAT003": 28,
+          "MAT001": 20,
+          "MAT002": 18
+        }
+      },
+      "quantity": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 10.0,
+        "max": 25.0,
+        "mean": 14.9867,
+        "median": 12.0,
+        "std_dev": 5.0607
+      },
+      "complexity": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 3.0333,
+        "median": 3.0,
+        "std_dev": 1.3482
+      },
+      "material_hardness": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 70.0,
+        "max": 240.0,
+        "mean": 182.5333,
+        "median": 210.0,
+        "std_dev": 55.8994
+      },
+      "machine_speed_factor": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "min": 0.9,
+        "max": 1.1,
+        "mean": 1.01,
+        "median": 1.0,
+        "std_dev": 0.0632
+      },
+      "machine_hourly_cost": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 250.0,
+        "max": 500.0,
+        "mean": 420.0,
+        "median": 450.0,
+        "std_dev": 90.6724
+      },
+      "machine_power_kw": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "min": 4.0,
+        "max": 8.0,
+        "mean": 6.5533,
+        "median": 7.0,
+        "std_dev": 1.5394
+      },
+      "tool_condition": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 48,
+        "min": 0.42,
+        "max": 0.98,
+        "mean": 0.7197,
+        "median": 0.76,
+        "std_dev": 0.1457
+      },
+      "machine_workload": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 63,
+        "min": 0.21,
+        "max": 0.94,
+        "mean": 0.6081,
+        "median": 0.63,
+        "std_dev": 0.1947
+      },
+      "setup_time": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 24,
+        "min": 3.3,
+        "max": 18.4,
+        "mean": 8.108,
+        "median": 6.7,
+        "std_dev": 4.55
+      },
+      "batch_size": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "min": 10.0,
+        "max": 25.0,
+        "mean": 14.9867,
+        "median": 12.0,
+        "std_dev": 5.0607
+      },
+      "shift": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "top_distribution": {
+          "SHIFT_1": 90,
+          "SHIFT_2": 60
+        }
+      },
+      "processing_time": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 149,
+        "min": 10.17,
+        "max": 83.58,
+        "mean": 35.1333,
+        "median": 27.16,
+        "std_dev": 18.8413
+      },
+      "cost": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 149,
+        "min": 75.81,
+        "max": 719.77,
+        "mean": 289.2509,
+        "median": 227.04,
+        "std_dev": 153.5338
+      },
+      "energy_kwh": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 148,
+        "min": 0.416,
+        "max": 8.809,
+        "mean": 2.8823,
+        "median": 2.1895,
+        "std_dev": 1.8924
+      },
+      "quality_label": {
+        "expected_type": "integer",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "std_dev": 0.1966
+      }
+    }
+  },
+  "machine_events": {
+    "num_rows": 15,
+    "num_columns": 8,
+    "column_names": [
+      "event_id",
+      "machine_id",
+      "event_type",
+      "start_time",
+      "duration",
+      "severity",
+      "description",
+      "scenario_id"
+    ],
+    "duplicate_complete_rows": 0,
+    "columns": {
+      "event_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 15,
+        "top_distribution": {
+          "E001": 1,
+          "E002": 1,
+          "E003": 1,
+          "E004": 1,
+          "E005": 1,
+          "E006": 1,
+          "E007": 1,
+          "E008": 1,
+          "E009": 1,
+          "E010": 1
+        }
+      },
+      "machine_id": {
+        "expected_type": "string",
+        "missing_count": 1,
+        "missing_pct": 6.67,
+        "unique_count": 3,
+        "top_distribution": {
+          "M01": 7,
+          "M04": 5,
+          "M03": 2
+        }
+      },
+      "event_type": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "BREAKDOWN": 11,
+          "MAINTENANCE": 2,
+          "REPAIR": 1,
+          "MATERIAL_DELAY": 1
+        }
+      },
+      "start_time": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 14,
+        "min": 60.0,
+        "max": 405.0,
+        "mean": 193.0,
+        "median": 195.0,
+        "std_dev": 107.4011
+      },
+      "duration": {
+        "expected_type": "number",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "min": 0.0,
+        "max": 120.0,
+        "mean": 61.0,
+        "median": 45.0,
+        "std_dev": 31.2935
+      },
+      "severity": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "top_distribution": {
+          "HIGH": 7,
+          "MEDIUM": 4,
+          "LOW": 3,
+          "CRITICAL": 1
+        }
+      },
+      "description": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "top_distribution": {
+          "Servo drive overload fault": 4,
+          "Hydraulic chuck pressure drop": 4,
+          "Unexpected spindle motor trip during machining": 3,
+          "Technician repair completed and calibration verified for M01": 1,
+          "Upstream material inspection hold": 1,
+          "Scheduled preventive lubrication and alignment check": 1,
+          "Coolant tank flush and filter replacement": 1
+        }
+      },
+      "scenario_id": {
+        "expected_type": "string",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 10,
+        "top_distribution": {
+          "SC004": 3,
+          "SC001": 2,
+          "SC002": 2,
+          "SC003": 2,
+          "SC006": 1,
+          "SC007": 1,
+          "SC008": 1,
+          "SC009": 1,
+          "SC010": 1,
+          "SC005": 1
+        }
+      }
+    }
+  }
+}

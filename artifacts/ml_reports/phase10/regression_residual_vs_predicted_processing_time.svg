@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="360.0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Residuals vs Predicted — processing_time (minutes) [Test Split]</text>
+<line x1="75.0" y1="55.0" x2="75.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="395.0" x2="575.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">13</text>
+<text x="67.0" y="399.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">-13</text>
+<line x1="175.0" y1="55.0" x2="175.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="327.0" x2="575.0" y2="327.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="175.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">26</text>
+<text x="67.0" y="331.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">-7.9</text>
+<line x1="275.0" y1="55.0" x2="275.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="259.0" x2="575.0" y2="259.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="275.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">38</text>
+<text x="67.0" y="263.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">-2.6</text>
+<line x1="375.0" y1="55.0" x2="375.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="191.0" x2="575.0" y2="191.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="375.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">51</text>
+<text x="67.0" y="195.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">2.6</text>
+<line x1="475.0" y1="55.0" x2="475.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="123.0" x2="575.0" y2="123.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="475.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">64</text>
+<text x="67.0" y="127.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">7.9</text>
+<line x1="575.0" y1="55.0" x2="575.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="55.0" x2="575.0" y2="55.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="575.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">77</text>
+<text x="67.0" y="59.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">13</text>
+<rect x="75.0" y="55.0" width="500.0" height="340.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="325.0" y="433.0" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Predicted processing_time (minutes)</text>
+<text x="18" y="225.0" text-anchor="middle" transform="rotate(-90 18 225.0)" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Residual = Actual - Predicted (minutes)</text>
+<line x1="75.0" y1="225.0" x2="575.0" y2="225.0" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="188.3" cy="238.3" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="131.8" cy="254.3" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="466.8" cy="147.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="137.5" cy="202.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="154.4" cy="248.9" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="133.7" cy="252.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="142.3" cy="270.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="234.0" cy="219.3" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="173.2" cy="157.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="287.4" cy="280.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="137.1" cy="198.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="186.0" cy="136.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="149.0" cy="236.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="125.4" cy="219.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="362.0" cy="78.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="486.9" cy="234.6" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="182.1" cy="217.6" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="246.6" cy="202.6" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="444.1" cy="77.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="252.8" cy="147.3" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="164.1" cy="294.4" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="405.9" cy="253.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="158.1" cy="287.9" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="125.7" cy="231.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="175.2" cy="283.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="158.0" cy="269.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="512.7" cy="126.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="235.8" cy="161.9" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="120.3" cy="220.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="109.5" cy="222.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="595" cy="75" r="5" fill="#2563eb"/>
+<text x="606" y="79" font-family="Arial" font-size="11" fill="#0f172a">linear_regression</text>
+<circle cx="174.5" cy="215.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="135.9" cy="261.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="487.8" cy="182.3" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="140.8" cy="207.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="133.2" cy="214.0" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="133.2" cy="251.3" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="116.8" cy="227.7" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="222.2" cy="199.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="133.8" cy="92.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="331.4" cy="353.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="131.1" cy="188.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="176.1" cy="119.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="126.5" cy="199.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="125.5" cy="219.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="363.8" cy="81.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="531.7" cy="308.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="132.9" cy="136.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="229.8" cy="174.7" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="464.8" cy="111.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="221.8" cy="96.0" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="156.1" cy="281.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="411.5" cy="262.2" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="116.9" cy="219.6" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="129.8" cy="238.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="133.9" cy="214.7" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="153.8" cy="262.6" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="540.5" cy="172.2" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="219.6" cy="135.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="113.5" cy="209.6" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="117.6" cy="235.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="595" cy="97" r="5" fill="#dc2626"/>
+<text x="606" y="101" font-family="Arial" font-size="11" fill="#0f172a">random_forest</text>
+</svg>

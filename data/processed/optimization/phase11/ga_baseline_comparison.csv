@@ -1,0 +1,7 @@
+algorithm,makespan,total_tardiness,tardy_orders,on_time_orders,total_completion_time,machine_utilization_pct,total_idle_time,total_cost,total_energy,feasibility,runtime_seconds,notes
+FCFS,484.88,0.0,0,5,1575.57,49.22,984.82,6674.88,103.943,True,0.002031,Phase 7 heuristic (ml_selected)
+SPT,741.4,144.31,3,2,2577.07,31.75,2023.95,6937.05,108.07,True,0.001876,Phase 7 heuristic (ml_selected)
+EDD,677.59,0.0,0,5,1892.25,34.76,1768.33,6976.18,108.671,True,0.001822,Phase 7 heuristic (ml_selected)
+PRIORITY,695.87,155.87,1,4,2288.2,33.84,1841.45,6976.18,108.671,True,0.001647,Phase 7 heuristic (ml_selected)
+GA (Best Run),406.63,0.0,0,5,1716.47,58.52,674.76,6643.24,103.574,True,7.1007,"seed=42, ml_selected"
+GA (Mean of 5 Seeds),410.82,0.0,0.0,5.0,1606.49,57.98,690.86,6588.96,102.54,True,6.7413,std_makespan=8.5823

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Processes Schema",
+  "description": "Schema definition for processes.csv (Master Data).",
+  "type": "object",
+  "required": [
+    "process_id",
+    "process_name",
+    "process_category"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "process_id": {
+      "type": "string",
+      "pattern": "^PRC[0-9]{3}$",
+      "description": "Unique process identifier (e.g., PRC001)."
+    },
+    "process_name": {
+      "type": "string",
+      "enum": ["Cutting", "Turning", "Milling", "Drilling", "Grinding", "Inspection"],
+      "description": "Standard manufacturing process name."
+    },
+    "process_category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Functional process category."
+    },
+    "description": {
+      "type": ["string", "null"],
+      "description": "Plain-English explanation of the process."
+    }
+  }
+}

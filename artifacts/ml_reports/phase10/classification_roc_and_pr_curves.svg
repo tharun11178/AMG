@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410.0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Quality Classification — ROC Curve &amp; Precision-Recall Curve (Test Split)</text>
+<line x1="65.0" y1="70.0" x2="65.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="65.0" y1="340.0" x2="355.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0</text>
+<text x="57.0" y="344.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0</text>
+<line x1="123.0" y1="70.0" x2="123.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="65.0" y1="286.0" x2="355.0" y2="286.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="123.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.2</text>
+<text x="57.0" y="290.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.2</text>
+<line x1="181.0" y1="70.0" x2="181.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="65.0" y1="232.0" x2="355.0" y2="232.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="181.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.4</text>
+<text x="57.0" y="236.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.4</text>
+<line x1="239.0" y1="70.0" x2="239.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="65.0" y1="178.0" x2="355.0" y2="178.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="239.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.6</text>
+<text x="57.0" y="182.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.6</text>
+<line x1="297.0" y1="70.0" x2="297.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="65.0" y1="124.0" x2="355.0" y2="124.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="297.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.8</text>
+<text x="57.0" y="128.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.8</text>
+<line x1="355.0" y1="70.0" x2="355.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="65.0" y1="70.0" x2="355.0" y2="70.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="355.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">1</text>
+<text x="57.0" y="74.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">1</text>
+<rect x="65.0" y="70.0" width="290.0" height="270.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="210.0" y="378.0" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">False Positive Rate</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">True Positive Rate</text>
+<line x1="65.0" y1="340.0" x2="355.0" y2="70.0" stroke="#475569" stroke-dasharray="4,4"/>
+<line x1="435.0" y1="70.0" x2="435.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="435.0" y1="340.0" x2="725.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0</text>
+<text x="427.0" y="344.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0</text>
+<line x1="493.0" y1="70.0" x2="493.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="435.0" y1="286.0" x2="725.0" y2="286.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="493.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.2</text>
+<text x="427.0" y="290.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.2</text>
+<line x1="551.0" y1="70.0" x2="551.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="435.0" y1="232.0" x2="725.0" y2="232.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="551.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.4</text>
+<text x="427.0" y="236.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.4</text>
+<line x1="609.0" y1="70.0" x2="609.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="435.0" y1="178.0" x2="725.0" y2="178.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="609.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.6</text>
+<text x="427.0" y="182.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.6</text>
+<line x1="667.0" y1="70.0" x2="667.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="435.0" y1="124.0" x2="725.0" y2="124.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="667.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.8</text>
+<text x="427.0" y="128.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.8</text>
+<line x1="725.0" y1="70.0" x2="725.0" y2="340.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="435.0" y1="70.0" x2="725.0" y2="70.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="725.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">1</text>
+<text x="427.0" y="74.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">1</text>
+<rect x="435.0" y="70.0" width="290.0" height="270.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="580.0" y="378.0" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Recall</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Precision</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="65.0,340.0 65.0,250.0 75.7,250.0 86.5,250.0 97.2,250.0 97.2,160.0 107.9,160.0 118.7,160.0 129.4,160.0 140.2,160.0 150.9,160.0 161.7,160.0 172.4,160.0 183.1,160.0 193.9,160.0 204.6,160.0 215.4,160.0 226.1,160.0 236.9,160.0 247.6,160.0 247.6,70.0 258.3,70.0 269.1,70.0 279.8,70.0 290.6,70.0 301.3,70.0 312.1,70.0 322.8,70.0 333.5,70.0 344.3,70.0 355.0,70.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="435.0,70.0 531.7,70.0 531.7,205.0 531.7,250.0 531.7,272.5 628.3,232.0 628.3,250.0 628.3,262.9 628.3,272.5 628.3,280.0 628.3,286.0 628.3,290.9 628.3,295.0 628.3,298.5 628.3,301.4 628.3,304.0 628.3,306.2 628.3,308.2 628.3,310.0 628.3,311.6 725.0,299.5 725.0,301.4 725.0,303.2 725.0,304.8 725.0,306.2 725.0,307.6 725.0,308.8 725.0,310.0 725.0,311.1 725.0,312.1 725.0,313.0"/>
+<rect x="740" y="79" width="12" height="12" fill="#2563eb"/>
+<text x="757" y="89" font-family="Arial" font-size="10" fill="#0f172a">logistic_regression</text>
+<text x="740" y="105" font-family="Arial" font-size="9" fill="#475569">ROC=0.7531, PR=0.5167</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="65.0,340.0 65.0,250.0 75.7,250.0 86.5,250.0 97.2,250.0 107.9,250.0 118.7,250.0 129.4,250.0 140.2,250.0 150.9,250.0 161.7,250.0 172.4,250.0 183.1,250.0 193.9,250.0 204.6,250.0 215.4,250.0 226.1,250.0 236.9,250.0 247.6,250.0 258.3,250.0 269.1,250.0 279.8,250.0 290.6,250.0 301.3,250.0 312.1,250.0 322.8,250.0 322.8,160.0 333.5,160.0 333.5,70.0 344.3,70.0 355.0,70.0"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="435.0,70.0 531.7,70.0 531.7,205.0 531.7,250.0 531.7,272.5 531.7,286.0 531.7,295.0 531.7,301.4 531.7,306.2 531.7,310.0 531.7,313.0 531.7,315.5 531.7,317.5 531.7,319.2 531.7,320.7 531.7,322.0 531.7,323.1 531.7,324.1 531.7,325.0 531.7,325.8 531.7,326.5 531.7,327.1 531.7,327.7 531.7,328.3 531.7,328.7 531.7,329.2 628.3,319.2 628.3,320.0 725.0,311.1 725.0,312.1 725.0,313.0"/>
+<rect x="740" y="117" width="12" height="12" fill="#dc2626"/>
+<text x="757" y="127" font-family="Arial" font-size="10" fill="#0f172a">random_forest</text>
+<text x="740" y="143" font-family="Arial" font-size="9" fill="#475569">ROC=0.3951, PR=0.3947</text>
+</svg>

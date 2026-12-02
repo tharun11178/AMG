@@ -1,0 +1,7 @@
+{
+  "target_name": "processing_time",
+  "status": "selected",
+  "selected_model": "linear_regression",
+  "evaluation_date_utc": "2026-12-01T15:06:35.076417+00:00",
+  "selection_rationale": "Selected 'linear_regression' for 'processing_time' based on superior held-out Test accuracy (MAE=3.4767, RMSE=4.5917, R2=0.935), consistent 4-fold Scenario-Grouped CV (mean R2=0.9172, std=0.0162), lower train-to-test overfitting gap (well_generalized), and fast deterministic inference for repeated scheduler/GA fitness evaluations."
+}

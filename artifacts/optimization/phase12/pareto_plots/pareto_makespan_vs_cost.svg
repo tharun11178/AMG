@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="460" viewBox="0 0 780 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="390.0" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">NSGA-II Pareto Front — Makespan vs Total Cost (Seed 404)</text>
+<text x="390.0" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#475569">Lower values along both axes represent better minimization performance</text>
+<line x1="78.0" y1="60.0" x2="78.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="390.0" x2="598.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78.0" y="406.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#475569">400.4</text>
+<text x="70.0" y="394.0" text-anchor="end" font-family="Arial" font-size="10" fill="#475569">6362.6</text>
+<line x1="182.0" y1="60.0" x2="182.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="324.0" x2="598.0" y2="324.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="182.0" y="406.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#475569">418.5</text>
+<text x="70.0" y="328.0" text-anchor="end" font-family="Arial" font-size="10" fill="#475569">6429.7</text>
+<line x1="286.0" y1="60.0" x2="286.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="258.0" x2="598.0" y2="258.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="286.0" y="406.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#475569">436.7</text>
+<text x="70.0" y="262.0" text-anchor="end" font-family="Arial" font-size="10" fill="#475569">6496.7</text>
+<line x1="390.0" y1="60.0" x2="390.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="192.0" x2="598.0" y2="192.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="390.0" y="406.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#475569">454.8</text>
+<text x="70.0" y="196.0" text-anchor="end" font-family="Arial" font-size="10" fill="#475569">6563.8</text>
+<line x1="494.0" y1="60.0" x2="494.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="126.0" x2="598.0" y2="126.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="494.0" y="406.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#475569">473.0</text>
+<text x="70.0" y="130.0" text-anchor="end" font-family="Arial" font-size="10" fill="#475569">6630.9</text>
+<line x1="598.0" y1="60.0" x2="598.0" y2="390.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="78.0" y1="60.0" x2="598.0" y2="60.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="598.0" y="406.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#475569">491.1</text>
+<text x="70.0" y="64.0" text-anchor="end" font-family="Arial" font-size="10" fill="#475569">6698.0</text>
+<rect x="78.0" y="60.0" width="520.0" height="330.0" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="338.0" y="426.0" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Makespan (minutes)</text>
+<text x="18" y="225.0" text-anchor="middle" transform="rotate(-90 18 225.0)" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Total Manufacturing Cost (INR)</text>
+<polyline fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="4,3" points="113.9,268.9 122.1,279.0 123.8,281.9 172.9,302.6 174.6,305.5 229.6,315.5 251.6,315.6 253.2,318.5 274.5,320.6 280.5,339.1 340.4,344.5 359.1,352.2 380.4,354.2 435.4,367.2"/>
+<circle cx="113.9" cy="268.9" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="122.1" cy="279.0" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="123.8" cy="281.9" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="172.9" cy="302.6" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="174.6" cy="305.5" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="229.6" cy="315.5" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="251.6" cy="315.6" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="253.2" cy="318.5" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="274.5" cy="320.6" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="280.5" cy="339.1" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="340.4" cy="344.5" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="359.1" cy="352.2" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="380.4" cy="354.2" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="435.4" cy="367.2" r="5.0" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="622" cy="80" r="5" fill="#2563eb"/>
+<text x="633" y="84" font-family="Arial" font-size="11" fill="#0f172a">NSGA-II Pareto Front</text>
+<polygon points="113.9,107.9 119.9,113.9 113.9,119.9 107.9,113.9" fill="#dc2626" stroke="#0f172a" stroke-width="0.9"/>
+<polygon points="622,97 627,102 622,107 617,102" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/>
+<text x="633" y="106" font-family="Arial" font-size="10" fill="#0f172a">Phase 11 GA</text>
+<polygon points="562.1,76.8 568.1,82.8 562.1,88.8 556.1,82.8" fill="#0d9488" stroke="#0f172a" stroke-width="0.9"/>
+<polygon points="622,117 627,122 622,127 617,122" fill="#0d9488" stroke="#0f172a" stroke-width="0.8"/>
+<text x="633" y="126" font-family="Arial" font-size="10" fill="#0f172a">FCFS Baseline</text>
+</svg>

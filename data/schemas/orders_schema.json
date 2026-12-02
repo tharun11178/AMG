@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Orders Schema",
+  "description": "Schema definition for orders.csv (Transactional Data).",
+  "type": "object",
+  "required": [
+    "order_id",
+    "product_id",
+    "quantity",
+    "release_time",
+    "due_time",
+    "priority",
+    "order_status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "order_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}$",
+      "description": "Unique customer order ID (e.g., O001)."
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^PRD[0-9]{3}$",
+      "description": "Foreign key referencing products.product_id."
+    },
+    "quantity": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Order quantity in units (> 0)."
+    },
+    "release_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Earliest start time in minutes (>= 0)."
+    },
+    "due_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Target completion deadline in minutes (>= release_time)."
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Order priority scale (1=Low to 5=Urgent)."
+    },
+    "order_status": {
+      "type": "string",
+      "enum": ["PENDING", "IN_PROGRESS", "COMPLETED", "CANCELLED"],
+      "description": "Order lifecycle status."
+    }
+  }
+}

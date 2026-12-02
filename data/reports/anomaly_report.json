@@ -1,0 +1,292 @@
+{
+  "total_flagged_anomalies": 12,
+  "counts_by_classification": {
+    "INVALID_DATA": 0,
+    "SUSPICIOUS_DATA": 0,
+    "VALID_EXTREME_OBSERVATION": 12
+  },
+  "field_summaries": {
+    "observations.processing_time": {
+      "q1": 20.45,
+      "q3": 45.653,
+      "iqr": 25.203,
+      "mean": 35.133,
+      "std_dev": 18.841,
+      "iqr_outlier_count": 1,
+      "z_outlier_count": 0
+    },
+    "observations.setup_time": {
+      "q1": 4.4,
+      "q3": 13.4,
+      "iqr": 9.0,
+      "mean": 8.108,
+      "std_dev": 4.55,
+      "iqr_outlier_count": 0,
+      "z_outlier_count": 0
+    },
+    "observations.cost": {
+      "q1": 187.045,
+      "q3": 377.227,
+      "iqr": 190.182,
+      "mean": 289.251,
+      "std_dev": 153.534,
+      "iqr_outlier_count": 3,
+      "z_outlier_count": 0
+    },
+    "observations.energy_kwh": {
+      "q1": 1.617,
+      "q3": 3.691,
+      "iqr": 2.074,
+      "mean": 2.882,
+      "std_dev": 1.892,
+      "iqr_outlier_count": 8,
+      "z_outlier_count": 4
+    },
+    "observations.quantity": {
+      "q1": 12.0,
+      "q3": 20.0,
+      "iqr": 8.0,
+      "mean": 14.987,
+      "std_dev": 5.061,
+      "iqr_outlier_count": 0,
+      "z_outlier_count": 0
+    },
+    "observations.machine_workload": {
+      "q1": 0.475,
+      "q3": 0.77,
+      "iqr": 0.295,
+      "mean": 0.608,
+      "std_dev": 0.195,
+      "iqr_outlier_count": 0,
+      "z_outlier_count": 0
+    },
+    "observations.material_hardness": {
+      "q1": 138.75,
+      "q3": 210.0,
+      "iqr": 71.25,
+      "mean": 182.533,
+      "std_dev": 55.899,
+      "iqr_outlier_count": 0,
+      "z_outlier_count": 0
+    },
+    "observations.machine_speed_factor": {
+      "q1": 1.0,
+      "q3": 1.075,
+      "iqr": 0.075,
+      "mean": 1.01,
+      "std_dev": 0.063,
+      "iqr_outlier_count": 0,
+      "z_outlier_count": 0
+    }
+  },
+  "flagged_records": [
+    {
+      "table": "observations",
+      "row_index": 109,
+      "record_id": "OBS00110",
+      "column": "processing_time",
+      "value": 83.58,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-17.35, 83.46])"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 20,
+        "tool_condition": 0.78,
+        "machine_workload": 0.84
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 17,
+      "record_id": "OBS00018",
+      "column": "cost",
+      "value": 690.94,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-98.23, 662.50])"
+      ],
+      "context": {
+        "complexity": 5,
+        "quantity": 10,
+        "tool_condition": 0.84,
+        "machine_workload": 0.62
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 135,
+      "record_id": "OBS00136",
+      "column": "cost",
+      "value": 719.77,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-98.23, 662.50])"
+      ],
+      "context": {
+        "complexity": 5,
+        "quantity": 10,
+        "tool_condition": 0.87,
+        "machine_workload": 0.84
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 145,
+      "record_id": "OBS00146",
+      "column": "cost",
+      "value": 690.81,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-98.23, 662.50])"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 12,
+        "tool_condition": 0.66,
+        "machine_workload": 0.75
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 15,
+      "record_id": "OBS00016",
+      "column": "energy_kwh",
+      "value": 7.312,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 12,
+        "tool_condition": 0.69,
+        "machine_workload": 0.94
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 17,
+      "record_id": "OBS00018",
+      "column": "energy_kwh",
+      "value": 8.809,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])",
+        "Z_SCORE_OUTLIER (z=3.13)"
+      ],
+      "context": {
+        "complexity": 5,
+        "quantity": 10,
+        "tool_condition": 0.84,
+        "machine_workload": 0.62
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 18,
+      "record_id": "OBS00019",
+      "column": "energy_kwh",
+      "value": 7.373,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])"
+      ],
+      "context": {
+        "complexity": 5,
+        "quantity": 10,
+        "tool_condition": 0.95,
+        "machine_workload": 0.53
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 76,
+      "record_id": "OBS00077",
+      "column": "energy_kwh",
+      "value": 6.891,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 12,
+        "tool_condition": 0.56,
+        "machine_workload": 0.72
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 89,
+      "record_id": "OBS00090",
+      "column": "energy_kwh",
+      "value": 7.689,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 12,
+        "tool_condition": 0.88,
+        "machine_workload": 0.65
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 135,
+      "record_id": "OBS00136",
+      "column": "energy_kwh",
+      "value": 8.73,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])",
+        "Z_SCORE_OUTLIER (z=3.09)"
+      ],
+      "context": {
+        "complexity": 5,
+        "quantity": 10,
+        "tool_condition": 0.87,
+        "machine_workload": 0.84
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 143,
+      "record_id": "OBS00144",
+      "column": "energy_kwh",
+      "value": 8.567,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])",
+        "Z_SCORE_OUTLIER (z=3.00)"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 12,
+        "tool_condition": 0.58,
+        "machine_workload": 0.77
+      }
+    },
+    {
+      "table": "observations",
+      "row_index": 145,
+      "record_id": "OBS00146",
+      "column": "energy_kwh",
+      "value": 8.626,
+      "classification": "VALID_EXTREME_OBSERVATION",
+      "reasons": [
+        "IQR_OUTLIER (outside [-1.49, 6.80])",
+        "Z_SCORE_OUTLIER (z=3.04)"
+      ],
+      "context": {
+        "complexity": 4,
+        "quantity": 12,
+        "tool_condition": 0.66,
+        "machine_workload": 0.75
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Observations Schema",
+  "description": "Schema definition for observations.csv (ML training & evaluation observations). Strictly separates pre-execution features from post-execution targets.",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "operation_id",
+    "scenario_id",
+    "process_id",
+    "machine_id",
+    "machine_type",
+    "product_id",
+    "material_id",
+    "quantity",
+    "complexity",
+    "material_hardness",
+    "machine_speed_factor",
+    "machine_hourly_cost",
+    "machine_power_kw",
+    "tool_condition",
+    "machine_workload",
+    "setup_time",
+    "batch_size",
+    "shift",
+    "processing_time",
+    "cost",
+    "energy_kwh",
+    "quality_label"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "observation_id": {
+      "type": "string",
+      "pattern": "^OBS[0-9]{3,8}$",
+      "description": "Unique observation identifier (identifier only, not ML feature)."
+    },
+    "operation_id": {
+      "type": "string",
+      "pattern": "^O[0-9]{3,5}-[0-9]{2}$",
+      "description": "Foreign key to operations.operation_id (identifier only)."
+    },
+    "scenario_id": {
+      "type": "string",
+      "pattern": "^SC[0-9]{3,5}$",
+      "description": "Scenario group key used for leakage-free train/val/test splits."
+    },
+    "process_id": {
+      "type": "string",
+      "pattern": "^PRC[0-9]{3}$",
+      "description": "Decision-time categorical feature: process ID."
+    },
+    "machine_id": {
+      "type": "string",
+      "pattern": "^M[0-9]{2,3}$",
+      "description": "Assigned machine ID."
+    },
+    "machine_type": {
+      "type": "string",
+      "enum": ["Milling", "Turning", "Drilling", "Grinding"],
+      "description": "Decision-time categorical feature: machine category."
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^PRD[0-9]{3}$",
+      "description": "Decision-time categorical feature: product ID."
+    },
+    "material_id": {
+      "type": "string",
+      "pattern": "^MAT[0-9]{3}$",
+      "description": "Decision-time categorical feature: material ID."
+    },
+    "quantity": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Decision-time numeric feature: order quantity in units."
+    },
+    "complexity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Decision-time numeric feature: complexity (1-5)."
+    },
+    "material_hardness": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Decision-time numeric feature: simulated material hardness."
+    },
+    "machine_speed_factor": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Decision-time numeric feature: machine relative speed factor."
+    },
+    "machine_hourly_cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Decision-time numeric feature: machine operating rate in INR/hour."
+    },
+    "machine_power_kw": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Decision-time numeric feature: machine rated power in kW."
+    },
+    "tool_condition": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Decision-time numeric feature: tool health index at start (0-1)."
+    },
+    "machine_workload": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Decision-time numeric feature: machine queue workload ratio (0-1)."
+    },
+    "setup_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Decision-time numeric feature: planned setup time in minutes."
+    },
+    "batch_size": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Decision-time numeric feature: lot size in units."
+    },
+    "shift": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Decision-time categorical feature: shift identifier."
+    },
+    "processing_time": {
+      "type": "number",
+      "minimum": 0,
+      "description": "POST-EXECUTION TARGET (Regression): actual duration in minutes."
+    },
+    "cost": {
+      "type": "number",
+      "minimum": 0,
+      "description": "POST-EXECUTION TARGET (Regression): actual cost in INR."
+    },
+    "energy_kwh": {
+      "type": "number",
+      "minimum": 0,
+      "description": "POST-EXECUTION TARGET (Regression): actual energy in kWh."
+    },
+    "quality_label": {
+      "type": "integer",
+      "enum": [0, 1],
+      "description": "POST-EXECUTION TARGET (Classification): 0=Acceptable, 1=Defective/Rework."
+    }
+  }
+}

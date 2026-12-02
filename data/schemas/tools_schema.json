@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AMG-DM Tools Schema",
+  "description": "Schema definition for tools.csv (Master Data).",
+  "type": "object",
+  "required": [
+    "tool_id",
+    "tool_name",
+    "tool_type",
+    "condition_score",
+    "compatible_process"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tool_id": {
+      "type": "string",
+      "pattern": "^T[0-9]{3}$",
+      "description": "Unique tool identifier (e.g., T001)."
+    },
+    "tool_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable tool description."
+    },
+    "tool_type": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Tool category (e.g., Cutter, Insert, DrillBit)."
+    },
+    "condition_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Normalized tool condition score (0.0 worn to 1.0 new)."
+    },
+    "remaining_life": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "description": "Optional remaining cutting life in minutes."
+    },
+    "compatible_process": {
+      "type": "string",
+      "pattern": "^PRC[0-9]{3}$",
+      "description": "Foreign key referencing processes.process_id."
+    }
+  }
+}

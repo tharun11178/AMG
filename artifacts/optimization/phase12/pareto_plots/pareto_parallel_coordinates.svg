@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="440" viewBox="0 0 780 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="390.0" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">NSGA-II Pareto Front — 4-Objective Parallel Coordinates</text>
+<text x="390.0" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#475569">Each polyline shows one feasible trade-off schedule across all 4 minimization goals</text>
+<line x1="95.0" y1="80.0" x2="95.0" y2="360.0" stroke="#334155" stroke-width="2"/>
+<text x="95.0" y="68.0" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Makespan (min)</text>
+<text x="95.0" y="378.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#059669">Best: 406.63</text>
+<text x="95.0" y="84.0" text-anchor="start" dx="6" font-family="Arial" font-size="10" fill="#dc2626">Max: 462.75</text>
+<line x1="280.0" y1="80.0" x2="280.0" y2="360.0" stroke="#334155" stroke-width="2"/>
+<text x="280.0" y="68.0" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Tardiness (min)</text>
+<text x="280.0" y="378.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#059669">Best: 0.00</text>
+<text x="280.0" y="84.0" text-anchor="start" dx="6" font-family="Arial" font-size="10" fill="#dc2626">Max: 0.00</text>
+<line x1="465.0" y1="80.0" x2="465.0" y2="360.0" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="68.0" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Cost (INR)</text>
+<text x="465.0" y="378.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#059669">Best: 6385.70</text>
+<text x="465.0" y="84.0" text-anchor="start" dx="6" font-family="Arial" font-size="10" fill="#dc2626">Max: 6485.63</text>
+<line x1="650.0" y1="80.0" x2="650.0" y2="360.0" stroke="#334155" stroke-width="2"/>
+<text x="650.0" y="68.0" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#0f172a">Energy (kWh)</text>
+<text x="650.0" y="378.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#059669">Best: 98.57</text>
+<text x="650.0" y="84.0" text-anchor="start" dx="6" font-family="Arial" font-size="10" fill="#dc2626">Max: 100.69</text>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,360.0 280.0,360.0 465.0,80.0 650.0,80.0"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,352.8 280.0,360.0 465.0,108.6 650.0,114.2"/>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,351.4 280.0,360.0 465.0,116.9 650.0,120.9"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,308.6 280.0,360.0 465.0,175.8 650.0,176.7"/>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,307.1 280.0,360.0 465.0,184.2 650.0,183.3"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,259.2 280.0,360.0 465.0,212.7 650.0,217.6"/>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,240.1 280.0,360.0 465.0,212.9 650.0,213.3"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,238.6 280.0,360.0 465.0,221.3 650.0,220.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,220.1 280.0,360.0 465.0,227.1 650.0,226.7"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,214.9 280.0,360.0 465.0,280.0 650.0,280.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,162.7 280.0,360.0 465.0,295.1 650.0,296.8"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,146.4 280.0,360.0 465.0,317.1 650.0,316.7"/>
+<polyline fill="none" stroke="#2563eb" stroke-opacity="0.65" stroke-width="1.8" points="95.0,127.9 280.0,360.0 465.0,322.9 650.0,323.3"/>
+<polyline fill="none" stroke="#0891b2" stroke-opacity="0.65" stroke-width="1.8" points="95.0,80.0 280.0,360.0 465.0,360.0 650.0,360.0"/>
+</svg>

@@ -1,0 +1,9 @@
+tool_id,tool_name,tool_type,condition_score,remaining_life,compatible_process
+T001,Stock Roughing Cutter,Cutter,0.89,86.4,PRC001
+T002,Carbide Turning Insert,Insert,0.79,90.0,PRC002
+T003,Carbide End Mill,Cutter,0.92,140.3,PRC003
+T004,HSS Twist Drill,DrillBit,0.96,98.3,PRC004
+T005,Carbide Indexable Drill,DrillBit,0.83,81.0,PRC004
+T006,Precision Grinding Wheel,GrindWheel,0.78,107.6,PRC005
+T007,Touch Probe Gauge,Gauge,0.73,81.7,PRC006
+T008,Face Mill Cutter,Cutter,0.9,127.2,PRC003

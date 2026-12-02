@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="360.0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Actual vs Predicted — energy_kwh (kWh) [Test Split]</text>
+<line x1="75.0" y1="55.0" x2="75.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="395.0" x2="575.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">0.6</text>
+<text x="67.0" y="399.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">0.6</text>
+<line x1="175.0" y1="55.0" x2="175.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="327.0" x2="575.0" y2="327.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="175.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">2.1</text>
+<text x="67.0" y="331.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">2.1</text>
+<line x1="275.0" y1="55.0" x2="275.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="259.0" x2="575.0" y2="259.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="275.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">3.6</text>
+<text x="67.0" y="263.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">3.6</text>
+<line x1="375.0" y1="55.0" x2="375.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="191.0" x2="575.0" y2="191.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="375.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">5.1</text>
+<text x="67.0" y="195.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">5.1</text>
+<line x1="475.0" y1="55.0" x2="475.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="123.0" x2="575.0" y2="123.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="475.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">6.6</text>
+<text x="67.0" y="127.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">6.6</text>
+<line x1="575.0" y1="55.0" x2="575.0" y2="395.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="75.0" y1="55.0" x2="575.0" y2="55.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="575.0" y="411.0" text-anchor="middle" font-family="Arial" font-size="11" fill="#475569">8.1</text>
+<text x="67.0" y="59.0" text-anchor="end" font-family="Arial" font-size="11" fill="#475569">8.1</text>
+<rect x="75.0" y="55.0" width="500.0" height="340.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="325.0" y="433.0" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Actual energy_kwh (kWh)</text>
+<text x="18" y="225.0" text-anchor="middle" transform="rotate(-90 18 225.0)" font-family="Arial" font-size="12" font-weight="bold" fill="#0f172a">Predicted energy_kwh (kWh)</text>
+<line x1="75.0" y1="395.0" x2="575.0" y2="55.0" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="186.2" cy="317.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="126.5" cy="343.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="468.8" cy="166.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="136.7" cy="361.1" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="178.7" cy="322.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="117.2" cy="352.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="159.8" cy="322.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="229.4" cy="287.1" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="165.2" cy="345.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="155.6" cy="310.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="219.9" cy="314.9" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="267.2" cy="303.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="116.5" cy="371.6" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="113.3" cy="371.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="227.2" cy="290.5" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="492.3" cy="117.8" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="156.0" cy="332.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="148.9" cy="346.8" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="450.4" cy="192.6" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="204.7" cy="311.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="141.7" cy="334.4" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="368.4" cy="199.4" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="171.3" cy="307.4" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="121.9" cy="353.4" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="181.4" cy="305.7" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="163.9" cy="315.0" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="365.5" cy="220.9" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="180.2" cy="323.3" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="173.3" cy="340.1" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="113.4" cy="363.2" r="4.2" fill="#2563eb" fill-opacity="0.75"/>
+<circle cx="595" cy="75" r="5" fill="#2563eb"/>
+<text x="606" y="79" font-family="Arial" font-size="11" fill="#0f172a">linear_regression</text>
+<circle cx="186.2" cy="324.3" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="126.5" cy="350.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="468.8" cy="176.0" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="136.7" cy="357.3" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="178.7" cy="329.0" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="117.2" cy="354.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="159.8" cy="332.7" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="229.4" cy="304.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="165.2" cy="357.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="155.6" cy="319.3" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="219.9" cy="325.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="267.2" cy="310.9" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="116.5" cy="362.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="113.3" cy="360.2" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="227.2" cy="293.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="492.3" cy="78.4" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="156.0" cy="357.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="148.9" cy="340.6" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="450.4" cy="189.9" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="204.7" cy="329.3" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="141.7" cy="326.2" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="368.4" cy="189.9" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="171.3" cy="331.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="121.9" cy="355.2" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="181.4" cy="323.7" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="163.9" cy="316.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="365.5" cy="194.5" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="180.2" cy="332.0" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="173.3" cy="339.8" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="113.4" cy="356.1" r="4.2" fill="#dc2626" fill-opacity="0.75"/>
+<circle cx="595" cy="97" r="5" fill="#dc2626"/>
+<text x="606" y="101" font-family="Arial" font-size="11" fill="#0f172a">random_forest</text>
+<line x1="590" y1="119" x2="604" y2="119" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="608" y="123" font-family="Arial" font-size="11" fill="#0f172a">Ideal (y = x)</text>
+</svg>

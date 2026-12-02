@@ -1,0 +1,5 @@
+machine_id,machine_name,machine_type,speed_factor,hourly_cost,power_kw,reliability,availability,machine_age,status
+M01,CNC Milling,Milling,1.0,500.0,8.0,0.95,0.98,5,IDLE
+M02,CNC Lathe,Turning,1.1,450.0,7.0,0.96,0.97,4,IDLE
+M03,Drilling Machine,Drilling,0.9,250.0,4.0,0.94,0.96,7,IDLE
+M04,Grinding Machine,Grinding,1.0,350.0,5.0,0.95,0.98,6,IDLE

@@ -1,0 +1,12 @@
+experiment_id,event_id,scenario_id,event_type,event_start_time,event_duration,severity,machine_id,operation_id,recovery_time,event_status,description,generation_method,random_seed,metadata
+EXP01_BREAKDOWN_PREEMPTIVE,E101,SC001,MACHINE_BREAKDOWN,125.0,45.0,HIGH,M01,,170.0,RECOVERED,Simulated M01 CNC Milling servo trip while executing O005-01 (start=120.0).,manual,,
+EXP02_BREAKDOWN_NON_PREEMPTIVE,E101,SC001,MACHINE_BREAKDOWN,125.0,45.0,HIGH,M01,,184.31,RECOVERED,Simulated M01 CNC Milling servo trip while executing O005-01 (start=120.0).,manual,,
+EXP03_BREAKDOWN_RESTART,E101,SC001,MACHINE_BREAKDOWN,125.0,45.0,HIGH,M01,,170.0,RECOVERED,Simulated M01 CNC Milling servo trip while executing O005-01 (start=120.0).,manual,,
+EXP04_MAINT_AND_DELAY,E202,SC001,PROCESSING_DELAY,24.23,22.0,MEDIUM,M02,O001-02,46.23,RECOVERED,Hard alloy billet machining slowdown (+22 min) on O001-02.,manual,,{'delay_minutes': 22.0}
+EXP04_MAINT_AND_DELAY,E201,SC001,MAINTENANCE,110.0,40.0,MEDIUM,M03,,150.0,RECOVERED,Unplanned coolant pump maintenance on M03.,manual,,"{'maintenance_type': 'UNPLANNED_PM', 'maintenance_status': 'SCHEDULED'}"
+EXP05_SYNTHETIC_RANDOM_S42_GA,E002,SC001,MACHINE_BREAKDOWN,46.99,28.75,MEDIUM,M02,,75.74,RECOVERED,[SYNTHETIC seed=42] Breakdown on M02 at 46.99 min for 28.75 min.,synthetic_random,42,
+EXP05_SYNTHETIC_RANDOM_S42_GA,E001,SC001,MACHINE_BREAKDOWN,100.51,33.93,LOW,M01,,134.44,RECOVERED,[SYNTHETIC seed=42] Breakdown on M01 at 100.51 min for 33.93 min.,synthetic_random,42,
+EXP05_SYNTHETIC_RANDOM_S42_GA,E003,SC001,MACHINE_BREAKDOWN,197.52,53.05,MEDIUM,M04,,250.57,RECOVERED,[SYNTHETIC seed=42] Breakdown on M04 at 197.52 min for 53.05 min.,synthetic_random,42,
+EXP06_SYNTHETIC_RANDOM_S101_NSGA2,E003,SC001,MAINTENANCE,55.48,32.73,CRITICAL,M01,,88.21,RECOVERED,[SYNTHETIC seed=101] Maintenance outage on M01 for 32.73 min.,synthetic_random,101,"{'maintenance_type': 'UNPLANNED_PM', 'maintenance_status': 'SCHEDULED'}"
+EXP06_SYNTHETIC_RANDOM_S101_NSGA2,E001,SC001,MACHINE_DOWNTIME,158.63,39.35,CRITICAL,M01,,197.98,RECOVERED,[SYNTHETIC seed=101] Unexpected downtime on M01 for 39.35 min.,synthetic_random,101,
+EXP06_SYNTHETIC_RANDOM_S101_NSGA2,E002,SC001,MACHINE_DOWNTIME,241.86,44.42,HIGH,M02,,286.28,RECOVERED,[SYNTHETIC seed=101] Unexpected downtime on M02 for 44.42 min.,synthetic_random,101,
